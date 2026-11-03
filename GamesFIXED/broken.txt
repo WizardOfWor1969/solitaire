@@ -1,0 +1,4 @@
+Forty Thieves - Rules.xib
+Klondike - Rules.xib
+Pyramid - Rules.xib
+Spider - Rules.xib

@@ -1,0 +1,1587 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<archive type="com.apple.InterfaceBuilder3.Cocoa.XIB" version="7.10">
+	<data>
+		<int key="IBDocument.SystemTarget">1070</int>
+		<string key="IBDocument.SystemVersion">11G63</string>
+		<string key="IBDocument.InterfaceBuilderVersion">3084</string>
+		<string key="IBDocument.AppKitVersion">1138.51</string>
+		<string key="IBDocument.HIToolboxVersion">569.00</string>
+		<object class="NSMutableDictionary" key="IBDocument.PluginVersions">
+			<string key="NS.key.0">com.apple.InterfaceBuilder.CocoaPlugin</string>
+			<string key="NS.object.0">3084</string>
+		</object>
+		<object class="NSArray" key="IBDocument.IntegratedClassDependencies">
+			<bool key="EncodedWithXMLCoder">YES</bool>
+			<string>NSCustomObject</string>
+			<string>NSScrollView</string>
+			<string>NSScroller</string>
+			<string>NSTextView</string>
+			<string>NSView</string>
+			<string>NSWindowTemplate</string>
+		</object>
+		<object class="NSArray" key="IBDocument.PluginDependencies">
+			<bool key="EncodedWithXMLCoder">YES</bool>
+			<string>com.apple.InterfaceBuilder.CocoaPlugin</string>
+		</object>
+		<object class="NSMutableDictionary" key="IBDocument.Metadata">
+			<string key="NS.key.0">PluginDependencyRecalculationVersion</string>
+			<integer value="1" key="NS.object.0"/>
+		</object>
+		<object class="NSMutableArray" key="IBDocument.RootObjects" id="932404536">
+			<bool key="EncodedWithXMLCoder">YES</bool>
+			<object class="NSCustomObject" id="679108292">
+				<string key="NSClassName">FortyThieves</string>
+			</object>
+			<object class="NSCustomObject" id="953384040">
+				<string key="NSClassName">FirstResponder</string>
+			</object>
+			<object class="NSCustomObject" id="633461593">
+				<string key="NSClassName">NSApplication</string>
+			</object>
+			<object class="NSWindowTemplate" id="674156295">
+				<int key="NSWindowStyleMask">11</int>
+				<int key="NSWindowBacking">2</int>
+				<string key="NSWindowRect">{{251, 459}, {376, 264}}</string>
+				<int key="NSWTFlags">1618477056</int>
+				<string key="NSWindowTitle">Rules</string>
+				<string key="NSWindowClass">NSPanel</string>
+				<string key="NSViewClass">View</string>
+				<nil key="NSUserInterfaceItemIdentifier"/>
+				<object class="NSView" key="NSWindowView" id="558775602">
+					<reference key="NSNextResponder"/>
+					<int key="NSvFlags">256</int>
+					<object class="NSMutableArray" key="NSSubviews">
+						<bool key="EncodedWithXMLCoder">YES</bool>
+						<object class="NSScrollView" id="306700195">
+							<reference key="NSNextResponder" ref="558775602"/>
+							<int key="NSvFlags">274</int>
+							<object class="NSMutableArray" key="NSSubviews">
+								<bool key="EncodedWithXMLCoder">YES</bool>
+								<object class="NSClipView" id="576558725">
+									<reference key="NSNextResponder" ref="306700195"/>
+									<int key="NSvFlags">2304</int>
+									<object class="NSMutableArray" key="NSSubviews">
+										<bool key="EncodedWithXMLCoder">YES</bool>
+										<object class="NSTextView" id="125127553">
+											<reference key="NSNextResponder" ref="576558725"/>
+											<int key="NSvFlags">2322</int>
+											<object class="NSMutableSet" key="NSDragTypes">
+												<bool key="EncodedWithXMLCoder">YES</bool>
+												<object class="NSArray" key="set.sortedObjects">
+													<bool key="EncodedWithXMLCoder">YES</bool>
+													<string>NSColor pasteboard type</string>
+													<string>NSFilenamesPboardType</string>
+												</object>
+											</object>
+											<string key="NSFrameSize">{360, 1063}</string>
+											<reference key="NSSuperview" ref="576558725"/>
+											<reference key="NSWindow"/>
+											<object class="NSTextContainer" key="NSTextContainer" id="833126468">
+												<object class="NSLayoutManager" key="NSLayoutManager">
+													<object class="NSTextStorage" key="NSTextStorage">
+														<object class="NSMutableString" key="NSString">
+															<bytes key="NS.bytes">CkZvcnR5IFRoaWV2ZXMKX19fX19fX19fX19fX19fXwoKT2JqZWN0IG9mIHRoZSBHYW1lCgpNb3ZlIHRo
+ZSBlaWdodCBhY2VzLCBhcyB0aGV5IGJlY29tZSBhdmFpbGFibGUsIHRvIHRoZSBmb3VuZGF0aW9uIHBp
+bGVzIGFib3ZlIHRoZSB0YWJsZWF1LiBCdWlsZCB0aGVtIHVwIGluIHN1aXQgdG8ga2luZ3MuIFdoZW4g
+YWxsIDggZm91bmRhdGlvbiBwaWxlcyBhcmUgYnVpbHQgdXAgaW4gc3VpdCB0byBraW5ncywgeW91IGhh
+dmUgd29uLgoKTGF5b3V0Cgrvv7wKCkdhbWUgUGxheQoKVGhlIHRvcCBjYXJkcyBvZiB0YWJsZWF1IHBp
+bGVzIGFyZSBhdmFpbGFibGUgZm9yIHBsYXkgb24gZm91bmRhdGlvbnMgb3Igb24gZWFjaCBvdGhlci4g
+T25seSBvbmUgY2FyZCBhdCBhIHRpbWUgbWF5IGJlIG1vdmVkLiBPbiB0aGUgdGFibGVhdSwgYnVpbGQg
+ZG93biBpbiBzdWl0LiBBIHNwYWNlIG1hZGUgYnkgY2xlYXJpbmcgYXdheSBhbiBlbnRpcmUgY29sdW1u
+IG1heSBiZSBmaWxsZWQgYnkgYW55IGF2YWlsYWJsZSBjYXJkIGZyb20gdGhlIHRhYmxlYXUgb3IgZnJv
+bSB0aGUgZGlzY2FyZCBwaWxlLgoKVHVybiB1cCBjYXJkcyBmcm9tIHRoZSBzdG9jayBvbmUgYXQgYSB0
+aW1lLCBwdXR0aW5nIHVucGxheWFibGUgY2FyZHMgaW4gYSBzaW5nbGUgZGlzY2FyZCBwaWxlLiBPbmx5
+IHRoZSBsYXN0IGNhcmQgaW4gdGhlIGRpc2NhcmQgcGlsZSBpcyBhdmFpbGFibGUgZm9yIHBsYXkgb24g
+dGhlIGZvdW5kYXRpb25zIG9yIHRhYmxlYXUuIFlvdSBvbmx5IGdldCBvbmUgcGFzcyB0aHJvdWdoIHRo
+ZSBzdG9jaywgc28gcGxhY2UgY2FyZHMgY2FyZWZ1bGx5LgoKVGlwcwoKWW91IGFyZSBlbnRpdGxlZCB0
+byBzZWUgdGhlIG5leHQgY2FyZCBmcm9tIHRoZSBzdG9jayBiZWZvcmUgbWFraW5nIGFueSBkZWNpc2lv
+bi4gVXNlIHRoaXMgcHJpdmlsZWdlLiBUaGUgIlBlZWsiIGJ1dHRvbiBhbGxvd3MgeW91IHRvIHNlZSB0
+aGUgbmV4dCBjYXJkIGluIHRoZSBzdG9jay4KCkRyaXZlIGZvciBhIHNwYWNlIGFzIHNvb24gYXMgcG9z
+c2libGUuIFRoaXMgd2lsbCBvZnRlbiBpbnZvbHZlIHBpY2tpbmcgb3V0IGEgcGlsZSB0aGF0IGhhcyBi
+ZXN0IGNoYW5jZSBvZiBiZWluZyBjbGVhcmVkIGF3YXksIGFuZCByZWZyYWluaW5nIGZyb20gbWFraW5n
+IGJ1aWxkcyB0aGF0IHdvdWxkIHVzdXJwIHRoZSBwbGFjZSBlYXJtYXJrZWQgZm9yIGNhcmRzIGluIHRo
+aXMgcGlsZS4KCkNyZWRpdHMKCk1pY2hhZWwgTWNDdWxsb2NoIDxtaWNoYWVsQGhzdi50eWJyaW4uY29t
+PiB3cm90ZSB0aGUgZ2FtZS4KClJldmlzaW9uIEhpc3RvcnkKClZlcnNpb24gMS4wOiAgQXByaWwgMTgs
+IDE5OTQK4oCiIGZpcnN0IGdlbmVyYWwgcmVsZWFzZQo</bytes>
+														</object>
+														<object class="NSMutableArray" key="NSAttributes">
+															<bool key="EncodedWithXMLCoder">YES</bool>
+															<object class="NSDictionary">
+																<bool key="EncodedWithXMLCoder">YES</bool>
+																<object class="NSArray" key="dict.sortedKeys">
+																	<bool key="EncodedWithXMLCoder">YES</bool>
+																	<string>NSFont</string>
+																	<string>NSParagraphStyle</string>
+																</object>
+																<object class="NSArray" key="dict.values">
+																	<bool key="EncodedWithXMLCoder">YES</bool>
+																	<object class="NSFont" id="1037518664">
+																		<string key="NSName">Helvetica-Bold</string>
+																		<double key="NSSize">18</double>
+																		<int key="NSfFlags">16</int>
+																	</object>
+																	<object class="NSParagraphStyle" id="593230922">
+																		<int key="NSAlignment">2</int>
+																		<object class="NSArray" key="NSTabStops">
+																			<bool key="EncodedWithXMLCoder">YES</bool>
+																			<object class="NSTextTab" id="1057577936">
+																				<double key="NSLocation">26</double>
+																			</object>
+																			<object class="NSTextTab" id="745462262">
+																				<double key="NSLocation">53</double>
+																			</object>
+																			<object class="NSTextTab" id="769040121">
+																				<double key="NSLocation">80</double>
+																			</object>
+																			<object class="NSTextTab" id="24814569">
+																				<double key="NSLocation">106</double>
+																			</object>
+																			<object class="NSTextTab" id="908109432">
+																				<double key="NSLocation">133</double>
+																			</object>
+																			<object class="NSTextTab" id="193679070">
+																				<double key="NSLocation">160</double>
+																			</object>
+																			<object class="NSTextTab" id="486554812">
+																				<double key="NSLocation">186</double>
+																			</object>
+																			<object class="NSTextTab" id="157046340">
+																				<double key="NSLocation">213</double>
+																			</object>
+																			<object class="NSTextTab" id="563569752">
+																				<double key="NSLocation">240</double>
+																			</object>
+																			<object class="NSTextTab" id="322091027">
+																				<double key="NSLocation">266</double>
+																			</object>
+																		</object>
+																		<int key="NSWritingDirection">1</int>
+																	</object>
+																</object>
+															</object>
+															<object class="NSDictionary">
+																<bool key="EncodedWithXMLCoder">YES</bool>
+																<object class="NSArray" key="dict.sortedKeys">
+																	<bool key="EncodedWithXMLCoder">YES</bool>
+																	<string>NSFont</string>
+																	<string>NSParagraphStyle</string>
+																</object>
+																<object class="NSArray" key="dict.values">
+																	<bool key="EncodedWithXMLCoder">YES</bool>
+																	<object class="NSFont">
+																		<string key="NSName">Helvetica-BoldOblique</string>
+																		<double key="NSSize">18</double>
+																		<int key="NSfFlags">16</int>
+																	</object>
+																	<reference ref="593230922"/>
+																</object>
+															</object>
+															<object class="NSDictionary">
+																<bool key="EncodedWithXMLCoder">YES</bool>
+																<object class="NSArray" key="dict.sortedKeys">
+																	<bool key="EncodedWithXMLCoder">YES</bool>
+																	<string>NSFont</string>
+																	<string>NSParagraphStyle</string>
+																</object>
+																<object class="NSArray" key="dict.values">
+																	<bool key="EncodedWithXMLCoder">YES</bool>
+																	<object class="NSFont" id="488985860">
+																		<string key="NSName">Helvetica-Bold</string>
+																		<double key="NSSize">14</double>
+																		<int key="NSfFlags">16</int>
+																	</object>
+																	<object class="NSParagraphStyle">
+																		<int key="NSAlignment">2</int>
+																		<object class="NSArray" key="NSTabStops">
+																			<bool key="EncodedWithXMLCoder">YES</bool>
+																			<reference ref="1057577936"/>
+																			<reference ref="745462262"/>
+																			<reference ref="769040121"/>
+																			<reference ref="24814569"/>
+																			<reference ref="908109432"/>
+																			<reference ref="193679070"/>
+																			<reference ref="486554812"/>
+																			<reference ref="157046340"/>
+																			<reference ref="563569752"/>
+																			<reference ref="322091027"/>
+																		</object>
+																		<int key="NSWritingDirection">1</int>
+																	</object>
+																</object>
+															</object>
+															<object class="NSDictionary">
+																<bool key="EncodedWithXMLCoder">YES</bool>
+																<object class="NSArray" key="dict.sortedKeys">
+																	<bool key="EncodedWithXMLCoder">YES</bool>
+																	<string>NSFont</string>
+																	<string>NSParagraphStyle</string>
+																</object>
+																<object class="NSArray" key="dict.values">
+																	<bool key="EncodedWithXMLCoder">YES</bool>
+																	<object class="NSFont">
+																		<string key="NSName">Helvetica-Bold</string>
+																		<double key="NSSize">8</double>
+																		<int key="NSfFlags">16</int>
+																	</object>
+																	<object class="NSParagraphStyle">
+																		<int key="NSAlignment">4</int>
+																		<object class="NSArray" key="NSTabStops">
+																			<bool key="EncodedWithXMLCoder">YES</bool>
+																			<reference ref="1057577936"/>
+																			<reference ref="745462262"/>
+																			<reference ref="769040121"/>
+																			<reference ref="24814569"/>
+																			<reference ref="908109432"/>
+																			<reference ref="193679070"/>
+																			<reference ref="486554812"/>
+																			<reference ref="157046340"/>
+																			<reference ref="563569752"/>
+																			<reference ref="322091027"/>
+																		</object>
+																		<int key="NSWritingDirection">1</int>
+																	</object>
+																</object>
+															</object>
+															<object class="NSDictionary">
+																<bool key="EncodedWithXMLCoder">YES</bool>
+																<object class="NSArray" key="dict.sortedKeys">
+																	<bool key="EncodedWithXMLCoder">YES</bool>
+																	<string>NSFont</string>
+																	<string>NSParagraphStyle</string>
+																</object>
+																<object class="NSArray" key="dict.values">
+																	<bool key="EncodedWithXMLCoder">YES</bool>
+																	<reference ref="488985860"/>
+																	<object class="NSParagraphStyle">
+																		<int key="NSAlignment">4</int>
+																		<object class="NSArray" key="NSTabStops">
+																			<bool key="EncodedWithXMLCoder">YES</bool>
+																			<reference ref="1057577936"/>
+																			<reference ref="745462262"/>
+																			<reference ref="769040121"/>
+																			<reference ref="24814569"/>
+																			<reference ref="908109432"/>
+																			<reference ref="193679070"/>
+																			<reference ref="486554812"/>
+																			<reference ref="157046340"/>
+																			<reference ref="563569752"/>
+																			<reference ref="322091027"/>
+																		</object>
+																		<int key="NSWritingDirection">1</int>
+																	</object>
+																</object>
+															</object>
+															<object class="NSDictionary">
+																<bool key="EncodedWithXMLCoder">YES</bool>
+																<object class="NSArray" key="dict.sortedKeys">
+																	<bool key="EncodedWithXMLCoder">YES</bool>
+																	<string>NSFont</string>
+																	<string>NSParagraphStyle</string>
+																</object>
+																<object class="NSArray" key="dict.values">
+																	<bool key="EncodedWithXMLCoder">YES</bool>
+																	<object class="NSFont">
+																		<string key="NSName">Times-Roman</string>
+																		<double key="NSSize">8</double>
+																		<int key="NSfFlags">16</int>
+																	</object>
+																	<object class="NSParagraphStyle">
+																		<int key="NSAlignment">4</int>
+																		<double key="NSHeadIndent">27</double>
+																		<double key="NSFirstLineHeadIndent">26</double>
+																		<object class="NSArray" key="NSTabStops">
+																			<bool key="EncodedWithXMLCoder">YES</bool>
+																			<reference ref="1057577936"/>
+																			<reference ref="745462262"/>
+																			<reference ref="769040121"/>
+																			<reference ref="24814569"/>
+																			<reference ref="908109432"/>
+																			<reference ref="193679070"/>
+																			<reference ref="486554812"/>
+																			<reference ref="157046340"/>
+																			<reference ref="563569752"/>
+																			<reference ref="322091027"/>
+																		</object>
+																		<int key="NSWritingDirection">1</int>
+																	</object>
+																</object>
+															</object>
+															<object class="NSDictionary">
+																<bool key="EncodedWithXMLCoder">YES</bool>
+																<object class="NSArray" key="dict.sortedKeys">
+																	<bool key="EncodedWithXMLCoder">YES</bool>
+																	<string>NSFont</string>
+																	<string>NSParagraphStyle</string>
+																</object>
+																<object class="NSArray" key="dict.values">
+																	<bool key="EncodedWithXMLCoder">YES</bool>
+																	<object class="NSFont">
+																		<string key="NSName">Times-Roman</string>
+																		<double key="NSSize">14</double>
+																		<int key="NSfFlags">16</int>
+																	</object>
+																	<object class="NSParagraphStyle">
+																		<int key="NSAlignment">4</int>
+																		<double key="NSHeadIndent">27</double>
+																		<double key="NSFirstLineHeadIndent">26</double>
+																		<object class="NSArray" key="NSTabStops">
+																			<bool key="EncodedWithXMLCoder">YES</bool>
+																			<reference ref="1057577936"/>
+																			<reference ref="745462262"/>
+																			<reference ref="769040121"/>
+																			<reference ref="24814569"/>
+																			<reference ref="908109432"/>
+																			<reference ref="193679070"/>
+																			<reference ref="486554812"/>
+																			<reference ref="157046340"/>
+																			<reference ref="563569752"/>
+																			<reference ref="322091027"/>
+																		</object>
+																		<int key="NSWritingDirection">1</int>
+																	</object>
+																</object>
+															</object>
+															<object class="NSDictionary">
+																<bool key="EncodedWithXMLCoder">YES</bool>
+																<object class="NSArray" key="dict.sortedKeys">
+																	<bool key="EncodedWithXMLCoder">YES</bool>
+																	<string>NSAttachment</string>
+																	<string>NSParagraphStyle</string>
+																</object>
+																<object class="NSArray" key="dict.values">
+																	<bool key="EncodedWithXMLCoder">YES</bool>
+																	<object class="NSTextAttachment">
+																		<object class="NSFileWrapper" key="NSFileWrapper">
+																			<object class="NSMutableData" key="NSFileWrapperData">
+																				<bytes key="NS.bytes">cnRmZAAAAAADAAAABAAAAAIAAAAuLhMAAABfX0BQcmVmZXJyZWROYW1lQF9fFwAAAF9fQFVURjhQcmVm
+ZXJyZWROYW1lQF9fAQAAAC4KdAAAGAAAABgAAAAmAAAAAQAAAAAAAIBnZAAAkw8AAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAACUhUFMtQWRvYmUtMi4wIEVQU0YtMi4wCiUlVGl0bGU6IAolJUNyZWF0b3I6
+IERpYWdyYW0KJSVDcmVhdGlvbkRhdGU6IFdlZCBBcHIgMjAgMTI6MDU6MzcgMTk5NAolJUZvcjogbWlj
+aGFlbAolJURvY3VtZW50Rm9udHM6IChhdGVuZCkKJSVQYWdlczogMCAwCiUlQm91bmRpbmdCb3g6IDAg
+MCAyOTcgMjE2CiUlTlhOZXh0U3RlcFZlcnNpb246IDMuMAolJUVuZENvbW1lbnRzCgolJUJlZ2luUHJv
+Y1NldDogL3Vzci9saWIvTmV4dFN0ZXAvcHJpbnRQYWNrYWdlLnBzIDMuMAolIQolIE5lWFQgUHJpbnRp
+bmcgUGFja2FnZQolIFZlcnNpb246IDMuMQolIENvcHlyaWdodDogMTk4OCwgTmVYVCwgSW5jLgoKL19f
+TlhkZWZ7MSBpbmRleCB3aGVyZXtwb3AgcG9wIHBvcH17ZGVmfWlmZWxzZX1iaW5kIGRlZgovX19OWGJk
+ZWZ7MSBpbmRleCB3aGVyZXtwb3AgcG9wIHBvcH17YmluZCBkZWZ9aWZlbHNlfWJpbmQgZGVmCi9Vc2Vy
+T2JqZWN0cyAxMCBhcnJheSBfX05YZGVmCi9kZWZpbmV1c2Vyb2JqZWN0ewoJZXhjaCBkdXAgMSBhZGQg
+ZHVwIFVzZXJPYmplY3RzIGxlbmd0aCBndHsKCQlhcnJheSBkdXAgMCBVc2VyT2JqZWN0cyBwdXRpbnRl
+cnZhbAoJCS9Vc2VyT2JqZWN0cyBleGNoIGRlZgoJfXtwb3B9aWZlbHNlIFVzZXJPYmplY3RzIGV4Y2gg
+MyAtMSByb2xsIHB1dAp9X19OWGJkZWYKL3VuZGVmaW5ldXNlcm9iamVjdHtVc2VyT2JqZWN0cyBleGNo
+IG51bGwgcHV0fV9fTlhiZGVmCi9leGVjdXNlcm9iamVjdHtVc2VyT2JqZWN0cyBleGNoIGdldCBleGVj
+fV9fTlhiZGVmCi9fX05YUmVjdFBhdGh7NCAyIHJvbGwgbW92ZXRvIDEgaW5kZXggMCBybGluZXRvCjAg
+ZXhjaCBybGluZXRvIG5lZyAwIHJsaW5ldG8gY2xvc2VwYXRofV9fTlhiZGVmCi9fX05YUHJvY2Vzc1Jl
+Y3RBcmdzewoJMSBpbmRleCB0eXBlIC9hcnJheXR5cGUgZXF7CgkJZXhjaCAwIDQgMiBpbmRleCBsZW5n
+dGggMSBzdWJ7CgkJCWR1cCAzIGFkZCAxIGV4Y2h7MSBpbmRleCBleGNoIGdldCBleGNofWZvcgoJCQk1
+IDEgcm9sbCA1IGluZGV4IGV4ZWMKCQl9Zm9yIHBvcCBwb3AKCX17ZXhlY31pZmVsc2UKfV9fTlhiZGVm
+Ci9yZWN0ZmlsbHtnc2F2ZSBuZXdwYXRoIHtfX05YUmVjdFBhdGggZmlsbH0gX19OWFByb2Nlc3NSZWN0
+QXJncyBncmVzdG9yZX1fX05YYmRlZgovcmVjdGNsaXB7bmV3cGF0aCB7X19OWFJlY3RQYXRofSBfX05Y
+UHJvY2Vzc1JlY3RBcmdzIGNsaXAgbmV3cGF0aH1fX05YYmRlZgovcmVjdHN0cm9rZXsKCWdzYXZlIG5l
+d3BhdGggZHVwIHR5cGUgL2FycmF5dHlwZSBlcXtkdXAgbGVuZ3RoIDYgZXF9e2ZhbHNlfWlmZWxzZXsK
+CQl7Z3NhdmUgX19OWFJlY3RQYXRoIG51bGwgY29uY2F0IHN0cm9rZSBncmVzdG9yZX0KCQlkdXAgbGVu
+Z3RoIGFycmF5IGN2eCBjb3B5IGR1cCAyIDQgLTEgcm9sbCBwdXQgX19OWFByb2Nlc3NSZWN0QXJncwoJ
+fXt7X19OWFJlY3RQYXRoIHN0cm9rZX0gX19OWFByb2Nlc3NSZWN0QXJnc31pZmVsc2UgZ3Jlc3RvcmUK
+fV9fTlhiZGVmCi9fTlhMZXZlbDIgc3lzdGVtZGljdCAvbGFuZ3VhZ2VsZXZlbCBrbm93biB7bGFuZ3Vh
+Z2VsZXZlbCAyIGdlfXtmYWxzZX1pZmVsc2UgX19OWGRlZgoveHlzaG93ewoJMCAxIDMgaW5kZXggbGVu
+Z3RoIDEgc3ViewoJCWN1cnJlbnRwb2ludCA0IGluZGV4IDMgaW5kZXggMSBnZXRpbnRlcnZhbCBzaG93
+CgkJMyBpbmRleCAzIGluZGV4IDIgbXVsIDEgYWRkIGdldCBhZGQgZXhjaAoJCTMgaW5kZXgJMyBpbmRl
+eCAyIG11bCBnZXQgYWRkIGV4Y2ggbW92ZXRvIHBvcAoJfWZvciBwb3AgcG9wCn1fX05YYmRlZgoveHNo
+b3d7CgkwIDEgMyBpbmRleCBsZW5ndGggMSBzdWJ7CgkJY3VycmVudHBvaW50IDQgaW5kZXggMyBpbmRl
+eCAxIGdldGludGVydmFsIHNob3cKCQlleGNoIDMgaW5kZXggMyBpbmRleCBnZXQgYWRkIGV4Y2ggbW92
+ZXRvIHBvcAoJfWZvciBwb3AgcG9wCn1fX05YYmRlZgoveXNob3d7CgkwIDEgMyBpbmRleCBsZW5ndGgg
+MSBzdWJ7CgkJY3VycmVudHBvaW50IDQgaW5kZXggMyBpbmRleCAxIGdldGludGVydmFsIHNob3cKCQkz
+IGluZGV4IDMgaW5kZXggZ2V0IGFkZCBtb3ZldG8gcG9wCgl9Zm9yIHBvcCBwb3AKfV9fTlhiZGVmCi9h
+cmN0e2FyY3RvIHBvcCBwb3AgcG9wIHBvcH1fX05YYmRlZgovc2V0YmJveHtwb3AgcG9wIHBvcCBwb3B9
+X19OWGJkZWYKL3VjYWNoZXt9X19OWGJkZWYKL3VjYWNoZXN0YXR1c3ttYXJrIDAgMCAwIDAgMH1fX05Y
+YmRlZgovc2V0dWNhY2hlcGFyYW1ze2NsZWFydG9tYXJrfV9fTlhiZGVmCi91YXBwZW5ke3N5c3RlbWRp
+Y3QgYmVnaW4gY3Z4IGV4ZWMgZW5kfV9fTlhiZGVmCi91ZW9maWxse2dzYXZlIG5ld3BhdGggdWFwcGVu
+ZCBlb2ZpbGwgZ3Jlc3RvcmV9X19OWGJkZWYKL3VmaWxse2dzYXZlIG5ld3BhdGggdWFwcGVuZCBmaWxs
+IGdyZXN0b3JlfV9fTlhiZGVmCi91c3Ryb2tlewoJZ3NhdmUgbmV3cGF0aCBkdXAgbGVuZ3RoIDYgZXEK
+CXtleGNoIHVhcHBlbmQgY29uY2F0fXt1YXBwZW5kfWlmZWxzZQoJc3Ryb2tlIGdyZXN0b3JlCn1fX05Y
+YmRlZgovX19OWHVzdHJva2VwYXRoTWF0cml4IGR1cCB3aGVyZSB7cG9wIHBvcH17bWF0cml4IGRlZn1p
+ZmVsc2UKL3VzdHJva2VwYXRoewoJbmV3cGF0aCBkdXAgbGVuZ3RoIDYgZXF7CgkJZXhjaCB1YXBwZW5k
+IF9fTlh1c3Ryb2tlcGF0aE1hdHJpeCBjdXJyZW50bWF0cml4IGV4Y2ggY29uY2F0CgkJc3Ryb2tlcGF0
+aCBzZXRtYXRyaXgKCX17dWFwcGVuZCBzdHJva2VwYXRofWlmZWxzZQp9IF9fTlhiZGVmCi91cGF0aHsK
+CVtleGNoIHsvdWNhY2hlIGN2eH1pZiBwYXRoYmJveCAvc2V0YmJveCBjdngKCSB7L21vdmV0byBjdnh9
+ey9saW5ldG8gY3Z4fXsvY3VydmV0byBjdnh9ey9jbG9zZXBhdGggY3Z4fXBhdGhmb3JhbGxdY3Z4Cn0g
+X19OWGJkZWYKL3NldHN0cm9rZWFkanVzdHtwb3B9X19OWGJkZWYKL2N1cnJlbnRzdHJva2VhZGp1c3R7
+ZmFsc2V9X19OWGJkZWYKL3NlbGVjdGZvbnR7ZXhjaCBmaW5kZm9udCBleGNoCmR1cCB0eXBlIC9hcnJh
+eXR5cGUgZXEge21ha2Vmb250fXtzY2FsZWZvbnR9aWZlbHNlIHNldGZvbnR9X19OWGJkZWYKL19OWENv
+bWJpbmVBcnJheXN7Cgljb3VudHRvbWFyayBkdXAgMiBhZGQgaW5kZXggZHVwIGxlbmd0aCAzIC0xIHJv
+bGwgewoJCTIgaW5kZXggbGVuZ3RoIHN1YiBkdXAgNCAxIHJvbGwgMSBpbmRleCBleGNoIDQgLTEgcm9s
+bCBwdXRpbnRlcnZhbCBleGNoCgl9cmVwZWF0IHBvcCBwb3AgcG9wCn1fX05YYmRlZgovZmx1c2hncmFw
+aGljc3t9ZGVmCi9zZXR3aW5kb3d0eXBle3BvcCBwb3B9ZGVmCi9jdXJyZW50d2luZG93dHlwZXtwb3Ag
+MH1kZWYKL3NldGFscGhhe3BvcH1kZWYKL2N1cnJlbnRhbHBoYXsxLjB9ZGVmCi9oaWRlY3Vyc29ye31k
+ZWYKL29ic2N1cmVjdXJzb3J7fWRlZgovcmV2ZWFsY3Vyc29ye31kZWYKL3NldGN1cnNvcns0IHtwb3B9
+cmVwZWF0fWJpbmQgZGVmCi9zaG93Y3Vyc29ye31kZWYKL05leHRTdGVwRW5jb2Rpbmcgd2hlcmUgbm90
+ewovTmV4dFN0ZXBFbmNvZGluZyBTdGFuZGFyZEVuY29kaW5nIDI1NiBhcnJheSBjb3B5IGRlZgowIFsx
+MjkvQWdyYXZlL0FhY3V0ZS9BY2lyY3VtZmxleC9BdGlsZGUvQWRpZXJlc2lzL0FyaW5nL0NjZWRpbGxh
+L0VncmF2ZQovRWFjdXRlL0VjaXJjdW1mbGV4L0VkaWVyZXNpcy9JZ3JhdmUvSWFjdXRlL0ljaXJjdW1m
+bGV4L0lkaWVyZXNpcwovRXRoL050aWxkZS9PZ3JhdmUvT2FjdXRlL09jaXJjdW1mbGV4L090aWxkZS9P
+ZGllcmVzaXMvVWdyYXZlL1VhY3V0ZQovVWNpcmN1bWZsZXgvVWRpZXJlc2lzL1lhY3V0ZS9UaG9ybi9t
+dS9tdWx0aXBseS9kaXZpZGUvY29weXJpZ2h0CjE3Ni9yZWdpc3RlcmVkIDE4MS9icm9rZW5iYXIgMTkw
+L2xvZ2ljYWxub3QgMTkyL29uZXN1cGVyaW9yIDIwMS90d29zdXBlcmlvcgoyMDQvdGhyZWVzdXBlcmlv
+ciAyMDkvcGx1c21pbnVzL29uZXF1YXJ0ZXIvb25laGFsZi90aHJlZXF1YXJ0ZXJzL2FncmF2ZQovYWFj
+dXRlL2FjaXJjdW1mbGV4L2F0aWxkZS9hZGllcmVzaXMvYXJpbmcvY2NlZGlsbGEvZWdyYXZlL2VhY3V0
+ZQovZWNpcmN1bWZsZXgvZWRpZXJlc2lzL2lncmF2ZSAyMjYvaWFjdXRlIDIyOC9pY2lyY3VtZmxleC9p
+ZGllcmVzaXMvZXRoCi9udGlsZGUgMjM2L29ncmF2ZS9vYWN1dGUvb2NpcmN1bWZsZXgvb3RpbGRlL29k
+aWVyZXNpcyAyNDIvdWdyYXZlL3VhY3V0ZQovdWNpcmN1bWZsZXggMjQ2L3VkaWVyZXNpcy95YWN1dGUg
+MjUyL3Rob3JuL3lkaWVyZXNpc10Ke2R1cCB0eXBlIC9uYW1ldHlwZSBlcQoge05leHRTdGVwRW5jb2Rp
+bmcgMiBpbmRleCAyIGluZGV4IHB1dCBwb3AgMSBhZGR9e2V4Y2ggcG9wfWlmZWxzZQp9Zm9yYWxsIHBv
+cAovTmV4dFN0ZXBFbmNvZGluZyBOZXh0U3RlcEVuY29kaW5nIHJlYWRvbmx5IGRlZgovX05YZnN0ciAx
+Mjggc3RyaW5nIGR1cCAwIChfTlgpIHB1dGludGVydmFsIGRlZgovX05YZmluZGZvbnQgL2ZpbmRmb250
+IGxvYWQgZGVmCi9maW5kZm9udHsKICUgQmVjYXVzZSB3ZSBjYW4gbmV2ZXIgbGV0IE5leHRTdGVwRW5j
+b2RpbmcgZ2V0IGludG8KICUgU2hhcmVkRm9udERpcmVjdG9yeSwgd2UgY2Fubm90IHJlZW5jb2RlIGEg
+Zm9udCB0byBOZXh0U3RlcEVuY29kaW5nCiAlIGlmIHdlIGFyZSBpbiBzaGFyZWQgbW9kZS4gIFNvIGlm
+IGN1cnJlbnRzaGFyZWQgaXMgdHJ1ZSwKICUgd2UgY2FsbCB0aGUgbm9ybWFsIGZpbmRmb250IGFuZCBy
+ZXR1cm4gdGhhdAogL2N1cnJlbnRzaGFyZWQgd2hlcmUge3BvcCBjdXJyZW50c2hhcmVkfSB7ZmFsc2V9
+IGlmZWxzZQoge19OWGZpbmRmb250fQoge2R1cCBfTlhmc3RyIDMgMTI1IGdldGludGVydmFsIGN2cyBs
+ZW5ndGggMyBhZGQgX05YZnN0ciAwIDMgLTEgcm9sbAogIGdldGludGVydmFsIGN2biBleGNoIEZvbnRE
+aXJlY3RvcnkgMiBpbmRleCBrbm93biAKICB7cG9wIEZvbnREaXJlY3RvcnkgZXhjaCBnZXR9CiAge19O
+WGZpbmRmb250IGR1cCAvRW5jb2RpbmcgZ2V0IFN0YW5kYXJkRW5jb2RpbmcgZXEKICAgewlkdXAgbGVu
+Z3RoIGRpY3QgZXhjaAoJezEgaW5kZXggL0ZJRCBuZSB7MiBpbmRleCAzIDEgcm9sbCBwdXR9e3BvcCBw
+b3B9aWZlbHNlfWZvcmFsbAoJIGR1cCAvRW5jb2RpbmcgTmV4dFN0ZXBFbmNvZGluZyBwdXQgZGVmaW5l
+Zm9udAoJfXtleGNoIHBvcH0gaWZlbHNlCiAgIH1pZmVsc2UKIH1pZmVsc2UKfWJpbmQgZGVmCn17cG9w
+fWlmZWxzZQovX05YSW1hZ2VTdHJpbmcgey9fX05YSW1hZ2VTdHJpbmcgd2hlcmV7cG9wfXsvX19OWElt
+YWdlU3RyaW5nIDQwMDAgc3RyaW5nIF9fTlhkZWZ9aWZlbHNlIF9fTlhJbWFnZVN0cmluZ31fX05YYmRl
+ZgovX05YRG9JbWFnZU9wewoJMyBkaWN0IGJlZ2luIC9wYXJyIDUgYXJyYXkgZGVmIDEgaW5kZXh7ZHVw
+fXsxfWlmZWxzZSAvY2hhbnMgZXhjaCBkZWYKCWNoYW5zIDIgYWRkIDIgcm9sbCBwYXJyIDAgY2hhbnMg
+Z2V0aW50ZXJ2YWwgYXN0b3JlIHBvcAoJNSBpbmRleCA0IGluZGV4IG11bCAyIGluZGV4ezEgc3ViIDgg
+aWRpdiAxIGFkZCBtdWx9e211bCAxIHN1YiA4IGlkaXYgMSBhZGR9aWZlbHNlCgk0IGluZGV4IG11bCAv
+dG90Ynl0ZXMgZXhjaCBkZWYgcG9wIGV4Y2ggcG9wCglnc2F2ZSBtYXRyaXggaW52ZXJ0bWF0cml4IGNv
+bmNhdCAwLjUgc2V0Z3JheSAwIDAgNCAyIHJvbGwgcmVjdGZpbGwgZ3Jlc3RvcmUKCXswIDEgY2hhbnMg
+MSBzdWJ7cGFyciBleGNoIGdldCBleGVjIGxlbmd0aCB0b3RieXRlcyBleGNoIHN1YiAvdG90Ynl0ZXMg
+ZXhjaCBkZWZ9Zm9yIHRvdGJ5dGVzIDAgbGV7ZXhpdH1pZn1sb29wIGVuZAp9X19OWGJkZWYKL2FscGhh
+aW1hZ2V7MSBhZGQgX05YRG9JbWFnZU9wfWRlZgpfTlhMZXZlbDJ7IAoJL05YQ2FsaWJyYXRlZFJHQkNv
+bG9yU3BhY2Ugd2hlcmV7cG9wfXsKCQkvTlhDYWxpYnJhdGVkUkdCQ29sb3JTcGFjZQoJCXttYXJrIC9O
+WENhbGlicmF0ZWRSR0IgL0NvbG9yU3BhY2UgZmluZHJlc291cmNlIGV4Y2ggcG9wfXN0b3BwZWQKCQl7
+Y2xlYXJ0b21hcmsgL05YQ2FsaWJyYXRlZFJHQlsvQ0lFQmFzZWRBQkMgMiBkaWN0IGR1cCBiZWdpbiAK
+CQkvTWF0cml4TE1OWy40MTI0IC4yMTI2IC4wMTkzIC4zNTc2IC43MTUyIC4xMTkyIC4xODA1IC4wNzIy
+IC45NTA1XWRlZgoJCS9XaGl0ZVBvaW50Wy45NTA1IDEgMS4wODldIGRlZiBlbmRdIC9Db2xvclNwYWNl
+IGRlZmluZXJlc291cmNlfWlmIGRlZn1pZmVsc2UKCS9ueHNldHJnYmNvbG9ye05YQ2FsaWJyYXRlZFJH
+QkNvbG9yU3BhY2Ugc2V0Y29sb3JzcGFjZSBzZXRjb2xvcn1fX05YYmRlZgoJL254c2V0Z3JheXtkdXAg
+ZHVwIG54c2V0cmdiY29sb3J9X19OWGJkZWYKCS9fTlhDYWxpYnJhdGVkSW1hZ2V7ZXhjaHthcnJheSBh
+c3RvcmUgZHVwIGxlbmd0aCB0cnVlfXtmYWxzZX1pZmVsc2UKCQk4IC0xIHJvbGx7TlhDYWxpYnJhdGVk
+UkdCQ29sb3JTcGFjZSBzZXRjb2xvcnNwYWNlfWlmCgkJOCBkaWN0IGR1cCA5IDEgcm9sbCBiZWdpbiAv
+SW1hZ2VUeXBlIDEgZGVmIC9NdWx0aXBsZURhdGFTb3VyY2VzIGV4Y2ggZGVmCgkJY3VycmVudGNvbG9y
+c3BhY2UgMCBnZXQgL0luZGV4ZWQgZXF7cG9wIC9EZWNvZGVbMCAyIDYgaW5kZXggZXhwIDEgc3ViXWRl
+Zn0KCQl7MiBtdWwgZHVwIGFycmF5IC9EZWNvZGUgZXhjaCBkZWYgMSBzdWIgMCAxIDMgLTEgcm9sbHtE
+ZWNvZGUgZXhjaCBkdXAgMiBtb2QgcHV0fWZvcn1pZmVsc2UKCQkvRGF0YVNvdXJjZSBleGNoIGRlZiAv
+SW1hZ2VNYXRyaXggZXhjaCBkZWYgCgkJL0JpdHNQZXJDb21wb25lbnQgZXhjaCBkZWYgL0hlaWdodCBl
+eGNoIGRlZiAvV2lkdGggZXhjaCBkZWYgZW5kIGltYWdlfV9fTlhiZGVmCn0gewoJL3NldGNteWtjb2xv
+cnsKCQkxLjAgZXhjaCBzdWIgZHVwIGR1cCA2IC0xIHJvbGwgc3ViIGR1cCAwIGx0e3BvcCAwfWlmIDUg
+MSByb2xsCgkJNCAtMSByb2xsIHN1YiBkdXAgMCBsdHtwb3AgMH1pZiAzIDEgcm9sbCBleGNoIHN1YiBk
+dXAgMCBsdHtwb3AgMH1pZiBzZXRyZ2Jjb2xvcn1fX05YYmRlZgoJL2N1cnJlbnRjbXlrY29sb3J7Y3Vy
+cmVudHJnYmNvbG9yIDN7MS4wIGV4Y2ggc3ViIDMgMSByb2xsfXJlcGVhdCAwfV9fTlhiZGVmCgkvY29s
+b3JpbWFnZXsyIGNvcHkgMyBuZSBvcntfTlhEb0ltYWdlT3B9ezQgaW5kZXggZHVwIDggbmUgZXhjaCA0
+IG5lIGFuZHtfTlhEb0ltYWdlT3B9ewoJCXBvcCBwb3Agc2F2ZSA2IDEgcm9sbCAxMiBkaWN0IGJlZ2lu
+L1Byb2MgZXhjaCBkZWYvUmVzIDAgc3RyaW5nIGRlZgoJCS9BbGxvY3syIGluZGV4IGxlbmd0aCBtdWwg
+MiBhZGQgZHVwIDIgaW5kZXggbG9hZCBsZW5ndGggZ3R7MS4yIG11bCByb3VuZCBjdmkgc3RyaW5nIGRl
+Zn17cG9wIHBvcH1pZmVsc2V9ZGVmCgkJMSBpbmRleCA4IGVxey9VbnBhY2t7LjM0IEFsbG9jfWRlZn17
+CgkJCS9XaWQgNCBpbmRleCAzIG11bCBkZWYgZXhjaCBwb3AgOCBleGNoL1N0cjEgMCBzdHJpbmcgZGVm
+L0xpbSBXaWQgZGVmCgkJCS9VbnBhY2t7LjY3IEFsbG9jL1N0cjEgMiBBbGxvYyAwIGV4Y2ggTGltIGV4
+Y2gKCQkJCXtkdXAgLTQgYml0c2hpZnQgMTcgbXVsIFN0cjEgZXhjaCA0IGluZGV4IGV4Y2ggcHV0IDE1
+IGFuZCAxNyBtdWwgU3RyMSBleGNoIDMgaW5kZXggMSBhZGQgZXhjaCBwdXQKCQkJCTIgc3ViIGR1cCAw
+IGxlezAgbHQgV2lkIGV4Y2h7ZXhjaCAxIHN1YiBleGNofWlmfWlmIGV4Y2ggMiBhZGQgZXhjaAoJCQkJ
+fWZvcmFsbC9MaW0gZXhjaCBkZWYgU3RyMSBleGNoIDAgZXhjaCBnZXRpbnRlcnZhbAoJCQl9ZGVmCgkJ
+fWlmZWxzZQoJCS9PcHNbey4zIG11bCBhZGQgMX17LjU5IG11bCBhZGQgMn17LjExIG11bCBhZGQgcm91
+bmQgY3ZpIFJlcyBleGNoIDIgaW5kZXggZXhjaCBwdXQgMSBhZGQgMC4wIDB9XWRlZi9WYWwgMC4wIGRl
+Zi9QaGFzZSAwIGRlZgoJCXswIFZhbCBQaGFzZSBQcm9jL1JlcyBVbnBhY2t7ZXhjaCBPcHMgZXhjaCBn
+ZXQgZXhlY31mb3JhbGwvUGhhc2UgZXhjaCBkZWYvVmFsIGV4Y2ggZGVmIFJlcyBleGNoIDAgZXhjaCBn
+ZXRpbnRlcnZhbH0KCQlpbWFnZSBlbmQgcmVzdG9yZX1pZmVsc2V9aWZlbHNlCgl9X19OWGJkZWYKCS9u
+eHNldHJnYmNvbG9ye3NldHJnYmNvbG9yfV9fTlhiZGVmIC9ueHNldGdyYXl7c2V0Z3JheX1fX05YYmRl
+ZgoJL3NldHBhdHRlcm57cG9wIC41IHNldGdyYXl9X19OWGJkZWYKCS9fTlhDYWxpYnJhdGVkSW1hZ2V7
+ZHVwIDEgZXEge3BvcCBwb3AgaW1hZ2V9e2NvbG9yaW1hZ2V9aWZlbHNlIHBvcH1fX05YYmRlZgp9IGlm
+ZWxzZQovX05YU2V0Q01ZS09yUkdCIHdoZXJle3BvcH17CgltYXJre3N5c3RlbWRpY3QgL2N1cnJlbnR3
+aW5kb3cgZ2V0IGV4ZWN9c3RvcHBlZAoJe3twb3AgcG9wIHBvcCBzZXRjbXlrY29sb3J9fXt7bnhzZXRy
+Z2Jjb2xvciBwb3AgcG9wIHBvcCBwb3B9fWlmZWxzZSAvX05YU2V0Q01ZS09yUkdCIGV4Y2ggZGVmIGNs
+ZWFydG9tYXJrCn1pZmVsc2UKJSVFbmRQcm9jU2V0Cgpnc2F2ZQogL19fTlhiYXNlbWF0cml4IG1hdHJp
+eCBjdXJyZW50bWF0cml4IGRlZgpncmVzdG9yZQolJUVuZFByb2xvZwolJUJlZ2luU2V0dXAKJSVFbmRT
+ZXR1cAowIDAgMjk3IDIxNiByZWN0Y2xpcApbMSAwIDAgLTEgLTYzIDI0M10gY29uY2F0CjYzIDI3IDI5
+NyAyMTYgcmVjdGNsaXAKMSBueHNldGdyYXkKNjMgMjcgMjk3IDIxNiByZWN0ZmlsbAowLjMzMzMzOCBu
+eHNldGdyYXkKZ3NhdmUKMC4zMzMzMzggbnhzZXRncmF5Cjg1IDU4IDE4IDI3IHJlY3RjbGlwCjEgc2V0
+bGluZXdpZHRoCjg1LjUgNTguNSAxNyAyNiByZWN0c3Ryb2tlCmdyZXN0b3JlCjg2IDU5IDE2IDI1IHJl
+Y3RmaWxsCjEgbnhzZXRncmF5CjgyIDU1IDE2IDI1IHJlY3RmaWxsCmdzYXZlCjgxIDU0IDE4IDI3IHJl
+Y3RjbGlwCjAgbnhzZXRncmF5CjEgc2V0bGluZXdpZHRoCjgxLjUgNTQuNSAxNyAyNiByZWN0c3Ryb2tl
+CmdyZXN0b3JlCjAuMzMzMzM4IG54c2V0Z3JheQpnc2F2ZQowLjMzMzMzOCBueHNldGdyYXkKMTEyIDU4
+IDE4IDI3IHJlY3RjbGlwCjEgc2V0bGluZXdpZHRoCjExMi41IDU4LjUgMTcgMjYgcmVjdHN0cm9rZQpn
+cmVzdG9yZQoxMTMgNTkgMTYgMjUgcmVjdGZpbGwKMSBueHNldGdyYXkKMTA5IDU1IDE2IDI1IHJlY3Rm
+aWxsCmdzYXZlCjEwOCA1NCAxOCAyNyByZWN0Y2xpcAowIG54c2V0Z3JheQoxIHNldGxpbmV3aWR0aAox
+MDguNSA1NC41IDE3IDI2IHJlY3RzdHJva2UKZ3Jlc3RvcmUKMC4zMzMzMzggbnhzZXRncmF5CmdzYXZl
+CjAuMzMzMzM4IG54c2V0Z3JheQoxMjEgNTggMTggMjcgcmVjdGNsaXAKMSBzZXRsaW5ld2lkdGgKMTIx
+LjUgNTguNSAxNyAyNiByZWN0c3Ryb2tlCmdyZXN0b3JlCjEyMiA1OSAxNiAyNSByZWN0ZmlsbAoxIG54
+c2V0Z3JheQoxMTggNTUgMTYgMjUgcmVjdGZpbGwKZ3NhdmUKMTE3IDU0IDE4IDI3IHJlY3RjbGlwCjAg
+bnhzZXRncmF5CjEgc2V0bGluZXdpZHRoCjExNy41IDU0LjUgMTcgMjYgcmVjdHN0cm9rZQpncmVzdG9y
+ZQowLjMzMzMzOCBueHNldGdyYXkKZ3NhdmUKMC4zMzMzMzggbnhzZXRncmF5CjEzMCA1OCAxOCAyNyBy
+ZWN0Y2xpcAoxIHNldGxpbmV3aWR0aAoxMzAuNSA1OC41IDE3IDI2IHJlY3RzdHJva2UKZ3Jlc3RvcmUK
+MTMxIDU5IDE2IDI1IHJlY3RmaWxsCjEgbnhzZXRncmF5CjEyNyA1NSAxNiAyNSByZWN0ZmlsbApnc2F2
+ZQoxMjYgNTQgMTggMjcgcmVjdGNsaXAKMCBueHNldGdyYXkKMSBzZXRsaW5ld2lkdGgKMTI2LjUgNTQu
+NSAxNyAyNiByZWN0c3Ryb2tlCmdyZXN0b3JlCjAuMzMzMzM4IG54c2V0Z3JheQpnc2F2ZQowLjMzMzMz
+OCBueHNldGdyYXkKMTM5IDU4IDE4IDI3IHJlY3RjbGlwCjEgc2V0bGluZXdpZHRoCjEzOS41IDU4LjUg
+MTcgMjYgcmVjdHN0cm9rZQpncmVzdG9yZQoxNDAgNTkgMTYgMjUgcmVjdGZpbGwKMSBueHNldGdyYXkK
+MTM2IDU1IDE2IDI1IHJlY3RmaWxsCmdzYXZlCjEzNSA1NCAxOCAyNyByZWN0Y2xpcAowIG54c2V0Z3Jh
+eQoxIHNldGxpbmV3aWR0aAoxMzUuNSA1NC41IDE3IDI2IHJlY3RzdHJva2UKZ3Jlc3RvcmUKMC4zMzMz
+MzggbnhzZXRncmF5CmdzYXZlCjAuMzMzMzM4IG54c2V0Z3JheQoxNDggNTggMTggMjcgcmVjdGNsaXAK
+MSBzZXRsaW5ld2lkdGgKMTQ4LjUgNTguNSAxNyAyNiByZWN0c3Ryb2tlCmdyZXN0b3JlCjE0OSA1OSAx
+NiAyNSByZWN0ZmlsbAoxIG54c2V0Z3JheQoxNDUgNTUgMTYgMjUgcmVjdGZpbGwKZ3NhdmUKMTQ0IDU0
+IDE4IDI3IHJlY3RjbGlwCjAgbnhzZXRncmF5CjEgc2V0bGluZXdpZHRoCjE0NC41IDU0LjUgMTcgMjYg
+cmVjdHN0cm9rZQpncmVzdG9yZQowLjMzMzMzOCBueHNldGdyYXkKZ3NhdmUKMC4zMzMzMzggbnhzZXRn
+cmF5CjE1NyA1OCAxOCAyNyByZWN0Y2xpcAoxIHNldGxpbmV3aWR0aAoxNTcuNSA1OC41IDE3IDI2IHJl
+Y3RzdHJva2UKZ3Jlc3RvcmUKMTU4IDU5IDE2IDI1IHJlY3RmaWxsCjEgbnhzZXRncmF5CjE1NCA1NSAx
+NiAyNSByZWN0ZmlsbApnc2F2ZQoxNTMgNTQgMTggMjcgcmVjdGNsaXAKMCBueHNldGdyYXkKMSBzZXRs
+aW5ld2lkdGgKMTUzLjUgNTQuNSAxNyAyNiByZWN0c3Ryb2tlCmdyZXN0b3JlCjAuMzMzMzM4IG54c2V0
+Z3JheQpnc2F2ZQowLjMzMzMzOCBueHNldGdyYXkKMTY2IDU4IDE4IDI3IHJlY3RjbGlwCjEgc2V0bGlu
+ZXdpZHRoCjE2Ni41IDU4LjUgMTcgMjYgcmVjdHN0cm9rZQpncmVzdG9yZQoxNjcgNTkgMTYgMjUgcmVj
+dGZpbGwKMSBueHNldGdyYXkKMTYzIDU1IDE2IDI1IHJlY3RmaWxsCmdzYXZlCjE2MiA1NCAxOCAyNyBy
+ZWN0Y2xpcAowIG54c2V0Z3JheQoxIHNldGxpbmV3aWR0aAoxNjIuNSA1NC41IDE3IDI2IHJlY3RzdHJv
+a2UKZ3Jlc3RvcmUKMC4zMzMzMzggbnhzZXRncmF5CmdzYXZlCjAuMzMzMzM4IG54c2V0Z3JheQoxNzUg
+NTggMTggMjcgcmVjdGNsaXAKMSBzZXRsaW5ld2lkdGgKMTc1LjUgNTguNSAxNyAyNiByZWN0c3Ryb2tl
+CmdyZXN0b3JlCjE3NiA1OSAxNiAyNSByZWN0ZmlsbAoxIG54c2V0Z3JheQoxNzIgNTUgMTYgMjUgcmVj
+dGZpbGwKZ3NhdmUKMTcxIDU0IDE4IDI3IHJlY3RjbGlwCjAgbnhzZXRncmF5CjEgc2V0bGluZXdpZHRo
+CjE3MS41IDU0LjUgMTcgMjYgcmVjdHN0cm9rZQpncmVzdG9yZQowLjMzMzMzOCBueHNldGdyYXkKZ3Nh
+dmUKMC4zMzMzMzggbnhzZXRncmF5CjE4NCA1OCAxOCAyNyByZWN0Y2xpcAoxIHNldGxpbmV3aWR0aAox
+ODQuNSA1OC41IDE3IDI2IHJlY3RzdHJva2UKZ3Jlc3RvcmUKMTg1IDU5IDE2IDI1IHJlY3RmaWxsCjEg
+bnhzZXRncmF5CjE4MSA1NSAxNiAyNSByZWN0ZmlsbApnc2F2ZQoxODAgNTQgMTggMjcgcmVjdGNsaXAK
+MCBueHNldGdyYXkKMSBzZXRsaW5ld2lkdGgKMTgwLjUgNTQuNSAxNyAyNiByZWN0c3Ryb2tlCmdyZXN0
+b3JlCjAuMzMzMzM4IG54c2V0Z3JheQpnc2F2ZQowLjMzMzMzOCBueHNldGdyYXkKMTkzIDU4IDE4IDI3
+IHJlY3RjbGlwCjEgc2V0bGluZXdpZHRoCjE5My41IDU4LjUgMTcgMjYgcmVjdHN0cm9rZQpncmVzdG9y
+ZQoxOTQgNTkgMTYgMjUgcmVjdGZpbGwKMSBueHNldGdyYXkKMTkwIDU1IDE2IDI1IHJlY3RmaWxsCmdz
+YXZlCjE4OSA1NCAxOCAyNyByZWN0Y2xpcAowIG54c2V0Z3JheQoxIHNldGxpbmV3aWR0aAoxODkuNSA1
+NC41IDE3IDI2IHJlY3RzdHJva2UKZ3Jlc3RvcmUKMC4zMzMzMzggbnhzZXRncmF5CmdzYXZlCjAuMzMz
+MzM4IG54c2V0Z3JheQoyMDIgNTggMTggMjcgcmVjdGNsaXAKMSBzZXRsaW5ld2lkdGgKMjAyLjUgNTgu
+NSAxNyAyNiByZWN0c3Ryb2tlCmdyZXN0b3JlCjIwMyA1OSAxNiAyNSByZWN0ZmlsbAoxIG54c2V0Z3Jh
+eQoxOTkgNTUgMTYgMjUgcmVjdGZpbGwKZ3NhdmUKMTk4IDU0IDE4IDI3IHJlY3RjbGlwCjAgbnhzZXRn
+cmF5CjEgc2V0bGluZXdpZHRoCjE5OC41IDU0LjUgMTcgMjYgcmVjdHN0cm9rZQpncmVzdG9yZQowLjMz
+MzMzOCBueHNldGdyYXkKZ3NhdmUKMC4zMzMzMzggbnhzZXRncmF5CjIxMSA1OCAxOCAyNyByZWN0Y2xp
+cAoxIHNldGxpbmV3aWR0aAoyMTEuNSA1OC41IDE3IDI2IHJlY3RzdHJva2UKZ3Jlc3RvcmUKMjEyIDU5
+IDE2IDI1IHJlY3RmaWxsCjEgbnhzZXRncmF5CjIwOCA1NSAxNiAyNSByZWN0ZmlsbApnc2F2ZQoyMDcg
+NTQgMTggMjcgcmVjdGNsaXAKMCBueHNldGdyYXkKMSBzZXRsaW5ld2lkdGgKMjA3LjUgNTQuNSAxNyAy
+NiByZWN0c3Ryb2tlCmdyZXN0b3JlCjAuMzMzMzM4IG54c2V0Z3JheQpnc2F2ZQowLjMzMzMzOCBueHNl
+dGdyYXkKODUgMTEyIDE4IDI3IHJlY3RjbGlwCjEgc2V0bGluZXdpZHRoCjg1LjUgMTEyLjUgMTcgMjYg
+cmVjdHN0cm9rZQpncmVzdG9yZQo4NiAxMTMgMTYgMjUgcmVjdGZpbGwKMSBueHNldGdyYXkKODIgMTA5
+IDE2IDI1IHJlY3RmaWxsCmdzYXZlCjgxIDEwOCAxOCAyNyByZWN0Y2xpcAowIG54c2V0Z3JheQoxIHNl
+dGxpbmV3aWR0aAo4MS41IDEwOC41IDE3IDI2IHJlY3RzdHJva2UKZ3Jlc3RvcmUKMC4zMzMzMzggbnhz
+ZXRncmF5CmdzYXZlCjAuMzMzMzM4IG54c2V0Z3JheQoxMTIgMTEyIDE4IDI3IHJlY3RjbGlwCjEgc2V0
+bGluZXdpZHRoCjExMi41IDExMi41IDE3IDI2IHJlY3RzdHJva2UKZ3Jlc3RvcmUKMTEzIDExMyAxNiAy
+NSByZWN0ZmlsbAoxIG54c2V0Z3JheQoxMDkgMTA5IDE2IDI1IHJlY3RmaWxsCmdzYXZlCjEwOCAxMDgg
+MTggMjcgcmVjdGNsaXAKMCBueHNldGdyYXkKMSBzZXRsaW5ld2lkdGgKMTA4LjUgMTA4LjUgMTcgMjYg
+cmVjdHN0cm9rZQpncmVzdG9yZQowLjMzMzMzOCBueHNldGdyYXkKZ3NhdmUKMC4zMzMzMzggbnhzZXRn
+cmF5CjEzOSAxMTIgMTggMjcgcmVjdGNsaXAKMSBzZXRsaW5ld2lkdGgKMTM5LjUgMTEyLjUgMTcgMjYg
+cmVjdHN0cm9rZQpncmVzdG9yZQoxNDAgMTEzIDE2IDI1IHJlY3RmaWxsCjEgbnhzZXRncmF5CjEzNiAx
+MDkgMTYgMjUgcmVjdGZpbGwKZ3NhdmUKMTM1IDEwOCAxOCAyNyByZWN0Y2xpcAowIG54c2V0Z3JheQox
+IHNldGxpbmV3aWR0aAoxMzUuNSAxMDguNSAxNyAyNiByZWN0c3Ryb2tlCmdyZXN0b3JlCjAuMzMzMzM4
+IG54c2V0Z3JheQpnc2F2ZQowLjMzMzMzOCBueHNldGdyYXkKMTY2IDExMiAxOCAyNyByZWN0Y2xpcAox
+IHNldGxpbmV3aWR0aAoxNjYuNSAxMTIuNSAxNyAyNiByZWN0c3Ryb2tlCmdyZXN0b3JlCjE2NyAxMTMg
+MTYgMjUgcmVjdGZpbGwKMSBueHNldGdyYXkKMTYzIDEwOSAxNiAyNSByZWN0ZmlsbApnc2F2ZQoxNjIg
+MTA4IDE4IDI3IHJlY3RjbGlwCjAgbnhzZXRncmF5CjEgc2V0bGluZXdpZHRoCjE2Mi41IDEwOC41IDE3
+IDI2IHJlY3RzdHJva2UKZ3Jlc3RvcmUKMC4zMzMzMzggbnhzZXRncmF5CmdzYXZlCjAuMzMzMzM4IG54
+c2V0Z3JheQoxOTMgMTEyIDE4IDI3IHJlY3RjbGlwCjEgc2V0bGluZXdpZHRoCjE5My41IDExMi41IDE3
+IDI2IHJlY3RzdHJva2UKZ3Jlc3RvcmUKMTk0IDExMyAxNiAyNSByZWN0ZmlsbAoxIG54c2V0Z3JheQox
+OTAgMTA5IDE2IDI1IHJlY3RmaWxsCmdzYXZlCjE4OSAxMDggMTggMjcgcmVjdGNsaXAKMCBueHNldGdy
+YXkKMSBzZXRsaW5ld2lkdGgKMTg5LjUgMTA4LjUgMTcgMjYgcmVjdHN0cm9rZQpncmVzdG9yZQowLjMz
+MzMzOCBueHNldGdyYXkKZ3NhdmUKMC4zMzMzMzggbnhzZXRncmF5CjIyMCAxMTIgMTggMjcgcmVjdGNs
+aXAKMSBzZXRsaW5ld2lkdGgKMjIwLjUgMTEyLjUgMTcgMjYgcmVjdHN0cm9rZQpncmVzdG9yZQoyMjEg
+MTEzIDE2IDI1IHJlY3RmaWxsCjEgbnhzZXRncmF5CjIxNyAxMDkgMTYgMjUgcmVjdGZpbGwKZ3NhdmUK
+MjE2IDEwOCAxOCAyNyByZWN0Y2xpcAowIG54c2V0Z3JheQoxIHNldGxpbmV3aWR0aAoyMTYuNSAxMDgu
+NSAxNyAyNiByZWN0c3Ryb2tlCmdyZXN0b3JlCjAuMzMzMzM4IG54c2V0Z3JheQpnc2F2ZQowLjMzMzMz
+OCBueHNldGdyYXkKMjQ3IDExMiAxOCAyNyByZWN0Y2xpcAoxIHNldGxpbmV3aWR0aAoyNDcuNSAxMTIu
+NSAxNyAyNiByZWN0c3Ryb2tlCmdyZXN0b3JlCjI0OCAxMTMgMTYgMjUgcmVjdGZpbGwKMSBueHNldGdy
+YXkKMjQ0IDEwOSAxNiAyNSByZWN0ZmlsbApnc2F2ZQoyNDMgMTA4IDE4IDI3IHJlY3RjbGlwCjAgbnhz
+ZXRncmF5CjEgc2V0bGluZXdpZHRoCjI0My41IDEwOC41IDE3IDI2IHJlY3RzdHJva2UKZ3Jlc3RvcmUK
+MC4zMzMzMzggbnhzZXRncmF5CmdzYXZlCjAuMzMzMzM4IG54c2V0Z3JheQoyNzQgMTEyIDE4IDI3IHJl
+Y3RjbGlwCjEgc2V0bGluZXdpZHRoCjI3NC41IDExMi41IDE3IDI2IHJlY3RzdHJva2UKZ3Jlc3RvcmUK
+Mjc1IDExMyAxNiAyNSByZWN0ZmlsbAoxIG54c2V0Z3JheQoyNzEgMTA5IDE2IDI1IHJlY3RmaWxsCmdz
+YXZlCjI3MCAxMDggMTggMjcgcmVjdGNsaXAKMCBueHNldGdyYXkKMSBzZXRsaW5ld2lkdGgKMjcwLjUg
+MTA4LjUgMTcgMjYgcmVjdHN0cm9rZQpncmVzdG9yZQowLjMzMzMzOCBueHNldGdyYXkKZ3NhdmUKMC4z
+MzMzMzggbnhzZXRncmF5CjMwMSAxMTIgMTggMjcgcmVjdGNsaXAKMSBzZXRsaW5ld2lkdGgKMzAxLjUg
+MTEyLjUgMTcgMjYgcmVjdHN0cm9rZQpncmVzdG9yZQozMDIgMTEzIDE2IDI1IHJlY3RmaWxsCjEgbnhz
+ZXRncmF5CjI5OCAxMDkgMTYgMjUgcmVjdGZpbGwKZ3NhdmUKMjk3IDEwOCAxOCAyNyByZWN0Y2xpcAow
+IG54c2V0Z3JheQoxIHNldGxpbmV3aWR0aAoyOTcuNSAxMDguNSAxNyAyNiByZWN0c3Ryb2tlCmdyZXN0
+b3JlCjAuMzMzMzM4IG54c2V0Z3JheQpnc2F2ZQowLjMzMzMzOCBueHNldGdyYXkKMzI4IDExMiAxOCAy
+NyByZWN0Y2xpcAoxIHNldGxpbmV3aWR0aAozMjguNSAxMTIuNSAxNyAyNiByZWN0c3Ryb2tlCmdyZXN0
+b3JlCjMyOSAxMTMgMTYgMjUgcmVjdGZpbGwKMSBueHNldGdyYXkKMzI1IDEwOSAxNiAyNSByZWN0Zmls
+bApnc2F2ZQozMjQgMTA4IDE4IDI3IHJlY3RjbGlwCjAgbnhzZXRncmF5CjEgc2V0bGluZXdpZHRoCjMy
+NC41IDEwOC41IDE3IDI2IHJlY3RzdHJva2UKZ3Jlc3RvcmUKMC4zMzMzMzggbnhzZXRncmF5CmdzYXZl
+CjAuMzMzMzM4IG54c2V0Z3JheQoxMTIgMjAyIDE4IDI3IHJlY3RjbGlwCjEgc2V0bGluZXdpZHRoCjEx
+Mi41IDIwMi41IDE3IDI2IHJlY3RzdHJva2UKZ3Jlc3RvcmUKMTEzIDIwMyAxNiAyNSByZWN0ZmlsbAox
+IG54c2V0Z3JheQoxMDkgMTk5IDE2IDI1IHJlY3RmaWxsCmdzYXZlCjEwOCAxOTggMTggMjcgcmVjdGNs
+aXAKMCBueHNldGdyYXkKMSBzZXRsaW5ld2lkdGgKMTA4LjUgMTk4LjUgMTcgMjYgcmVjdHN0cm9rZQpn
+cmVzdG9yZQowLjMzMzMzOCBueHNldGdyYXkKZ3NhdmUKMC4zMzMzMzggbnhzZXRncmF5CjEzOSAyMDIg
+MTggMjcgcmVjdGNsaXAKMSBzZXRsaW5ld2lkdGgKMTM5LjUgMjAyLjUgMTcgMjYgcmVjdHN0cm9rZQpn
+cmVzdG9yZQoxNDAgMjAzIDE2IDI1IHJlY3RmaWxsCjEgbnhzZXRncmF5CjEzNiAxOTkgMTYgMjUgcmVj
+dGZpbGwKZ3NhdmUKMTM1IDE5OCAxOCAyNyByZWN0Y2xpcAowIG54c2V0Z3JheQoxIHNldGxpbmV3aWR0
+aAoxMzUuNSAxOTguNSAxNyAyNiByZWN0c3Ryb2tlCmdyZXN0b3JlCjAuMzMzMzM4IG54c2V0Z3JheQpn
+c2F2ZQowLjMzMzMzOCBueHNldGdyYXkKMTY2IDIwMiAxOCAyNyByZWN0Y2xpcAoxIHNldGxpbmV3aWR0
+aAoxNjYuNSAyMDIuNSAxNyAyNiByZWN0c3Ryb2tlCmdyZXN0b3JlCjE2NyAyMDMgMTYgMjUgcmVjdGZp
+bGwKMSBueHNldGdyYXkKMTYzIDE5OSAxNiAyNSByZWN0ZmlsbApnc2F2ZQoxNjIgMTk4IDE4IDI3IHJl
+Y3RjbGlwCjAgbnhzZXRncmF5CjEgc2V0bGluZXdpZHRoCjE2Mi41IDE5OC41IDE3IDI2IHJlY3RzdHJv
+a2UKZ3Jlc3RvcmUKMC4zMzMzMzggbnhzZXRncmF5CmdzYXZlCjAuMzMzMzM4IG54c2V0Z3JheQoxOTMg
+MjAyIDE4IDI3IHJlY3RjbGlwCjEgc2V0bGluZXdpZHRoCjE5My41IDIwMi41IDE3IDI2IHJlY3RzdHJv
+a2UKZ3Jlc3RvcmUKMTk0IDIwMyAxNiAyNSByZWN0ZmlsbAoxIG54c2V0Z3JheQoxOTAgMTk5IDE2IDI1
+IHJlY3RmaWxsCmdzYXZlCjE4OSAxOTggMTggMjcgcmVjdGNsaXAKMCBueHNldGdyYXkKMSBzZXRsaW5l
+d2lkdGgKMTg5LjUgMTk4LjUgMTcgMjYgcmVjdHN0cm9rZQpncmVzdG9yZQowLjMzMzMzOCBueHNldGdy
+YXkKZ3NhdmUKMC4zMzMzMzggbnhzZXRncmF5CjIyMCAyMDIgMTggMjcgcmVjdGNsaXAKMSBzZXRsaW5l
+d2lkdGgKMjIwLjUgMjAyLjUgMTcgMjYgcmVjdHN0cm9rZQpncmVzdG9yZQoyMjEgMjAzIDE2IDI1IHJl
+Y3RmaWxsCjEgbnhzZXRncmF5CjIxNyAxOTkgMTYgMjUgcmVjdGZpbGwKZ3NhdmUKMjE2IDE5OCAxOCAy
+NyByZWN0Y2xpcAowIG54c2V0Z3JheQoxIHNldGxpbmV3aWR0aAoyMTYuNSAxOTguNSAxNyAyNiByZWN0
+c3Ryb2tlCmdyZXN0b3JlCjAuMzMzMzM4IG54c2V0Z3JheQpnc2F2ZQowLjMzMzMzOCBueHNldGdyYXkK
+MjQ3IDIwMiAxOCAyNyByZWN0Y2xpcAoxIHNldGxpbmV3aWR0aAoyNDcuNSAyMDIuNSAxNyAyNiByZWN0
+c3Ryb2tlCmdyZXN0b3JlCjI0OCAyMDMgMTYgMjUgcmVjdGZpbGwKMSBueHNldGdyYXkKMjQ0IDE5OSAx
+NiAyNSByZWN0ZmlsbApnc2F2ZQoyNDMgMTk4IDE4IDI3IHJlY3RjbGlwCjAgbnhzZXRncmF5CjEgc2V0
+bGluZXdpZHRoCjI0My41IDE5OC41IDE3IDI2IHJlY3RzdHJva2UKZ3Jlc3RvcmUKMC4zMzMzMzggbnhz
+ZXRncmF5CmdzYXZlCjAuMzMzMzM4IG54c2V0Z3JheQoyNzQgMjAyIDE4IDI3IHJlY3RjbGlwCjEgc2V0
+bGluZXdpZHRoCjI3NC41IDIwMi41IDE3IDI2IHJlY3RzdHJva2UKZ3Jlc3RvcmUKMjc1IDIwMyAxNiAy
+NSByZWN0ZmlsbAoxIG54c2V0Z3JheQoyNzEgMTk5IDE2IDI1IHJlY3RmaWxsCmdzYXZlCjI3MCAxOTgg
+MTggMjcgcmVjdGNsaXAKMCBueHNldGdyYXkKMSBzZXRsaW5ld2lkdGgKMjcwLjUgMTk4LjUgMTcgMjYg
+cmVjdHN0cm9rZQpncmVzdG9yZQowLjMzMzMzOCBueHNldGdyYXkKZ3NhdmUKMC4zMzMzMzggbnhzZXRn
+cmF5CjMwMSAyMDIgMTggMjcgcmVjdGNsaXAKMSBzZXRsaW5ld2lkdGgKMzAxLjUgMjAyLjUgMTcgMjYg
+cmVjdHN0cm9rZQpncmVzdG9yZQozMDIgMjAzIDE2IDI1IHJlY3RmaWxsCjEgbnhzZXRncmF5CjI5OCAx
+OTkgMTYgMjUgcmVjdGZpbGwKZ3NhdmUKMjk3IDE5OCAxOCAyNyByZWN0Y2xpcAowIG54c2V0Z3JheQox
+IHNldGxpbmV3aWR0aAoyOTcuNSAxOTguNSAxNyAyNiByZWN0c3Ryb2tlCmdyZXN0b3JlCmdzYXZlCi9I
+ZWx2ZXRpY2EgZmluZGZvbnQgMTIgc2NhbGVmb250IFsxIDAgMCAtMSAwIDBdIG1ha2Vmb250CjEwCmV4
+Y2gKZGVmaW5ldXNlcm9iamVjdAoxMCBleGVjdXNlcm9iamVjdCBzZXRmb250CjAgbnhzZXRncmF5CjEw
+IGV4ZWN1c2Vyb2JqZWN0IHNldGZvbnQKMCBueHNldGdyYXkKNzUgNDkgbW92ZXRvIChTdG9jaykgc2hv
+dwpncmVzdG9yZQpnc2F2ZQoxMCBleGVjdXNlcm9iamVjdCBzZXRmb250CjAgbnhzZXRncmF5CjEwIGV4
+ZWN1c2Vyb2JqZWN0IHNldGZvbnQKMCBueHNldGdyYXkKMTM4IDQ5IG1vdmV0byAoRGlzY2FyZHMpIHNo
+b3cKZ3Jlc3RvcmUKZ3NhdmUKMTAgZXhlY3VzZXJvYmplY3Qgc2V0Zm9udAowIG54c2V0Z3JheQoxMCBl
+eGVjdXNlcm9iamVjdCBzZXRmb250CjAgbnhzZXRncmF5CjE3OCAxOTMgbW92ZXRvIChGb3VuZGF0aW9u
+cykgc2hvdwpnc2F2ZQoxNzggMTgxIDc1IDE2IHJlY3RjbGlwCjE3OCAyMDggbW92ZXRvIChzKSBzaG93
+CmdyZXN0b3JlCmdyZXN0b3JlCmdzYXZlCjEwIGV4ZWN1c2Vyb2JqZWN0IHNldGZvbnQKMCBueHNldGdy
+YXkKMTAgZXhlY3VzZXJvYmplY3Qgc2V0Zm9udAowIG54c2V0Z3JheQoxODcgMTAzIG1vdmV0byAoVGFi
+bGVhdSkgc2hvdwpncmVzdG9yZQowLjMzMzMzOCBueHNldGdyYXkKZ3NhdmUKMC4zMzMzMzggbnhzZXRn
+cmF5Cjg1IDEyMSAxOCAyNyByZWN0Y2xpcAoxIHNldGxpbmV3aWR0aAo4NS41IDEyMS41IDE3IDI2IHJl
+Y3RzdHJva2UKZ3Jlc3RvcmUKODYgMTIyIDE2IDI1IHJlY3RmaWxsCjEgbnhzZXRncmF5CjgyIDExOCAx
+NiAyNSByZWN0ZmlsbApnc2F2ZQo4MSAxMTcgMTggMjcgcmVjdGNsaXAKMCBueHNldGdyYXkKMSBzZXRs
+aW5ld2lkdGgKODEuNSAxMTcuNSAxNyAyNiByZWN0c3Ryb2tlCmdyZXN0b3JlCjAuMzMzMzM4IG54c2V0
+Z3JheQpnc2F2ZQowLjMzMzMzOCBueHNldGdyYXkKMTEyIDEyMSAxOCAyNyByZWN0Y2xpcAoxIHNldGxp
+bmV3aWR0aAoxMTIuNSAxMjEuNSAxNyAyNiByZWN0c3Ryb2tlCmdyZXN0b3JlCjExMyAxMjIgMTYgMjUg
+cmVjdGZpbGwKMSBueHNldGdyYXkKMTA5IDExOCAxNiAyNSByZWN0ZmlsbApnc2F2ZQoxMDggMTE3IDE4
+IDI3IHJlY3RjbGlwCjAgbnhzZXRncmF5CjEgc2V0bGluZXdpZHRoCjEwOC41IDExNy41IDE3IDI2IHJl
+Y3RzdHJva2UKZ3Jlc3RvcmUKMC4zMzMzMzggbnhzZXRncmF5CmdzYXZlCjAuMzMzMzM4IG54c2V0Z3Jh
+eQoxMzkgMTIxIDE4IDI3IHJlY3RjbGlwCjEgc2V0bGluZXdpZHRoCjEzOS41IDEyMS41IDE3IDI2IHJl
+Y3RzdHJva2UKZ3Jlc3RvcmUKMTQwIDEyMiAxNiAyNSByZWN0ZmlsbAoxIG54c2V0Z3JheQoxMzYgMTE4
+IDE2IDI1IHJlY3RmaWxsCmdzYXZlCjEzNSAxMTcgMTggMjcgcmVjdGNsaXAKMCBueHNldGdyYXkKMSBz
+ZXRsaW5ld2lkdGgKMTM1LjUgMTE3LjUgMTcgMjYgcmVjdHN0cm9rZQpncmVzdG9yZQowLjMzMzMzOCBu
+eHNldGdyYXkKZ3NhdmUKMC4zMzMzMzggbnhzZXRncmF5CjE2NiAxMjEgMTggMjcgcmVjdGNsaXAKMSBz
+ZXRsaW5ld2lkdGgKMTY2LjUgMTIxLjUgMTcgMjYgcmVjdHN0cm9rZQpncmVzdG9yZQoxNjcgMTIyIDE2
+IDI1IHJlY3RmaWxsCjEgbnhzZXRncmF5CjE2MyAxMTggMTYgMjUgcmVjdGZpbGwKZ3NhdmUKMTYyIDEx
+NyAxOCAyNyByZWN0Y2xpcAowIG54c2V0Z3JheQoxIHNldGxpbmV3aWR0aAoxNjIuNSAxMTcuNSAxNyAy
+NiByZWN0c3Ryb2tlCmdyZXN0b3JlCjAuMzMzMzM4IG54c2V0Z3JheQpnc2F2ZQowLjMzMzMzOCBueHNl
+dGdyYXkKMTkzIDEyMSAxOCAyNyByZWN0Y2xpcAoxIHNldGxpbmV3aWR0aAoxOTMuNSAxMjEuNSAxNyAy
+NiByZWN0c3Ryb2tlCmdyZXN0b3JlCjE5NCAxMjIgMTYgMjUgcmVjdGZpbGwKMSBueHNldGdyYXkKMTkw
+IDExOCAxNiAyNSByZWN0ZmlsbApnc2F2ZQoxODkgMTE3IDE4IDI3IHJlY3RjbGlwCjAgbnhzZXRncmF5
+CjEgc2V0bGluZXdpZHRoCjE4OS41IDExNy41IDE3IDI2IHJlY3RzdHJva2UKZ3Jlc3RvcmUKMC4zMzMz
+MzggbnhzZXRncmF5CmdzYXZlCjAuMzMzMzM4IG54c2V0Z3JheQoyMjAgMTIxIDE4IDI3IHJlY3RjbGlw
+CjEgc2V0bGluZXdpZHRoCjIyMC41IDEyMS41IDE3IDI2IHJlY3RzdHJva2UKZ3Jlc3RvcmUKMjIxIDEy
+MiAxNiAyNSByZWN0ZmlsbAoxIG54c2V0Z3JheQoyMTcgMTE4IDE2IDI1IHJlY3RmaWxsCmdzYXZlCjIx
+NiAxMTcgMTggMjcgcmVjdGNsaXAKMCBueHNldGdyYXkKMSBzZXRsaW5ld2lkdGgKMjE2LjUgMTE3LjUg
+MTcgMjYgcmVjdHN0cm9rZQpncmVzdG9yZQowLjMzMzMzOCBueHNldGdyYXkKZ3NhdmUKMC4zMzMzMzgg
+bnhzZXRncmF5CjI0NyAxMjEgMTggMjcgcmVjdGNsaXAKMSBzZXRsaW5ld2lkdGgKMjQ3LjUgMTIxLjUg
+MTcgMjYgcmVjdHN0cm9rZQpncmVzdG9yZQoyNDggMTIyIDE2IDI1IHJlY3RmaWxsCjEgbnhzZXRncmF5
+CjI0NCAxMTggMTYgMjUgcmVjdGZpbGwKZ3NhdmUKMjQzIDExNyAxOCAyNyByZWN0Y2xpcAowIG54c2V0
+Z3JheQoxIHNldGxpbmV3aWR0aAoyNDMuNSAxMTcuNSAxNyAyNiByZWN0c3Ryb2tlCmdyZXN0b3JlCjAu
+MzMzMzM4IG54c2V0Z3JheQpnc2F2ZQowLjMzMzMzOCBueHNldGdyYXkKMjc0IDEyMSAxOCAyNyByZWN0
+Y2xpcAoxIHNldGxpbmV3aWR0aAoyNzQuNSAxMjEuNSAxNyAyNiByZWN0c3Ryb2tlCmdyZXN0b3JlCjI3
+NSAxMjIgMTYgMjUgcmVjdGZpbGwKMSBueHNldGdyYXkKMjcxIDExOCAxNiAyNSByZWN0ZmlsbApnc2F2
+ZQoyNzAgMTE3IDE4IDI3IHJlY3RjbGlwCjAgbnhzZXRncmF5CjEgc2V0bGluZXdpZHRoCjI3MC41IDEx
+Ny41IDE3IDI2IHJlY3RzdHJva2UKZ3Jlc3RvcmUKMC4zMzMzMzggbnhzZXRncmF5CmdzYXZlCjAuMzMz
+MzM4IG54c2V0Z3JheQozMDEgMTIxIDE4IDI3IHJlY3RjbGlwCjEgc2V0bGluZXdpZHRoCjMwMS41IDEy
+MS41IDE3IDI2IHJlY3RzdHJva2UKZ3Jlc3RvcmUKMzAyIDEyMiAxNiAyNSByZWN0ZmlsbAoxIG54c2V0
+Z3JheQoyOTggMTE4IDE2IDI1IHJlY3RmaWxsCmdzYXZlCjI5NyAxMTcgMTggMjcgcmVjdGNsaXAKMCBu
+eHNldGdyYXkKMSBzZXRsaW5ld2lkdGgKMjk3LjUgMTE3LjUgMTcgMjYgcmVjdHN0cm9rZQpncmVzdG9y
+ZQowLjMzMzMzOCBueHNldGdyYXkKZ3NhdmUKMC4zMzMzMzggbnhzZXRncmF5CjMyOCAxMjEgMTggMjcg
+cmVjdGNsaXAKMSBzZXRsaW5ld2lkdGgKMzI4LjUgMTIxLjUgMTcgMjYgcmVjdHN0cm9rZQpncmVzdG9y
+ZQozMjkgMTIyIDE2IDI1IHJlY3RmaWxsCjEgbnhzZXRncmF5CjMyNSAxMTggMTYgMjUgcmVjdGZpbGwK
+Z3NhdmUKMzI0IDExNyAxOCAyNyByZWN0Y2xpcAowIG54c2V0Z3JheQoxIHNldGxpbmV3aWR0aAozMjQu
+NSAxMTcuNSAxNyAyNiByZWN0c3Ryb2tlCmdyZXN0b3JlCjAuMzMzMzM4IG54c2V0Z3JheQpnc2F2ZQow
+LjMzMzMzOCBueHNldGdyYXkKODUgMTMwIDE4IDI3IHJlY3RjbGlwCjEgc2V0bGluZXdpZHRoCjg1LjUg
+MTMwLjUgMTcgMjYgcmVjdHN0cm9rZQpncmVzdG9yZQo4NiAxMzEgMTYgMjUgcmVjdGZpbGwKMSBueHNl
+dGdyYXkKODIgMTI3IDE2IDI1IHJlY3RmaWxsCmdzYXZlCjgxIDEyNiAxOCAyNyByZWN0Y2xpcAowIG54
+c2V0Z3JheQoxIHNldGxpbmV3aWR0aAo4MS41IDEyNi41IDE3IDI2IHJlY3RzdHJva2UKZ3Jlc3RvcmUK
+MC4zMzMzMzggbnhzZXRncmF5CmdzYXZlCjAuMzMzMzM4IG54c2V0Z3JheQoxMTIgMTMwIDE4IDI3IHJl
+Y3RjbGlwCjEgc2V0bGluZXdpZHRoCjExMi41IDEzMC41IDE3IDI2IHJlY3RzdHJva2UKZ3Jlc3RvcmUK
+MTEzIDEzMSAxNiAyNSByZWN0ZmlsbAoxIG54c2V0Z3JheQoxMDkgMTI3IDE2IDI1IHJlY3RmaWxsCmdz
+YXZlCjEwOCAxMjYgMTggMjcgcmVjdGNsaXAKMCBueHNldGdyYXkKMSBzZXRsaW5ld2lkdGgKMTA4LjUg
+MTI2LjUgMTcgMjYgcmVjdHN0cm9rZQpncmVzdG9yZQowLjMzMzMzOCBueHNldGdyYXkKZ3NhdmUKMC4z
+MzMzMzggbnhzZXRncmF5CjEzOSAxMzAgMTggMjcgcmVjdGNsaXAKMSBzZXRsaW5ld2lkdGgKMTM5LjUg
+MTMwLjUgMTcgMjYgcmVjdHN0cm9rZQpncmVzdG9yZQoxNDAgMTMxIDE2IDI1IHJlY3RmaWxsCjEgbnhz
+ZXRncmF5CjEzNiAxMjcgMTYgMjUgcmVjdGZpbGwKZ3NhdmUKMTM1IDEyNiAxOCAyNyByZWN0Y2xpcAow
+IG54c2V0Z3JheQoxIHNldGxpbmV3aWR0aAoxMzUuNSAxMjYuNSAxNyAyNiByZWN0c3Ryb2tlCmdyZXN0
+b3JlCjAuMzMzMzM4IG54c2V0Z3JheQpnc2F2ZQowLjMzMzMzOCBueHNldGdyYXkKMTY2IDEzMCAxOCAy
+NyByZWN0Y2xpcAoxIHNldGxpbmV3aWR0aAoxNjYuNSAxMzAuNSAxNyAyNiByZWN0c3Ryb2tlCmdyZXN0
+b3JlCjE2NyAxMzEgMTYgMjUgcmVjdGZpbGwKMSBueHNldGdyYXkKMTYzIDEyNyAxNiAyNSByZWN0Zmls
+bApnc2F2ZQoxNjIgMTI2IDE4IDI3IHJlY3RjbGlwCjAgbnhzZXRncmF5CjEgc2V0bGluZXdpZHRoCjE2
+Mi41IDEyNi41IDE3IDI2IHJlY3RzdHJva2UKZ3Jlc3RvcmUKMC4zMzMzMzggbnhzZXRncmF5CmdzYXZl
+CjAuMzMzMzM4IG54c2V0Z3JheQoxOTMgMTMwIDE4IDI3IHJlY3RjbGlwCjEgc2V0bGluZXdpZHRoCjE5
+My41IDEzMC41IDE3IDI2IHJlY3RzdHJva2UKZ3Jlc3RvcmUKMTk0IDEzMSAxNiAyNSByZWN0ZmlsbAox
+IG54c2V0Z3JheQoxOTAgMTI3IDE2IDI1IHJlY3RmaWxsCmdzYXZlCjE4OSAxMjYgMTggMjcgcmVjdGNs
+aXAKMCBueHNldGdyYXkKMSBzZXRsaW5ld2lkdGgKMTg5LjUgMTI2LjUgMTcgMjYgcmVjdHN0cm9rZQpn
+cmVzdG9yZQowLjMzMzMzOCBueHNldGdyYXkKZ3NhdmUKMC4zMzMzMzggbnhzZXRncmF5CjIyMCAxMzAg
+MTggMjcgcmVjdGNsaXAKMSBzZXRsaW5ld2lkdGgKMjIwLjUgMTMwLjUgMTcgMjYgcmVjdHN0cm9rZQpn
+cmVzdG9yZQoyMjEgMTMxIDE2IDI1IHJlY3RmaWxsCjEgbnhzZXRncmF5CjIxNyAxMjcgMTYgMjUgcmVj
+dGZpbGwKZ3NhdmUKMjE2IDEyNiAxOCAyNyByZWN0Y2xpcAowIG54c2V0Z3JheQoxIHNldGxpbmV3aWR0
+aAoyMTYuNSAxMjYuNSAxNyAyNiByZWN0c3Ryb2tlCmdyZXN0b3JlCjAuMzMzMzM4IG54c2V0Z3JheQpn
+c2F2ZQowLjMzMzMzOCBueHNldGdyYXkKMjQ3IDEzMCAxOCAyNyByZWN0Y2xpcAoxIHNldGxpbmV3aWR0
+aAoyNDcuNSAxMzAuNSAxNyAyNiByZWN0c3Ryb2tlCmdyZXN0b3JlCjI0OCAxMzEgMTYgMjUgcmVjdGZp
+bGwKMSBueHNldGdyYXkKMjQ0IDEyNyAxNiAyNSByZWN0ZmlsbApnc2F2ZQoyNDMgMTI2IDE4IDI3IHJl
+Y3RjbGlwCjAgbnhzZXRncmF5CjEgc2V0bGluZXdpZHRoCjI0My41IDEyNi41IDE3IDI2IHJlY3RzdHJv
+a2UKZ3Jlc3RvcmUKMC4zMzMzMzggbnhzZXRncmF5CmdzYXZlCjAuMzMzMzM4IG54c2V0Z3JheQoyNzQg
+MTMwIDE4IDI3IHJlY3RjbGlwCjEgc2V0bGluZXdpZHRoCjI3NC41IDEzMC41IDE3IDI2IHJlY3RzdHJv
+a2UKZ3Jlc3RvcmUKMjc1IDEzMSAxNiAyNSByZWN0ZmlsbAoxIG54c2V0Z3JheQoyNzEgMTI3IDE2IDI1
+IHJlY3RmaWxsCmdzYXZlCjI3MCAxMjYgMTggMjcgcmVjdGNsaXAKMCBueHNldGdyYXkKMSBzZXRsaW5l
+d2lkdGgKMjcwLjUgMTI2LjUgMTcgMjYgcmVjdHN0cm9rZQpncmVzdG9yZQowLjMzMzMzOCBueHNldGdy
+YXkKZ3NhdmUKMC4zMzMzMzggbnhzZXRncmF5CjMwMSAxMzAgMTggMjcgcmVjdGNsaXAKMSBzZXRsaW5l
+d2lkdGgKMzAxLjUgMTMwLjUgMTcgMjYgcmVjdHN0cm9rZQpncmVzdG9yZQozMDIgMTMxIDE2IDI1IHJl
+Y3RmaWxsCjEgbnhzZXRncmF5CjI5OCAxMjcgMTYgMjUgcmVjdGZpbGwKZ3NhdmUKMjk3IDEyNiAxOCAy
+NyByZWN0Y2xpcAowIG54c2V0Z3JheQoxIHNldGxpbmV3aWR0aAoyOTcuNSAxMjYuNSAxNyAyNiByZWN0
+c3Ryb2tlCmdyZXN0b3JlCjAuMzMzMzM4IG54c2V0Z3JheQpnc2F2ZQowLjMzMzMzOCBueHNldGdyYXkK
+MzI4IDEzMCAxOCAyNyByZWN0Y2xpcAoxIHNldGxpbmV3aWR0aAozMjguNSAxMzAuNSAxNyAyNiByZWN0
+c3Ryb2tlCmdyZXN0b3JlCjMyOSAxMzEgMTYgMjUgcmVjdGZpbGwKMSBueHNldGdyYXkKMzI1IDEyNyAx
+NiAyNSByZWN0ZmlsbApnc2F2ZQozMjQgMTI2IDE4IDI3IHJlY3RjbGlwCjAgbnhzZXRncmF5CjEgc2V0
+bGluZXdpZHRoCjMyNC41IDEyNi41IDE3IDI2IHJlY3RzdHJva2UKZ3Jlc3RvcmUKMC4zMzMzMzggbnhz
+ZXRncmF5CmdzYXZlCjAuMzMzMzM4IG54c2V0Z3JheQo4NSAxMzkgMTggMjcgcmVjdGNsaXAKMSBzZXRs
+aW5ld2lkdGgKODUuNSAxMzkuNSAxNyAyNiByZWN0c3Ryb2tlCmdyZXN0b3JlCjg2IDE0MCAxNiAyNSBy
+ZWN0ZmlsbAoxIG54c2V0Z3JheQo4MiAxMzYgMTYgMjUgcmVjdGZpbGwKZ3NhdmUKODEgMTM1IDE4IDI3
+IHJlY3RjbGlwCjAgbnhzZXRncmF5CjEgc2V0bGluZXdpZHRoCjgxLjUgMTM1LjUgMTcgMjYgcmVjdHN0
+cm9rZQpncmVzdG9yZQowLjMzMzMzOCBueHNldGdyYXkKZ3NhdmUKMC4zMzMzMzggbnhzZXRncmF5CjEx
+MiAxMzkgMTggMjcgcmVjdGNsaXAKMSBzZXRsaW5ld2lkdGgKMTEyLjUgMTM5LjUgMTcgMjYgcmVjdHN0
+cm9rZQpncmVzdG9yZQoxMTMgMTQwIDE2IDI1IHJlY3RmaWxsCjEgbnhzZXRncmF5CjEwOSAxMzYgMTYg
+MjUgcmVjdGZpbGwKZ3NhdmUKMTA4IDEzNSAxOCAyNyByZWN0Y2xpcAowIG54c2V0Z3JheQoxIHNldGxp
+bmV3aWR0aAoxMDguNSAxMzUuNSAxNyAyNiByZWN0c3Ryb2tlCmdyZXN0b3JlCjAuMzMzMzM4IG54c2V0
+Z3JheQpnc2F2ZQowLjMzMzMzOCBueHNldGdyYXkKMTM5IDEzOSAxOCAyNyByZWN0Y2xpcAoxIHNldGxp
+bmV3aWR0aAoxMzkuNSAxMzkuNSAxNyAyNiByZWN0c3Ryb2tlCmdyZXN0b3JlCjE0MCAxNDAgMTYgMjUg
+cmVjdGZpbGwKMSBueHNldGdyYXkKMTM2IDEzNiAxNiAyNSByZWN0ZmlsbApnc2F2ZQoxMzUgMTM1IDE4
+IDI3IHJlY3RjbGlwCjAgbnhzZXRncmF5CjEgc2V0bGluZXdpZHRoCjEzNS41IDEzNS41IDE3IDI2IHJl
+Y3RzdHJva2UKZ3Jlc3RvcmUKMC4zMzMzMzggbnhzZXRncmF5CmdzYXZlCjAuMzMzMzM4IG54c2V0Z3Jh
+eQoxNjYgMTM5IDE4IDI3IHJlY3RjbGlwCjEgc2V0bGluZXdpZHRoCjE2Ni41IDEzOS41IDE3IDI2IHJl
+Y3RzdHJva2UKZ3Jlc3RvcmUKMTY3IDE0MCAxNiAyNSByZWN0ZmlsbAoxIG54c2V0Z3JheQoxNjMgMTM2
+IDE2IDI1IHJlY3RmaWxsCmdzYXZlCjE2MiAxMzUgMTggMjcgcmVjdGNsaXAKMCBueHNldGdyYXkKMSBz
+ZXRsaW5ld2lkdGgKMTYyLjUgMTM1LjUgMTcgMjYgcmVjdHN0cm9rZQpncmVzdG9yZQowLjMzMzMzOCBu
+eHNldGdyYXkKZ3NhdmUKMC4zMzMzMzggbnhzZXRncmF5CjE5MyAxMzkgMTggMjcgcmVjdGNsaXAKMSBz
+ZXRsaW5ld2lkdGgKMTkzLjUgMTM5LjUgMTcgMjYgcmVjdHN0cm9rZQpncmVzdG9yZQoxOTQgMTQwIDE2
+IDI1IHJlY3RmaWxsCjEgbnhzZXRncmF5CjE5MCAxMzYgMTYgMjUgcmVjdGZpbGwKZ3NhdmUKMTg5IDEz
+NSAxOCAyNyByZWN0Y2xpcAowIG54c2V0Z3JheQoxIHNldGxpbmV3aWR0aAoxODkuNSAxMzUuNSAxNyAy
+NiByZWN0c3Ryb2tlCmdyZXN0b3JlCjAuMzMzMzM4IG54c2V0Z3JheQpnc2F2ZQowLjMzMzMzOCBueHNl
+dGdyYXkKMjIwIDEzOSAxOCAyNyByZWN0Y2xpcAoxIHNldGxpbmV3aWR0aAoyMjAuNSAxMzkuNSAxNyAy
+NiByZWN0c3Ryb2tlCmdyZXN0b3JlCjIyMSAxNDAgMTYgMjUgcmVjdGZpbGwKMSBueHNldGdyYXkKMjE3
+IDEzNiAxNiAyNSByZWN0ZmlsbApnc2F2ZQoyMTYgMTM1IDE4IDI3IHJlY3RjbGlwCjAgbnhzZXRncmF5
+CjEgc2V0bGluZXdpZHRoCjIxNi41IDEzNS41IDE3IDI2IHJlY3RzdHJva2UKZ3Jlc3RvcmUKMC4zMzMz
+MzggbnhzZXRncmF5CmdzYXZlCjAuMzMzMzM4IG54c2V0Z3JheQoyNDcgMTM5IDE4IDI3IHJlY3RjbGlw
+CjEgc2V0bGluZXdpZHRoCjI0Ny41IDEzOS41IDE3IDI2IHJlY3RzdHJva2UKZ3Jlc3RvcmUKMjQ4IDE0
+MCAxNiAyNSByZWN0ZmlsbAoxIG54c2V0Z3JheQoyNDQgMTM2IDE2IDI1IHJlY3RmaWxsCmdzYXZlCjI0
+MyAxMzUgMTggMjcgcmVjdGNsaXAKMCBueHNldGdyYXkKMSBzZXRsaW5ld2lkdGgKMjQzLjUgMTM1LjUg
+MTcgMjYgcmVjdHN0cm9rZQpncmVzdG9yZQowLjMzMzMzOCBueHNldGdyYXkKZ3NhdmUKMC4zMzMzMzgg
+bnhzZXRncmF5CjI3NCAxMzkgMTggMjcgcmVjdGNsaXAKMSBzZXRsaW5ld2lkdGgKMjc0LjUgMTM5LjUg
+MTcgMjYgcmVjdHN0cm9rZQpncmVzdG9yZQoyNzUgMTQwIDE2IDI1IHJlY3RmaWxsCjEgbnhzZXRncmF5
+CjI3MSAxMzYgMTYgMjUgcmVjdGZpbGwKZ3NhdmUKMjcwIDEzNSAxOCAyNyByZWN0Y2xpcAowIG54c2V0
+Z3JheQoxIHNldGxpbmV3aWR0aAoyNzAuNSAxMzUuNSAxNyAyNiByZWN0c3Ryb2tlCmdyZXN0b3JlCjAu
+MzMzMzM4IG54c2V0Z3JheQpnc2F2ZQowLjMzMzMzOCBueHNldGdyYXkKMzAxIDEzOSAxOCAyNyByZWN0
+Y2xpcAoxIHNldGxpbmV3aWR0aAozMDEuNSAxMzkuNSAxNyAyNiByZWN0c3Ryb2tlCmdyZXN0b3JlCjMw
+MiAxNDAgMTYgMjUgcmVjdGZpbGwKMSBueHNldGdyYXkKMjk4IDEzNiAxNiAyNSByZWN0ZmlsbApnc2F2
+ZQoyOTcgMTM1IDE4IDI3IHJlY3RjbGlwCjAgbnhzZXRncmF5CjEgc2V0bGluZXdpZHRoCjI5Ny41IDEz
+NS41IDE3IDI2IHJlY3RzdHJva2UKZ3Jlc3RvcmUKMC4zMzMzMzggbnhzZXRncmF5CmdzYXZlCjAuMzMz
+MzM4IG54c2V0Z3JheQozMjggMTM5IDE4IDI3IHJlY3RjbGlwCjEgc2V0bGluZXdpZHRoCjMyOC41IDEz
+OS41IDE3IDI2IHJlY3RzdHJva2UKZ3Jlc3RvcmUKMzI5IDE0MCAxNiAyNSByZWN0ZmlsbAoxIG54c2V0
+Z3JheQozMjUgMTM2IDE2IDI1IHJlY3RmaWxsCmdzYXZlCjMyNCAxMzUgMTggMjcgcmVjdGNsaXAKMCBu
+eHNldGdyYXkKMSBzZXRsaW5ld2lkdGgKMzI0LjUgMTM1LjUgMTcgMjYgcmVjdHN0cm9rZQpncmVzdG9y
+ZQolJVRyYWlsZXIKJSVEb2N1bWVudEZvbnRzOiBIZWx2ZXRpY2EKAQAAABAAAAA2NzYyMzJfcGFzdGUu
+ZXBzAQAAABAAAAA2NzYyMzJfcGFzdGUuZXBzAQAAAB4AAAABAAAAAgAAAC4uEAAAAAAAAAC2AQAAAgAA
+AAEAAAA</bytes>
+																			</object>
+																		</object>
+																	</object>
+																	<object class="NSParagraphStyle">
+																		<int key="NSAlignment">4</int>
+																		<double key="NSHeadIndent">27</double>
+																		<double key="NSFirstLineHeadIndent">26</double>
+																		<object class="NSArray" key="NSTabStops">
+																			<bool key="EncodedWithXMLCoder">YES</bool>
+																			<reference ref="1057577936"/>
+																			<reference ref="745462262"/>
+																			<reference ref="769040121"/>
+																			<reference ref="24814569"/>
+																			<reference ref="908109432"/>
+																			<reference ref="193679070"/>
+																			<reference ref="486554812"/>
+																			<reference ref="157046340"/>
+																			<reference ref="563569752"/>
+																			<reference ref="322091027"/>
+																		</object>
+																		<int key="NSWritingDirection">1</int>
+																	</object>
+																</object>
+															</object>
+															<object class="NSDictionary">
+																<bool key="EncodedWithXMLCoder">YES</bool>
+																<object class="NSArray" key="dict.sortedKeys">
+																	<bool key="EncodedWithXMLCoder">YES</bool>
+																	<string>NSFont</string>
+																	<string>NSParagraphStyle</string>
+																</object>
+																<object class="NSArray" key="dict.values">
+																	<bool key="EncodedWithXMLCoder">YES</bool>
+																	<object class="NSFont">
+																		<string key="NSName">Helvetica</string>
+																		<double key="NSSize">8</double>
+																		<int key="NSfFlags">16</int>
+																	</object>
+																	<object class="NSParagraphStyle">
+																		<int key="NSAlignment">4</int>
+																		<object class="NSArray" key="NSTabStops">
+																			<bool key="EncodedWithXMLCoder">YES</bool>
+																			<reference ref="1057577936"/>
+																			<reference ref="745462262"/>
+																			<reference ref="769040121"/>
+																			<reference ref="24814569"/>
+																			<reference ref="908109432"/>
+																			<reference ref="193679070"/>
+																			<reference ref="486554812"/>
+																			<reference ref="157046340"/>
+																			<reference ref="563569752"/>
+																			<reference ref="322091027"/>
+																		</object>
+																		<int key="NSWritingDirection">1</int>
+																	</object>
+																</object>
+															</object>
+															<object class="NSDictionary">
+																<bool key="EncodedWithXMLCoder">YES</bool>
+																<object class="NSArray" key="dict.sortedKeys">
+																	<bool key="EncodedWithXMLCoder">YES</bool>
+																	<string>NSFont</string>
+																	<string>NSParagraphStyle</string>
+																</object>
+																<object class="NSArray" key="dict.values">
+																	<bool key="EncodedWithXMLCoder">YES</bool>
+																	<reference ref="1037518664"/>
+																	<object class="NSParagraphStyle">
+																		<int key="NSAlignment">4</int>
+																		<object class="NSArray" key="NSTabStops">
+																			<bool key="EncodedWithXMLCoder">YES</bool>
+																			<reference ref="1057577936"/>
+																			<reference ref="745462262"/>
+																			<reference ref="769040121"/>
+																			<reference ref="24814569"/>
+																			<reference ref="908109432"/>
+																			<reference ref="193679070"/>
+																			<reference ref="486554812"/>
+																			<reference ref="157046340"/>
+																			<reference ref="563569752"/>
+																			<reference ref="322091027"/>
+																		</object>
+																		<int key="NSWritingDirection">1</int>
+																	</object>
+																</object>
+															</object>
+															<object class="NSDictionary">
+																<bool key="EncodedWithXMLCoder">YES</bool>
+																<object class="NSArray" key="dict.sortedKeys">
+																	<bool key="EncodedWithXMLCoder">YES</bool>
+																	<string>NSFont</string>
+																	<string>NSParagraphStyle</string>
+																</object>
+																<object class="NSArray" key="dict.values">
+																	<bool key="EncodedWithXMLCoder">YES</bool>
+																	<object class="NSFont">
+																		<string key="NSName">Times-Italic</string>
+																		<double key="NSSize">14</double>
+																		<int key="NSfFlags">16</int>
+																	</object>
+																	<object class="NSParagraphStyle">
+																		<int key="NSAlignment">4</int>
+																		<double key="NSHeadIndent">27</double>
+																		<double key="NSFirstLineHeadIndent">26</double>
+																		<object class="NSArray" key="NSTabStops">
+																			<bool key="EncodedWithXMLCoder">YES</bool>
+																			<reference ref="1057577936"/>
+																			<reference ref="745462262"/>
+																			<reference ref="769040121"/>
+																			<reference ref="24814569"/>
+																			<reference ref="908109432"/>
+																			<reference ref="193679070"/>
+																			<reference ref="486554812"/>
+																			<reference ref="157046340"/>
+																			<reference ref="563569752"/>
+																			<reference ref="322091027"/>
+																		</object>
+																		<int key="NSWritingDirection">1</int>
+																	</object>
+																</object>
+															</object>
+														</object>
+														<object class="NSMutableData" key="NSAttributeInfo">
+															<bytes key="NS.bytes">AQANAQEAEQIBAxMEAQXEAQYHBAEFAQcCBgoEAQWfAgYBBf8BBgUEAQOlAQYBCN4BBgcEAQkBBRIKKgYR
+BAEFNQY</bytes>
+														</object>
+														<nil key="NSDelegate"/>
+													</object>
+													<object class="NSMutableArray" key="NSTextContainers">
+														<bool key="EncodedWithXMLCoder">YES</bool>
+														<reference ref="833126468"/>
+													</object>
+													<int key="NSLMFlags">6</int>
+													<nil key="NSDelegate"/>
+												</object>
+												<reference key="NSTextView" ref="125127553"/>
+												<double key="NSWidth">360</double>
+												<int key="NSTCFlags">1</int>
+											</object>
+											<object class="NSTextViewSharedData" key="NSSharedData">
+												<int key="NSFlags">67111789</int>
+												<int key="NSTextCheckingTypes">0</int>
+												<nil key="NSMarkedAttributes"/>
+												<object class="NSColor" key="NSBackgroundColor" id="588343025">
+													<int key="NSColorSpace">3</int>
+													<bytes key="NSWhite">MQA</bytes>
+												</object>
+												<object class="NSDictionary" key="NSSelectedAttributes">
+													<string key="NS.key.0">NSBackgroundColor</string>
+													<object class="NSColor" key="NS.object.0">
+														<int key="NSColorSpace">3</int>
+														<bytes key="NSWhite">MC42NjY2NjY2NjY3AA</bytes>
+													</object>
+												</object>
+												<object class="NSColor" key="NSInsertionColor">
+													<int key="NSColorSpace">3</int>
+													<bytes key="NSWhite">MAA</bytes>
+												</object>
+												<object class="NSDictionary" key="NSLinkAttributes">
+													<bool key="EncodedWithXMLCoder">YES</bool>
+													<object class="NSArray" key="dict.sortedKeys">
+														<bool key="EncodedWithXMLCoder">YES</bool>
+														<string>NSColor</string>
+														<string>NSCursor</string>
+														<string>NSUnderline</string>
+													</object>
+													<object class="NSArray" key="dict.values">
+														<bool key="EncodedWithXMLCoder">YES</bool>
+														<object class="NSColor">
+															<int key="NSColorSpace">1</int>
+															<bytes key="NSRGB">MCAwIDEAA</bytes>
+														</object>
+														<object class="NSCursor">
+															<string key="NSHotSpot">{8, -8}</string>
+															<int key="NSCursorType">13</int>
+														</object>
+														<integer value="1"/>
+													</object>
+												</object>
+												<nil key="NSDefaultParagraphStyle"/>
+												<nil key="NSTextFinder"/>
+												<int key="NSPreferredTextFinderStyle">0</int>
+											</object>
+											<int key="NSTVFlags">6</int>
+											<string key="NSMaxSize">{360, 10000000}</string>
+											<string key="NSMinize">{356, 265}</string>
+											<nil key="NSDelegate"/>
+										</object>
+									</object>
+									<string key="NSFrameSize">{361, 265}</string>
+									<reference key="NSSuperview" ref="306700195"/>
+									<reference key="NSWindow"/>
+									<reference key="NSNextKeyView" ref="125127553"/>
+									<reference key="NSDocView" ref="125127553"/>
+									<reference key="NSBGColor" ref="588343025"/>
+									<object class="NSCursor" key="NSCursor">
+										<string key="NSHotSpot">{1, -1}</string>
+										<int key="NSCursorType">0</int>
+									</object>
+									<int key="NScvFlags">4</int>
+								</object>
+								<object class="NSScroller" id="1035702015">
+									<reference key="NSNextResponder" ref="306700195"/>
+									<int key="NSvFlags">256</int>
+									<string key="NSFrame">{{361, 0}, {15, 265}}</string>
+									<reference key="NSSuperview" ref="306700195"/>
+									<reference key="NSWindow"/>
+									<bool key="NSEnabled">YES</bool>
+									<reference key="NSTarget" ref="306700195"/>
+									<string key="NSAction">_doScroller:</string>
+									<double key="NSPercent">0.24929444967074318</double>
+								</object>
+								<object class="NSScroller" id="41021005">
+									<reference key="NSNextResponder" ref="306700195"/>
+									<int key="NSvFlags">-2147483392</int>
+									<string key="NSFrame">{{-100, -100}, {87, 18}}</string>
+									<reference key="NSSuperview" ref="306700195"/>
+									<reference key="NSWindow"/>
+									<int key="NSsFlags">1</int>
+									<reference key="NSTarget" ref="306700195"/>
+									<string key="NSAction">_doScroller:</string>
+									<double key="NSCurValue">1</double>
+									<double key="NSPercent">0.94565220000000005</double>
+								</object>
+							</object>
+							<string key="NSFrameSize">{376, 265}</string>
+							<reference key="NSSuperview" ref="558775602"/>
+							<reference key="NSWindow"/>
+							<reference key="NSNextKeyView" ref="576558725"/>
+							<int key="NSsFlags">133200</int>
+							<reference key="NSVScroller" ref="1035702015"/>
+							<reference key="NSHScroller" ref="41021005"/>
+							<reference key="NSContentView" ref="576558725"/>
+						</object>
+					</object>
+					<string key="NSFrameSize">{376, 264}</string>
+					<reference key="NSSuperview"/>
+					<reference key="NSWindow"/>
+				</object>
+				<string key="NSScreenRect">{{0, 0}, {1920, 1058}}</string>
+				<string key="NSMaxSize">{10000000000000, 10000000000000}</string>
+				<bool key="NSWindowIsRestorable">YES</bool>
+			</object>
+		</object>
+		<object class="IBObjectContainer" key="IBDocument.Objects">
+			<object class="NSMutableArray" key="connectionRecords">
+				<bool key="EncodedWithXMLCoder">YES</bool>
+				<object class="IBConnectionRecord">
+					<object class="IBOutletConnection" key="connection">
+						<string key="label">rulesWindow</string>
+						<reference key="source" ref="679108292"/>
+						<reference key="destination" ref="674156295"/>
+					</object>
+					<int key="connectionID">6</int>
+				</object>
+				<object class="IBConnectionRecord">
+					<object class="IBOutletConnection" key="connection">
+						<string key="label">delegate</string>
+						<reference key="source" ref="674156295"/>
+						<reference key="destination" ref="679108292"/>
+					</object>
+					<int key="connectionID">7</int>
+				</object>
+			</object>
+			<object class="IBMutableOrderedSet" key="objectRecords">
+				<object class="NSArray" key="orderedObjects">
+					<bool key="EncodedWithXMLCoder">YES</bool>
+					<object class="IBObjectRecord">
+						<int key="objectID">0</int>
+						<object class="NSArray" key="object" id="0">
+							<bool key="EncodedWithXMLCoder">YES</bool>
+						</object>
+						<reference key="children" ref="932404536"/>
+						<nil key="parent"/>
+					</object>
+					<object class="IBObjectRecord">
+						<int key="objectID">-2</int>
+						<reference key="object" ref="679108292"/>
+						<reference key="parent" ref="0"/>
+						<string key="objectName">File's Owner</string>
+					</object>
+					<object class="IBObjectRecord">
+						<int key="objectID">-1</int>
+						<reference key="object" ref="953384040"/>
+						<reference key="parent" ref="0"/>
+						<string key="objectName">First Responder</string>
+					</object>
+					<object class="IBObjectRecord">
+						<int key="objectID">-3</int>
+						<reference key="object" ref="633461593"/>
+						<reference key="parent" ref="0"/>
+						<string key="objectName">Application</string>
+					</object>
+					<object class="IBObjectRecord">
+						<int key="objectID">4</int>
+						<reference key="object" ref="674156295"/>
+						<object class="NSMutableArray" key="children">
+							<bool key="EncodedWithXMLCoder">YES</bool>
+							<reference ref="558775602"/>
+						</object>
+						<reference key="parent" ref="0"/>
+						<string key="objectName">RulesPanel</string>
+					</object>
+					<object class="IBObjectRecord">
+						<int key="objectID">2</int>
+						<reference key="object" ref="558775602"/>
+						<object class="NSMutableArray" key="children">
+							<bool key="EncodedWithXMLCoder">YES</bool>
+							<reference ref="306700195"/>
+						</object>
+						<reference key="parent" ref="674156295"/>
+					</object>
+					<object class="IBObjectRecord">
+						<int key="objectID">9</int>
+						<reference key="object" ref="306700195"/>
+						<object class="NSMutableArray" key="children">
+							<bool key="EncodedWithXMLCoder">YES</bool>
+							<reference ref="125127553"/>
+							<reference ref="1035702015"/>
+							<reference ref="41021005"/>
+						</object>
+						<reference key="parent" ref="558775602"/>
+					</object>
+					<object class="IBObjectRecord">
+						<int key="objectID">10</int>
+						<reference key="object" ref="125127553"/>
+						<reference key="parent" ref="306700195"/>
+					</object>
+					<object class="IBObjectRecord">
+						<int key="objectID">12</int>
+						<reference key="object" ref="1035702015"/>
+						<reference key="parent" ref="306700195"/>
+					</object>
+					<object class="IBObjectRecord">
+						<int key="objectID">13</int>
+						<reference key="object" ref="41021005"/>
+						<reference key="parent" ref="306700195"/>
+					</object>
+				</object>
+			</object>
+			<object class="NSMutableDictionary" key="flattenedProperties">
+				<bool key="EncodedWithXMLCoder">YES</bool>
+				<object class="NSArray" key="dict.sortedKeys">
+					<bool key="EncodedWithXMLCoder">YES</bool>
+					<string>-1.IBPluginDependency</string>
+					<string>-2.IBPluginDependency</string>
+					<string>-3.IBPluginDependency</string>
+					<string>10.IBPluginDependency</string>
+					<string>12.IBPluginDependency</string>
+					<string>12.IBShouldRemoveOnLegacySave</string>
+					<string>13.IBPluginDependency</string>
+					<string>13.IBShouldRemoveOnLegacySave</string>
+					<string>2.IBPluginDependency</string>
+					<string>4.IBPluginDependency</string>
+					<string>9.IBPluginDependency</string>
+				</object>
+				<object class="NSArray" key="dict.values">
+					<bool key="EncodedWithXMLCoder">YES</bool>
+					<string>com.apple.InterfaceBuilder.CocoaPlugin</string>
+					<string>com.apple.InterfaceBuilder.CocoaPlugin</string>
+					<string>com.apple.InterfaceBuilder.CocoaPlugin</string>
+					<string>com.apple.InterfaceBuilder.CocoaPlugin</string>
+					<string>com.apple.InterfaceBuilder.CocoaPlugin</string>
+					<integer value="1"/>
+					<string>com.apple.InterfaceBuilder.CocoaPlugin</string>
+					<integer value="1"/>
+					<string>com.apple.InterfaceBuilder.CocoaPlugin</string>
+					<string>com.apple.InterfaceBuilder.CocoaPlugin</string>
+					<string>com.apple.InterfaceBuilder.CocoaPlugin</string>
+				</object>
+			</object>
+			<object class="NSMutableDictionary" key="unlocalizedProperties">
+				<bool key="EncodedWithXMLCoder">YES</bool>
+				<reference key="dict.sortedKeys" ref="0"/>
+				<reference key="dict.values" ref="0"/>
+			</object>
+			<nil key="activeLocalization"/>
+			<object class="NSMutableDictionary" key="localizations">
+				<bool key="EncodedWithXMLCoder">YES</bool>
+				<reference key="dict.sortedKeys" ref="0"/>
+				<reference key="dict.values" ref="0"/>
+			</object>
+			<nil key="sourceID"/>
+			<int key="maxID">13</int>
+		</object>
+		<object class="IBClassDescriber" key="IBDocument.Classes">
+			<object class="NSMutableArray" key="referencedPartialClassDescriptions">
+				<bool key="EncodedWithXMLCoder">YES</bool>
+				<object class="IBPartialClassDescription">
+					<string key="className">FortyThieves</string>
+					<string key="superclassName">GameModule</string>
+					<object class="NSMutableDictionary" key="outlets">
+						<bool key="EncodedWithXMLCoder">YES</bool>
+						<object class="NSArray" key="dict.sortedKeys">
+							<bool key="EncodedWithXMLCoder">YES</bool>
+							<string>discardPileDelegate</string>
+							<string>discardPileView</string>
+							<string>drawPileDelegate</string>
+							<string>drawPileView</string>
+							<string>gamePileDelegate</string>
+							<string>gamePileView1</string>
+							<string>gamePileView10</string>
+							<string>gamePileView2</string>
+							<string>gamePileView3</string>
+							<string>gamePileView4</string>
+							<string>gamePileView5</string>
+							<string>gamePileView6</string>
+							<string>gamePileView7</string>
+							<string>gamePileView8</string>
+							<string>gamePileView9</string>
+							<string>prevDeck</string>
+							<string>suitPileDelegate</string>
+							<string>suitPileView1</string>
+							<string>suitPileView2</string>
+							<string>suitPileView3</string>
+							<string>suitPileView4</string>
+							<string>suitPileView5</string>
+							<string>suitPileView6</string>
+							<string>suitPileView7</string>
+							<string>suitPileView8</string>
+						</object>
+						<object class="NSArray" key="dict.values">
+							<bool key="EncodedWithXMLCoder">YES</bool>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+						</object>
+					</object>
+					<object class="NSMutableDictionary" key="toOneOutletInfosByName">
+						<bool key="EncodedWithXMLCoder">YES</bool>
+						<object class="NSArray" key="dict.sortedKeys">
+							<bool key="EncodedWithXMLCoder">YES</bool>
+							<string>discardPileDelegate</string>
+							<string>discardPileView</string>
+							<string>drawPileDelegate</string>
+							<string>drawPileView</string>
+							<string>gamePileDelegate</string>
+							<string>gamePileView1</string>
+							<string>gamePileView10</string>
+							<string>gamePileView2</string>
+							<string>gamePileView3</string>
+							<string>gamePileView4</string>
+							<string>gamePileView5</string>
+							<string>gamePileView6</string>
+							<string>gamePileView7</string>
+							<string>gamePileView8</string>
+							<string>gamePileView9</string>
+							<string>prevDeck</string>
+							<string>suitPileDelegate</string>
+							<string>suitPileView1</string>
+							<string>suitPileView2</string>
+							<string>suitPileView3</string>
+							<string>suitPileView4</string>
+							<string>suitPileView5</string>
+							<string>suitPileView6</string>
+							<string>suitPileView7</string>
+							<string>suitPileView8</string>
+						</object>
+						<object class="NSArray" key="dict.values">
+							<bool key="EncodedWithXMLCoder">YES</bool>
+							<object class="IBToOneOutletInfo">
+								<string key="name">discardPileDelegate</string>
+								<string key="candidateClassName">id</string>
+							</object>
+							<object class="IBToOneOutletInfo">
+								<string key="name">discardPileView</string>
+								<string key="candidateClassName">id</string>
+							</object>
+							<object class="IBToOneOutletInfo">
+								<string key="name">drawPileDelegate</string>
+								<string key="candidateClassName">id</string>
+							</object>
+							<object class="IBToOneOutletInfo">
+								<string key="name">drawPileView</string>
+								<string key="candidateClassName">id</string>
+							</object>
+							<object class="IBToOneOutletInfo">
+								<string key="name">gamePileDelegate</string>
+								<string key="candidateClassName">id</string>
+							</object>
+							<object class="IBToOneOutletInfo">
+								<string key="name">gamePileView1</string>
+								<string key="candidateClassName">id</string>
+							</object>
+							<object class="IBToOneOutletInfo">
+								<string key="name">gamePileView10</string>
+								<string key="candidateClassName">id</string>
+							</object>
+							<object class="IBToOneOutletInfo">
+								<string key="name">gamePileView2</string>
+								<string key="candidateClassName">id</string>
+							</object>
+							<object class="IBToOneOutletInfo">
+								<string key="name">gamePileView3</string>
+								<string key="candidateClassName">id</string>
+							</object>
+							<object class="IBToOneOutletInfo">
+								<string key="name">gamePileView4</string>
+								<string key="candidateClassName">id</string>
+							</object>
+							<object class="IBToOneOutletInfo">
+								<string key="name">gamePileView5</string>
+								<string key="candidateClassName">id</string>
+							</object>
+							<object class="IBToOneOutletInfo">
+								<string key="name">gamePileView6</string>
+								<string key="candidateClassName">id</string>
+							</object>
+							<object class="IBToOneOutletInfo">
+								<string key="name">gamePileView7</string>
+								<string key="candidateClassName">id</string>
+							</object>
+							<object class="IBToOneOutletInfo">
+								<string key="name">gamePileView8</string>
+								<string key="candidateClassName">id</string>
+							</object>
+							<object class="IBToOneOutletInfo">
+								<string key="name">gamePileView9</string>
+								<string key="candidateClassName">id</string>
+							</object>
+							<object class="IBToOneOutletInfo">
+								<string key="name">prevDeck</string>
+								<string key="candidateClassName">id</string>
+							</object>
+							<object class="IBToOneOutletInfo">
+								<string key="name">suitPileDelegate</string>
+								<string key="candidateClassName">id</string>
+							</object>
+							<object class="IBToOneOutletInfo">
+								<string key="name">suitPileView1</string>
+								<string key="candidateClassName">id</string>
+							</object>
+							<object class="IBToOneOutletInfo">
+								<string key="name">suitPileView2</string>
+								<string key="candidateClassName">id</string>
+							</object>
+							<object class="IBToOneOutletInfo">
+								<string key="name">suitPileView3</string>
+								<string key="candidateClassName">id</string>
+							</object>
+							<object class="IBToOneOutletInfo">
+								<string key="name">suitPileView4</string>
+								<string key="candidateClassName">id</string>
+							</object>
+							<object class="IBToOneOutletInfo">
+								<string key="name">suitPileView5</string>
+								<string key="candidateClassName">id</string>
+							</object>
+							<object class="IBToOneOutletInfo">
+								<string key="name">suitPileView6</string>
+								<string key="candidateClassName">id</string>
+							</object>
+							<object class="IBToOneOutletInfo">
+								<string key="name">suitPileView7</string>
+								<string key="candidateClassName">id</string>
+							</object>
+							<object class="IBToOneOutletInfo">
+								<string key="name">suitPileView8</string>
+								<string key="candidateClassName">id</string>
+							</object>
+						</object>
+					</object>
+					<object class="IBClassDescriptionSource" key="sourceIdentifier">
+						<string key="majorKey">IBProjectSource</string>
+						<string key="minorKey">./Classes/FortyThieves.h</string>
+					</object>
+				</object>
+				<object class="IBPartialClassDescription">
+					<string key="className">GameModule</string>
+					<string key="superclassName">NSObject</string>
+					<object class="NSMutableDictionary" key="actions">
+						<bool key="EncodedWithXMLCoder">YES</bool>
+						<object class="NSArray" key="dict.sortedKeys">
+							<bool key="EncodedWithXMLCoder">YES</bool>
+							<string>endGame:</string>
+							<string>inspector:</string>
+							<string>restartGame:</string>
+							<string>showRules:</string>
+							<string>startGame:</string>
+							<string>windowDidMove:</string>
+							<string>windowWillClose:</string>
+						</object>
+						<object class="NSArray" key="dict.values">
+							<bool key="EncodedWithXMLCoder">YES</bool>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+						</object>
+					</object>
+					<object class="NSMutableDictionary" key="actionInfosByName">
+						<bool key="EncodedWithXMLCoder">YES</bool>
+						<object class="NSArray" key="dict.sortedKeys">
+							<bool key="EncodedWithXMLCoder">YES</bool>
+							<string>endGame:</string>
+							<string>inspector:</string>
+							<string>restartGame:</string>
+							<string>showRules:</string>
+							<string>startGame:</string>
+							<string>windowDidMove:</string>
+							<string>windowWillClose:</string>
+						</object>
+						<object class="NSArray" key="dict.values">
+							<bool key="EncodedWithXMLCoder">YES</bool>
+							<object class="IBActionInfo">
+								<string key="name">endGame:</string>
+								<string key="candidateClassName">id</string>
+							</object>
+							<object class="IBActionInfo">
+								<string key="name">inspector:</string>
+								<string key="candidateClassName">id</string>
+							</object>
+							<object class="IBActionInfo">
+								<string key="name">restartGame:</string>
+								<string key="candidateClassName">id</string>
+							</object>
+							<object class="IBActionInfo">
+								<string key="name">showRules:</string>
+								<string key="candidateClassName">id</string>
+							</object>
+							<object class="IBActionInfo">
+								<string key="name">startGame:</string>
+								<string key="candidateClassName">id</string>
+							</object>
+							<object class="IBActionInfo">
+								<string key="name">windowDidMove:</string>
+								<string key="candidateClassName">id</string>
+							</object>
+							<object class="IBActionInfo">
+								<string key="name">windowWillClose:</string>
+								<string key="candidateClassName">id</string>
+							</object>
+						</object>
+					</object>
+					<object class="NSMutableDictionary" key="outlets">
+						<bool key="EncodedWithXMLCoder">YES</bool>
+						<object class="NSArray" key="dict.sortedKeys">
+							<bool key="EncodedWithXMLCoder">YES</bool>
+							<string>bundle</string>
+							<string>gameWindow</string>
+							<string>inspector</string>
+							<string>prefs</string>
+							<string>rulesWindow</string>
+						</object>
+						<object class="NSArray" key="dict.values">
+							<bool key="EncodedWithXMLCoder">YES</bool>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+						</object>
+					</object>
+					<object class="NSMutableDictionary" key="toOneOutletInfosByName">
+						<bool key="EncodedWithXMLCoder">YES</bool>
+						<object class="NSArray" key="dict.sortedKeys">
+							<bool key="EncodedWithXMLCoder">YES</bool>
+							<string>bundle</string>
+							<string>gameWindow</string>
+							<string>inspector</string>
+							<string>prefs</string>
+							<string>rulesWindow</string>
+						</object>
+						<object class="NSArray" key="dict.values">
+							<bool key="EncodedWithXMLCoder">YES</bool>
+							<object class="IBToOneOutletInfo">
+								<string key="name">bundle</string>
+								<string key="candidateClassName">id</string>
+							</object>
+							<object class="IBToOneOutletInfo">
+								<string key="name">gameWindow</string>
+								<string key="candidateClassName">id</string>
+							</object>
+							<object class="IBToOneOutletInfo">
+								<string key="name">inspector</string>
+								<string key="candidateClassName">id</string>
+							</object>
+							<object class="IBToOneOutletInfo">
+								<string key="name">prefs</string>
+								<string key="candidateClassName">id</string>
+							</object>
+							<object class="IBToOneOutletInfo">
+								<string key="name">rulesWindow</string>
+								<string key="candidateClassName">id</string>
+							</object>
+						</object>
+					</object>
+					<object class="IBClassDescriptionSource" key="sourceIdentifier">
+						<string key="majorKey">IBProjectSource</string>
+						<string key="minorKey">./Classes/GameModule.h</string>
+					</object>
+				</object>
+			</object>
+		</object>
+		<int key="IBDocument.localizationMode">0</int>
+		<string key="IBDocument.TargetRuntimeIdentifier">IBCocoaFramework</string>
+		<object class="NSMutableDictionary" key="IBDocument.PluginDeclaredDependencies">
+			<string key="NS.key.0">com.apple.InterfaceBuilder.CocoaPlugin.macosx</string>
+			<real value="1070" key="NS.object.0"/>
+		</object>
+		<object class="NSMutableDictionary" key="IBDocument.PluginDeclaredDevelopmentDependencies">
+			<string key="NS.key.0">com.apple.InterfaceBuilder.CocoaPlugin.InterfaceBuilder3</string>
+			<integer value="3000" key="NS.object.0"/>
+		</object>
+		<bool key="IBDocument.PluginDeclaredDependenciesTrackSystemTargetVersion">YES</bool>
+		<int key="IBDocument.defaultPropertyAccessControl">3</int>
+	</data>
+</archive>

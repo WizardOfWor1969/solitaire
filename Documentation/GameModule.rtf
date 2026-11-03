@@ -1,0 +1,573 @@
+{\rtf0\ansi{\fonttbl\f2\fnil Times-Roman;\f3\ftech Symbol;\f0\fswiss Helvetica;\f1\fmodern Ohlfs;}
+\paperw16220
+\paperh13540
+\margl120
+\margr0
+\f2\b0\i0\ulnone\ql\fs24\fi0\li0\gray0\fc0\cf0\up0\dn0 Release 3.1. Copyright 
+\f3 ã
+\f2  1996, 1997, 1998 All Rights Reserved.  \
+
+\fs16 \
+\
+\
+
+\f0\b\fs56\li2100 GameModule
+\b0 \
+
+\fs16 \
+\
+\
+\
+\
+
+\pard\tx4880\b\fs28\fi-2780\li4880\fc0\cf0 Inherits From:
+\f2\b0 	NSObject\
+
+\f0\b Declared In:
+\f2\b0 	Solitaire/GameModule.h\
+
+\pard\fs16\li1360\fc0\cf0 \
+\
+\
+\
+
+\f0\b\fs36 Class Description
+\b0 \
+
+\fs16 \
+
+\pard\tx2480\tx2860\tx3240\f2\fs28\li2100\fc0\cf0 GameModule is an abstract superclass providing a generic framework for 
+\b .solitaire
+\b0  game modules.  It contains a number of methods which can be overridden to provide game-specific behavior.\
+
+\fs16 \
+
+\fs28 The methods 
+\b startGame:
+\b0 , 
+\b restartGame:
+\b0 , and 
+\b checkForWin:
+\b0  should always be overridden. \
+
+\pard\fs16\li1360\fc0\cf0 \
+\
+\
+\
+
+\f0\b\fs36 Symbolic Constants
+\b0 \
+
+\fs16 \
+
+\pard\tx2100\tx6140\tx6780\tx7440\tx8080\tx9360\b\fs20\fi-4440\li6140\fc0\cf0 SYNOPSIS
+\b0 \
+
+\pard\tx7440\tx8080\tx8720\tx9360\tx10020\tx10660\f2\b\fs28\fi-4040\li6140\fc0\cf0 IBOutlet
+\b0 	\
+
+\pard\fs16\li1360\fc0\cf0 \
+\
+\
+\
+
+\f0\b\fs36 Instance Variables
+\b0 \
+
+\fs16 \
+
+\pard\tx2480\tx2860\tx3240\f2\fs28\li2100\fc0\cf0 IBOutlet NSView* 
+\b inspector
+\b0 ;\
+IBOutlet NSWindow* 
+\b gameWindow
+\b0 ;\
+IBOutlet GamePref* 
+\b prefs
+\b0 ;\
+IBOutlet NSWindow* 
+\b rulesWindow
+\b0 ;\
+NSBundle* 
+\b bundle
+\b0 ;\
+NSString* 
+\b gameName
+\b0 ;\
+NSString* 
+\b frameName
+\b0 ;\
+CardSize 
+\b cardSize
+\b0 ;\
+BOOL 
+\b ignoreSizePref
+\b0 ;\
+CardBack 
+\b cardBack
+\b0 ;\
+NSColor* 
+\b desktopColor
+\b0 ; \
+
+\fs16 \
+\
+
+\pard\tx6140\fs28\fi-4040\li6140\fc0\cf0 inspector	Our inspector view\
+
+\fs16 \
+
+\fs28 gameWindow	Active game window\
+
+\fs16 \
+
+\fs28 prefs	Game's preference object\
+
+\fs16 \
+
+\fs28 rulesWindow	Window containing rules\
+
+\fs16 \
+
+\fs28 bundle	Our bundle for this module\
+
+\fs16 \
+
+\fs28 gameName	The name of our game\
+
+\fs16 \
+
+\fs28 frameName	Frame save string for gameWindow.\
+
+\fs16 \
+
+\fs28 cardSize	Current size of the cards\
+
+\fs16 \
+
+\fs28 ignoreSizePref	TRUE if only one size of cards is\
+
+\fs16 \
+
+\fs28 cardBack	Pattern on card backs\
+
+\fs16 \
+
+\fs28 desktopColor	Color of desktop\
+
+\pard\fs16\li1360\fc0\cf0 \
+\
+\
+\
+
+\f0\b\fs36 Method Types
+\b0 \
+
+\fs16 \
+
+\pard\tx6140\f2\fs28\fi-4040\li6140\fc0\cf0 Initialization/deallocation	
+\f3 -
+\f2  initFromBundle:withName:\
+
+\fs16 \
+
+\fs28 Our inspector	
+\f3 -
+\f2  inspector:\
+	
+\f3 -
+\f2  inspectorWillBeRemoved\
+	
+\f3 -
+\f2  inspectorInstalled\
+
+\fs16 \
+
+\fs28 Showing rules	
+\f3 -
+\f2  showRules:\
+
+\fs16 \
+
+\fs28 Starting/stopping play	
+\f3 -
+\f2  startGame:\
+	
+\f3 -
+\f2  restartGame:\
+	
+\f3 -
+\f2  endGame:\
+
+\fs16 \
+
+\fs28 Win/lose actions	
+\f3 -
+\f2  win\
+	
+\f3 -
+\f2  lose\
+	
+\f3 -
+\f2  checkForWin\
+
+\fs16 \
+
+\fs28 Setup	
+\f3 -
+\f2  windowShouldClose:\
+	
+\f3 -
+\f2  windowDidMove:\
+	
+\f3 -
+\f2  nibPathForCardSize:realSize:\
+	
+\f3 -
+\f2  loadGameWindow:ofSize:\
+	
+\f3 -
+\f2  commonGameSetup\
+
+\pard\fs16\li1360\fc0\cf0 \
+\
+\
+\
+
+\f0\b\fs36 Instance Methods
+\b0 \
+
+\fs16 \
+
+\pard\tx2480\tx2860\tx3240\b\fs28\li2100\fc0\cf0 checkForWin
+\b0 \
+
+\f2\fs8 \
+
+\pard\tx3240\f3\fs28\fi-760\li3240\fc0\cf0 -
+\f2  (void)
+\b checkForWin
+\b0 \
+
+\fs16 \
+
+\pard\tx2480\tx2860\tx3240\fs28\li2100\fc0\cf0 Determine if the game has been won.  Always override (unless your game is impossible to win).  If you determine that the game has been won, then call [
+\b self
+\b0  win]. \
+
+\fs16 \
+\
+\
+
+\f0\b\fs28 commonGameSetup
+\b0 \
+
+\f2\fs8 \
+
+\pard\tx3240\f3\fs28\fi-760\li3240\fc0\cf0 -
+\f2  (void)
+\b commonGameSetup
+\b0 \
+
+\fs16 \
+
+\pard\tx2480\tx2860\tx3240\fs28\li2100\fc0\cf0 HELPER METHOD.  DO NOT OVERRIDE.  We load the correct game nib after rescanning our generic preferences. \
+
+\fs16 \
+\
+\
+
+\f0\b\fs28 endGame:
+\b0 \
+
+\f2\fs8 \
+
+\pard\tx3240\f3\fs28\fi-760\li3240\fc0\cf0 -
+\f2  (void)
+\b endGame:
+\b0 (id)
+\i sender
+\i0 \
+
+\fs16 \
+
+\pard\tx2480\tx2860\tx3240\fs28\li2100\fc0\cf0 Sent when the game engine is about to switch to a different game.  Default implementation hides the game window and rules window. \
+
+\fs16 \
+\
+\
+
+\f0\b\fs28 initFromBundle:withName:
+\b0 \
+
+\f2\fs8 \
+
+\pard\tx3240\f3\fs28\fi-760\li3240\fc0\cf0 -
+\f2  
+\b initFromBundle:
+\b0 (NSBundle*)
+\i aBundle
+\i0  
+\b  withName:
+\b0 (NSString*)
+\i name
+\i0 \
+
+\fs16 \
+
+\pard\tx2480\tx2860\tx3240\fs28\li2100\fc0\cf0 Designated initializer for the GameModule class.  If this method is overridden in a subclass, always pass message back to this class via 
+\b super
+\b0 . \
+
+\fs16 \
+\
+\
+
+\f0\b\fs28 inspector:
+\b0 \
+
+\f2\fs8 \
+
+\pard\tx3240\f3\fs28\fi-760\li3240\fc0\cf0 -
+\f2  (NSView*)
+\b inspector:
+\b0 (id)
+\i sender
+\i0 \
+
+\fs16 \
+
+\pard\tx2480\tx2860\tx3240\fs28\li2100\fc0\cf0 Returns the module's inspector view. \
+
+\fs16 \
+\
+\
+
+\f0\b\fs28 inspectorInstalled
+\b0 \
+
+\f2\fs8 \
+
+\pard\tx3240\f3\fs28\fi-760\li3240\fc0\cf0 -
+\f2  (void)
+\b inspectorInstalled
+\b0 \
+
+\fs16 \
+
+\pard\tx2480\tx2860\tx3240\fs28\li2100\fc0\cf0 Sent immediately after this module's inspector view has been installed in the Game Selection Panel.  Override as needed.  The default implementation does nothing. \
+
+\fs16 \
+\
+\
+
+\f0\b\fs28 inspectorWillBeRemoved
+\b0 \
+
+\f2\fs8 \
+
+\pard\tx3240\f3\fs28\fi-760\li3240\fc0\cf0 -
+\f2  (void)
+\b inspectorWillBeRemoved
+\b0 \
+
+\fs16 \
+
+\pard\tx2480\tx2860\tx3240\fs28\li2100\fc0\cf0 Sent just before the module's inspector is removed; i.e.  before switching to a new game.  The default implementation does nothing. \
+
+\fs16 \
+\
+\
+
+\f0\b\fs28 loadGameWindow:ofSize:
+\b0 \
+
+\f2\fs8 \
+
+\pard\tx3240\f3\fs28\fi-760\li3240\fc0\cf0 -
+\f2  (void)
+\b loadGameWindow:
+\b0 (NSString*)
+\i path
+\i0  
+\b  ofSize:
+\b0 (CardSize)
+\i size
+\i0 \
+
+\fs16 \
+
+\pard\tx2480\tx2860\tx3240\fs28\li2100\fc0\cf0 Load the specified NIB file containing the game window. \
+
+\fs16 \
+\
+\
+
+\f0\b\fs28 lose
+\b0 \
+
+\f2\fs8 \
+
+\pard\tx3240\f3\fs28\fi-760\li3240\fc0\cf0 -
+\f2  (void)
+\b lose
+\b0 \
+
+\fs16 \
+
+\pard\tx2480\tx2860\tx3240\fs28\li2100\fc0\cf0 Called when the game has been lost.  Override to create new "lost" behaviour.  Most games will not bother to detect losing situations. \
+
+\fs16 \
+\
+\
+
+\f0\b\fs28 nibPathForCardSize:realSize:
+\b0 \
+
+\f2\fs8 \
+
+\pard\tx3240\f3\fs28\fi-760\li3240\fc0\cf0 -
+\f2  (NSString*)
+\b nibPathForCardSize:
+\b0 (CardSize)
+\i cardSize
+\i0 \
+	
+\b  realSize:
+\b0 (CardSize *)
+\i realSize
+\i0 \
+
+\fs16 \
+
+\pard\tx2480\tx2860\tx3240\fs28\li2100\fc0\cf0 Attempt to find the NIB containing the indicated CardSize.  If not found, try to find *any* game NIB.  Returns the actual size found in '
+\i realSize
+\i0 '. \
+
+\fs16 \
+\
+\
+
+\f0\b\fs28 restartGame:
+\b0 \
+
+\f2\fs8 \
+
+\pard\tx3240\f3\fs28\fi-760\li3240\fc0\cf0 -
+\f2  (void)
+\b restartGame:
+\b0 (id)
+\i sender
+\i0 \
+
+\fs16 \
+
+\pard\tx2480\tx2860\tx3240\fs28\li2100\fc0\cf0 Sent when user selects "Restart Game" option.  The game should start over, without shuffling the deck.  If overridden, always send the message back to the GameModule class via 
+\b super
+\b0 . \
+
+\fs16 \
+\
+\
+
+\f0\b\fs28 showRules:
+\b0 \
+
+\f2\fs8 \
+
+\pard\tx3240\f3\fs28\fi-760\li3240\fc0\cf0 -
+\f2  (void)
+\b showRules:
+\b0 (id)
+\i sender
+\i0 \
+
+\fs16 \
+
+\pard\tx2480\tx2860\tx3240\fs28\li2100\fc0\cf0 Displays the rules panel. \
+
+\fs16 \
+\
+\
+
+\f0\b\fs28 startGame:
+\b0 \
+
+\f2\fs8 \
+
+\pard\tx3240\f3\fs28\fi-760\li3240\fc0\cf0 -
+\f2  (void)
+\b startGame:
+\b0 (id)
+\i sender
+\i0 \
+
+\fs16 \
+
+\pard\tx2480\tx2860\tx3240\fs28\li2100\fc0\cf0 Start a new game; i.e.  shuffle the deck and deal.  If overridden, always send the message back to the GameModule class via 
+\b super
+\b0 . \
+
+\fs16 \
+\
+\
+
+\f0\b\fs28 win
+\b0 \
+
+\f2\fs8 \
+
+\pard\tx3240\f3\fs28\fi-760\li3240\fc0\cf0 -
+\f2  (void)
+\b win
+\b0 \
+
+\fs16 \
+
+\pard\tx2480\tx2860\tx3240\fs28\li2100\fc0\cf0 Called when the game has been won.  By default, invokes the generic "win" routine.  Override to create custom "game won" behaviour. \
+
+\fs16 \
+\
+\
+
+\f0\b\fs28 windowDidMove:
+\b0 \
+
+\f2\fs8 \
+
+\pard\tx3240\f3\fs28\fi-760\li3240\fc0\cf0 -
+\f2  (void)
+\b windowDidMove:
+\b0 (NSNotification *)
+\i notification
+\i0 \
+
+\fs16 \
+
+\pard\tx2480\tx2860\tx3240\fs28\li2100\fc0\cf0 Save the game window frame in the defaults database when the window has moved.  (I thought this could be done automatically for you). \
+
+\fs16 \
+\
+\
+
+\f0\b\fs28 windowShouldClose:
+\b0 \
+
+\f2\fs8 \
+
+\pard\tx3240\f3\fs28\fi-760\li3240\fc0\cf0 -
+\f2  (BOOL)
+\b windowShouldClose:
+\b0 (id)
+\i sender
+\i0 \
+
+\fs16 \
+
+\pard\tx2480\tx2860\tx3240\fs28\li2100\fc0\cf0 If the closing window is the game window we set our outlet to 
+\b nil
+\b0  and set it's delegate to 
+\b nil
+\b0  too. \
+
+}

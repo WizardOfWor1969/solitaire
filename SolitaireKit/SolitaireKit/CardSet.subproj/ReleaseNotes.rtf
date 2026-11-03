@@ -1,0 +1,72 @@
+{\rtf0\ansi{\fonttbl\f1\fswiss Helvetica;\f3\fmodern Courier;}
+\paperw11760
+\paperh7800
+\margl120
+\margr120
+{\colortbl;\red0\green0\blue0;}
+\pard\tx520\tx1060\tx1600\tx2120\tx2660\tx3200\tx3720\tx4260\tx4800\tx5320\f1\b\i0\ulnone\fs36\fc0\cf0 RELEASE NOTES
+\b0\fs24 \
+\
+August 1996\
+First OpenStep Compliant Release\
+\
+Besides becoming OpenStep compliant (and more OpenStep-like with everything now more strongly typed) there were other API changes/additions.\
+\
+
+\b\fs28 CardPileView
+\b0\fs24 \
+Added 
+\b setMaxVisibleCards
+\b0  and 
+\b maxVisibleCards
+\b0  so you can now set the maximum visible number of cards at any one time. (thanks to David Fedchenko).\
+\
+
+\b\fs28\fc1\cf1 CardPile
+\b0\fs24\fc0\cf0 \
+Changed 
+\b cardAt:
+\b0  to be 
+\b cardAtIndex:
+\b0  so it's more like NSArray's methods.\
+Changed 
+\b cardIndex:
+\b0  to 
+\b indexOfCard:
+\b0  so it's more like NSArray's methods.\
+Added 
+\b topCard
+\b0  and 
+\b bottomCard
+\b0  to get the top and bottom card respectively.\
+Added 
+\b dealTopCard
+\b0  which gives you the top card and removes it from the CardPile (thanks to Erik Kraft).\
+Removed 
+\b freeCards
+\b0  because the existing method 
+\b empty
+\b0  now does the exact same thing.\
+Changed 
+\b returnSize
+\b0  to 
+\b cardSize
+\b0  (don't know why it was named returnSize in the first place).\
+\
+
+\b\fs28\fc1\cf1 Card
+\b0\fs24\fc0\cf0 \
+Added some comparison methods: 
+\b isEqual:
+\b0 , 
+\b isOneLargerThan:
+\b0  and 
+\b isOneSmallerThan:
+\b0 . (thanks again to David Fedchenko)\
+
+\pard\tx1140\tx2300\tx3440\tx4600\tx5760\tx6900\tx8060\tx9200\tx10360\tx11520\fc0\cf0 \
+\
+Other minor changes included moving all the current documentation for the classes in CardSet into the code itself so that Adam Swift's autodoc could be used to generate documentation. This will come in handy any time the classes change or are extended. This was much easier than it would have been to just change the documentation to reflect all the changes that happened.\
+\
+
+}

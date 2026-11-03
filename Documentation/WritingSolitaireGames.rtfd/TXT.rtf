@@ -1,0 +1,444 @@
+{\rtf0\ansi{\fonttbl\f1\fnil Times-Roman;\f0\fswiss Helvetica;\f2\fmodern Ohlfs;}
+\paperw16220
+\paperh13220
+\margl120
+\margr0
+{\colortbl;\red0\green0\blue0;}
+\f1\b0\i0\ulnone\ql\fs24\fi0\li0\gray0\fc0\cf0\up0\dn0 Release 3.1 (February 1998)\
+\
+
+\pard\tx2480\tx2860\tx3240\fs16\li2100\fc0\cf0 \
+
+\fs28 \
+
+\fs16 \
+
+\fs28 \
+
+\fs16 \
+
+\pard\i\fs88\fc0\cf0 Writing Solitaire Games\
+
+\fs16 \
+\
+\
+\
+\
+\
+\
+\
+
+\f0\b\i0\fs52\li100 Introduction\
+
+\fs16 \
+\
+
+\pard\tx2480\tx2860\tx3240\f1\b0\fs28\li2100\fc0\cf0 This document describes the tools provided by the Solitaire Kit for writing new solitaire-style card games.  The kit consists of the program 
+\b Solitaire.app
+\b0  (which provides dynamic loading services for game modules), the Solitaire framework, and a sample game module named 
+\b Template.solitaire
+\b0  (from which all new games will evolve).\
+\
+The restriction that new games be written within the same direcotry structure as the Solitiare source code has now been removed with the addition of the Solitaire framework.  You'll likely want to copy the Template project and build from there, but as long as you've built and installed the framework you can build your new game wherever you'd like.  Just make sure to set the Framework search path so Solitaire.framework will be found.  The default is $(HOME)/Library/Frameworks. \
+\
+See the section 
+\b Writing a New Solitaire Module
+\b0  below for step-by-step details on beginning a new game project.\
+
+\fs16 \
+
+\pard\f0\b\li2100\fc0\cf0 \
+\
+\
+\
+
+\fs48 Solitaire.app\
+
+\fs16 \
+
+\pard\tx2480\tx2860\tx3240\f1\b0\fs28\li2100\fc0\cf0 Solitaire.app and Solitaire.framework provides several classes and informal protocols for game writers:\
+\
+
+\pard\tx2340\tx2860\tx3240\fi-240\li2340\fc0\cf0 ·	The 
+\b CardSet
+\b0  classes, for displaying and manipulating piles of playing cards.  These are contained in 
+\b CardSet.subproj
+\b0 , with the header file 
+\b CardSet.h
+\b0 .  This subproject can be extracted from Solitaire for building card games outside the Solitaire framework.  Full class documentation is located in 
+\b Solitaire/Documentation/CardSet
+\b0 .  Understanding these classes is essential for writing new games.\
+
+\pard\tx2480\tx2860\tx3240\li2100\fc0\cf0 \
+
+\pard\tx2340\tx2860\tx3240\fi-240\li2340\fc0\cf0 ·	An object of the Solitaire class (referred to as the 
+\b Solitaire object
+\b0 ) acts as the program controller, and vends access to general preferences.  Call 
+\b [NSApp delegate] 
+\b0 to message the Solitaire object (this used to be through the S
+\b olEngine(void)
+\b0  function).  The following messages can then be sent:\
+
+\pard\tx2480\tx2860\tx3240\li2100\fc0\cf0 \
+	± (CardSize)
+\b cardSize
+\b0 \
+	± (CardBack)
+\b cardBack
+\b0 \
+	± (NXColor)
+\b backgroundColor
+\b0 \
+\
+
+\pard\tx2340\tx2860\tx3240\fi-240\li2340\fc0\cf0 	These methods are rarely used in game module programming, as card size, card back, and background settings are handled automatically by the 
+\b GameModule
+\b0  class.\
+	\
+	Solitaire includes the generic undo/redo code from 
+\b Draw.app
+\b0 , and the Solitaire class is a subclass of 
+\b ChangeManager
+\b0 , allowing future games to implement undo/redo.\
+
+\pard\tx2480\tx2860\tx3240\li2100\fc0\cf0 \
+
+\pard\tx2340\tx2860\tx3240\fi-240\li2340\fc0\cf0 ·	The 
+\b GameModule
+\b0  class is the abstract superclass from which all game controller classes must inherit.  It hides the details of game loading, CardSet preference setting, and provides methods for controlling generic aspects of game play such as starting a new game, displaying the rules, displaying the game inspector, remembering the location of game windows, and loading the game NIBS.  Class documentation is provided in 
+\b Documentation/GameModule.rtf
+\b0 .  Use the code provided in 
+\b Template.[hm]
+\b0  (in the Template project) as the starting point for writing a custom GameModule subclass.\
+
+\pard\tx2480\tx2860\tx3240\li2100\fc0\cf0 \
+
+\pard\tx2340\tx2860\tx3240\fi-240\li2340\fc0\cf0 ·	The 
+\b GamePref
+\b0  class is the abstract superclass from which all game-specific preferences controllers must inherit.  It contains one method (± 
+\b registerPrefs
+\b0 ) which must be overridden if the game has preferences to register.\
+\
+
+\pard\tx2480\tx2860\tx3240\fs16\li2100\fc0\cf0 \
+
+\pard\f0\b\li2100\fc0\cf0 \
+\
+\
+\
+
+\fs48 Template.solitaire and Game Modules\
+
+\fs16 \
+
+\pard\tx2480\tx2860\tx3240\f1\b0\fs28\li2100\fc0\cf0 The 
+\b Template
+\b0  project (which builds into 
+\b Template.solitaire
+\b0 ) provides a starting point for new games.  The components of this (and every game) are:\
+\
+
+\pard\tx2340\tx2860\tx3240\fi-240\li2340\fc0\cf0 ·	A GameModule subclass, whose class name matches the game name.  A single instance of this class (referred to as the 
+\b game controller object
+\b0 ) is allocated the first time the game is selected in 
+\b Solitaire.app
+\b0 ; it is never freed.  Access to the current game's controller object is always available through the 
+\b [
+\i GameModuleClass
+\i0  sharedInstance]
+\b0  class method (as long as you define it... see any of the other game modules for an example) (This used to be accessed through the 
+\b SolGameController(void) 
+\b0 function).  All messages sent from Solitaire.app to the game are sent to the game controller object.\
+\
+	See the class documentation for 
+\b GameModule
+\b0  for more details.  Use the sample subclass 
+\b Template.[hm]
+\b0  as the starting point for a new game.\
+
+\pard\tx2480\tx2860\tx3240\li2100\fc0\cf0 \
+
+\pard\tx2340\tx2860\tx3240\fi-240\li2340\fc0\cf0 ·	A GamePref subclass, in which the ± 
+\b registerPrefs 
+\b0 method has been overridden.\
+
+\pard\tx2480\tx2860\tx3240\li2100\fc0\cf0 \
+
+\pard\tx2340\tx2860\tx3240\fi-240\li2340\fc0\cf0 ·	A 
+\b localstrings.h
+\b0  file in which localization of user-visible strings is performed.  This should be compile into the file 
+\b Localizable.strings
+\b0  using genstrings at the end of module development.
+\b \
+
+\pard\tx2480\tx2860\tx3240\b0\li2100\fc0\cf0 \
+
+\pard\tx2340\tx2860\tx3240\fi-240\li2340\fc0\cf0 ·	
+\b Engine.nib
+\b0 , which is loaded once by (and owned by) the game controller object.  This nib must contain a game inspector view, and an object of the custom GamePref subclass.  
+\b Delegates
+\b0  of the card piles should also be in this nib file.\
+\
+·	
+\b LargeGame.nib
+\b0  and 
+\b SmallGame.nib 
+\b0 contain the "playing field" for the game, using the two different card sizes.  These nibs are loaded and freed as the active game and the card size preference is changed.  They are owned by the game controller.\
+\
+·	
+\b Rules.nib
+\b0  contains a single panel in which the rules of the game are displayed.\
+
+\i\fs16\fi0\li0 \
+\
+\
+\
+\
+\
+\
+\
+
+\f0\b\i0\fs52\li100 Writing a New Solitaire Module\
+
+\fs16 \
+\
+
+\f1\b0\fs28\fi-240\li2340 \
+
+\f0\b\fs48\fi0\li2100 Preliminaries\
+
+\pard\tx2480\tx2860\tx3240\f1\b0\fs28\li2100\fc1\cf1 \
+First, select a name for the new game.  It must be a single word (no spaces), and must be 
+\b UNIQUE AMONG ALL EXISTING SOLITAIRE MODULES
+\b0 .  Contact one of the game authors to informally 
+\i register
+\i0  your name to prevent name clashes.  For the purposes of this discussion, the name 
+\b MyGame
+\b0  will be used.\
+\
+Follow these (tedious) steps to create a new game project.  Make sure you save all changes after each step. (Note that these instructions were not updated for PB 4.x)\
+\
+
+\pard\tx2340\tx2860\tx3240\fi-240\li2340\fc1\cf1 ·	open the 
+\b PB.project
+\b0  in the Template project, do a 
+\b make clean
+\b0 , close the project\
+\
+·	make  a 
+\b copy
+\b0  of the Template project\
+\
+·	
+\b rename
+\b0  the 
+\b directory
+\b0  to the name of your game (i.e. MyGame)\
+\
+·	rename 
+\b Template.h
+\b0  and 
+\b Template.m
+\b0  to 
+\b MyGame.h
+\b0  and 
+\b MyGame.m
+\b0 \
+\
+·	rename 
+\b TemplatePrefs.h
+\b0  and 
+\b TemplatePrefs.m
+\b0  to 
+\b MyGamePrefs.h
+\b0  and 
+\b MyGamePrefs.m
+\b0 \
+\
+·	in 
+\b MyGame
+\b0 , open 
+\b PB.project
+\b0 , go to 
+\b Attributes
+\b0 , change the name from Template to MyGame\
+\
+·	go to 
+\b Files
+\b0 , remove the 
+\b greyed out
+\b0  class entries for Template.m and TemplatePrefs.m\
+\
+·	add 
+\b MyGame.m
+\b0  and 
+\b MyGamePrefs.m
+\b0 \
+\
+·	edit
+\b  MyGame.h
+\b0 , change comments and name of class from 
+\b Template
+\b0  to 
+\b MyGame
+\b0 \
+\
+·	edit
+\b  MyGame.m
+\b0 , change 
+\b #import "Template.h"
+\b0  to 
+\b #import "MyGame.h"
+\b0 ; change classname to 
+\b MyGame
+\b0 \
+\
+·	edit 
+\b MyGamePrefs.h
+\b0 , change comments and name of class from 
+\b TemplatePrefs
+\b0  to 
+\b MyGamePrefs
+\b0 \
+\
+·	edit 
+\b MyGamePrefs.m
+\b0 , change 
+\b #import "TemplatePrefs.h"
+\b0  to 
+\b #import "MyGamePrefs.h"
+\b0 ; change classname to 
+\b MyGamePrefs
+\b0 \
+\
+·	edit 
+\b localstrings.h
+\b0 , change first string in 
+\b LOCALIZED_GAME_NAME
+\b0  to 
+\b MyGame
+\b0 ; if you want the name displayed in the game selection list to be something different than the internal game name, replace the NULL with that string (this string can contain spaces, unlike the internal game name)\
+\
+·	in a Terminal, change into the English.lproj directory and run the following commands:\
+\
+
+\f2 		rm Localizable.strings\
+		genstrings ../*.[hcm] > Localizable.strings\
+
+\f1 	\
+·	open 
+\b Engine.nib
+\b0  and make these changes:\
+\
+
+\pard\tx2700\tx2860\tx3240\li2700\fc1\cf1 ·	drag 
+\b MyGame.h
+\b0  and 
+\b MyGamePrefs.h
+\b0  into the 
+\b classes suitcase
+\b0 \
+·	go to 
+\b Objects
+\b0 , change the class of 
+\b TemplatePrefs
+\b0  object to 
+\b MyGamePrefs
+\b0 ; change the comment label\
+·	change the class of the 
+\b File's Owner
+\b0  from 
+\b Template
+\b0  to 
+\b MyGame
+\b0 \
+·	go to 
+\b Classes
+\b0 , delete the 
+\b Object/GameModule/Template
+\b0  and 
+\b Object/GamePref/TemplatePrefs
+\b0  classes\
+·	in the "
+\b inspector
+\b0 " panel, change the 
+\b comment label
+\b0  to reflect the game name\
+
+\pard\tx2340\tx2860\tx3240\fi-240\li2340\fc1\cf1 \
+·	open 
+\b LargeGame.nib
+\b0  and make these changes:\
+\
+
+\pard\tx2700\tx2860\tx3240\li2700\fc1\cf1 ·	drag 
+\b MyGame.h
+\b0  into the classes suitcase\
+·	go to 
+\b Objects
+\b0 , change the class of 
+\b File's Owner
+\b0  from 
+\b Template
+\b0  to 
+\b MyGame
+\b0 \
+· go to 
+\b Classes
+\b0 , delete the 
+\b Object/GameModule/Template
+\b0  class\
+·	open the game window, change the 
+\b title
+\b0  to match your game\
+
+\pard\tx2340\tx2860\tx3240\fi-240\li2340\fc1\cf1 \
+· repeat the above steps for 
+\b SmallGame.nib
+\b0  and 
+\b Rules.nib
+\b0  (has a rules panel, not a game window)\
+\
+· 
+\b build
+\b0  the project\
+\
+·	if everything worked, you will have 
+\b MyGame.solitaire
+\b0 ; double-click it to try it out (assuming Solitaire.app is in your search path)\
+
+\f0\b\fs16\fi0\li100\fc0\cf0 \
+\
+
+\f1\b0\fs28\fi-240\li2340 \
+
+\f0\b\fs48\fi0\li2100 Coding a Game\
+
+\pard\tx2480\tx2860\tx3240\f1\b0\fs28\li2100\fc1\cf1 \
+The best way to understand how games work is to examine the source code for the existing games.  An understanding of the 
+\b CardSet
+\b0  classes and the 
+\b GameModule
+\b0  class are crucial.  In a nutshell, you lay out 
+\b CardPileViews
+\b0  in 
+\b SmallGame.nib
+\b0  and 
+\b LargeGame.nib
+\b0 , and create 
+\b delegate
+\b0  objects for these views.  The delegates handle most aspects of game play.\
+\
+Each game module is given a unique memory zone, so use the 
+\b allocFromZone:
+\b0  style of memory allocation.\
+\
+
+\b IMPORTANT:  All class names, whether they are compiled into Solitaire.app, or loaded dynamically from a game module, must be unique.  This includes the delegate classes created to handle game play.  To reduce the chances of a name clash, preface all internal class names with the game name (or a reasonable subset).  Neither Klondike.solitaire nor Pyramid.solitaire follow this rule(the luxury of being first).
+\b0 \
+\
+\
+\
+\
+
+}

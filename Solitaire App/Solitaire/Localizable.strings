@@ -1,0 +1,21 @@
+/* no game NIB files found so game cannot be played */
+"Cannot find SmallGame.nib or LargeGame.nib.";
+
+/* message displayed is alert panel when user tries to open a file that is not a .solitaire file */
+"%@ is not a file that Solitaire.app can open.";
+
+/* no games found */
+"No games found.  Please install .solitaire bundles in the app wrapper, /LocalLibrary/Solitaire, or ~/Library/Solitaire.";
+
+/* nib files appear to have vanished in mid-game */
+"Hey, did you delete a NIB file?";
+
+/* title of error panel displayed when user tries to open a file that is not a .solitaire file */
+"Open Game Module";
+
+/* message displayed in alert panel when game bundle fails to load */
+"Could not dynamically load class: %@";
+
+/* button in alert panel displayed when no games found */
+"Terminate Program";
+

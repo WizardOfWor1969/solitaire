@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.Cocoa.XIB" version="3.0" toolsVersion="17701" targetRuntime="MacOSX.Cocoa" propertyAccessControl="none" useAutolayout="YES">
+    <dependencies>
+        <deployment version="1070" identifier="macosx"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.CocoaPlugin" version="17701"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <customObject id="-2" userLabel="File's Owner" customClass="FreezeL">
+            <connections>
+                <outlet property="gamePileDelegate" destination="19" id="23"/>
+                <outlet property="inspector" destination="15" id="20"/>
+                <outlet property="prefs" destination="10" id="21"/>
+                <outlet property="suitPileDelegate" destination="2" id="24"/>
+                <outlet property="tempPileDelegate" destination="3" id="25"/>
+            </connections>
+        </customObject>
+        <customObject id="-1" userLabel="First Responder" customClass="FirstResponder"/>
+        <customObject id="-3" userLabel="Application"/>
+        <customObject id="2" userLabel="FreezeLSuitDelegate" customClass="FreezeLSuitDelegate"/>
+        <customObject id="3" userLabel="FreezeLTempDelegate" customClass="FreezeLTempDelegate"/>
+        <window title="Window" allowsToolTipsWhenApplicationIsInactive="NO" autorecalculatesKeyViewLoop="NO" releasedWhenClosed="NO" visibleAtLaunch="NO" animationBehavior="default" id="6" userLabel="Inspector">
+            <windowStyleMask key="styleMask" titled="YES"/>
+            <windowPositionMask key="initialPositionMask" leftStrut="YES" rightStrut="YES" topStrut="YES" bottomStrut="YES"/>
+            <rect key="contentRect" x="189" y="538" width="385" height="174"/>
+            <rect key="screenRect" x="0.0" y="0.0" width="2560" height="1417"/>
+            <view key="contentView" id="14">
+                <rect key="frame" x="0.0" y="0.0" width="385" height="174"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <box fixedFrame="YES" title="Box" titlePosition="noTitle" translatesAutoresizingMaskIntoConstraints="NO" id="15">
+                        <rect key="frame" x="6" y="18" width="370" height="147"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                        <view key="contentView" id="MEr-xo-MU8">
+                            <rect key="frame" x="3" y="3" width="364" height="141"/>
+                            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                            <subviews>
+                                <button verticalHuggingPriority="750" fixedFrame="YES" imageHugsTitle="YES" translatesAutoresizingMaskIntoConstraints="NO" id="12">
+                                    <rect key="frame" x="304" y="5" width="56" height="24"/>
+                                    <autoresizingMask key="autoresizingMask"/>
+                                    <buttonCell key="cell" type="push" title="Rules..." bezelStyle="rounded" alignment="center" borderStyle="border" inset="2" id="83">
+                                        <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                        <font key="font" size="12" name="Helvetica"/>
+                                    </buttonCell>
+                                    <connections>
+                                        <action selector="showRules:" target="-2" id="22"/>
+                                    </connections>
+                                </button>
+                                <box fixedFrame="YES" title="Lifetime" translatesAutoresizingMaskIntoConstraints="NO" id="39">
+                                    <rect key="frame" x="10" y="78" width="121" height="58"/>
+                                    <autoresizingMask key="autoresizingMask"/>
+                                    <view key="contentView" id="QVb-N8-KDE">
+                                        <rect key="frame" x="3" y="3" width="115" height="37"/>
+                                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                                        <subviews>
+                                            <textField verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" fixedFrame="YES" preferredMaxLayoutWidth="41" translatesAutoresizingMaskIntoConstraints="NO" id="33">
+                                                <rect key="frame" x="18" y="21" width="45" height="19"/>
+                                                <autoresizingMask key="autoresizingMask"/>
+                                                <textFieldCell key="cell" alignment="right" title="Wins:" id="84">
+                                                    <font key="font" size="16" name="Helvetica"/>
+                                                    <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                                    <color key="backgroundColor" name="controlColor" catalog="System" colorSpace="catalog"/>
+                                                </textFieldCell>
+                                            </textField>
+                                            <textField verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" fixedFrame="YES" preferredMaxLayoutWidth="45" translatesAutoresizingMaskIntoConstraints="NO" id="34">
+                                                <rect key="frame" x="65" y="21" width="49" height="19"/>
+                                                <autoresizingMask key="autoresizingMask"/>
+                                                <textFieldCell key="cell" alignment="right" title="0" id="85">
+                                                    <font key="font" size="16" name="Helvetica"/>
+                                                    <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                                    <color key="backgroundColor" name="controlColor" catalog="System" colorSpace="catalog"/>
+                                                </textFieldCell>
+                                            </textField>
+                                            <textField verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" fixedFrame="YES" preferredMaxLayoutWidth="56" translatesAutoresizingMaskIntoConstraints="NO" id="36">
+                                                <rect key="frame" x="5" y="5" width="60" height="19"/>
+                                                <autoresizingMask key="autoresizingMask"/>
+                                                <textFieldCell key="cell" alignment="right" title="Losses:" id="86">
+                                                    <font key="font" size="16" name="Helvetica"/>
+                                                    <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                                    <color key="backgroundColor" name="controlColor" catalog="System" colorSpace="catalog"/>
+                                                </textFieldCell>
+                                            </textField>
+                                            <textField verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" fixedFrame="YES" preferredMaxLayoutWidth="45" translatesAutoresizingMaskIntoConstraints="NO" id="37">
+                                                <rect key="frame" x="65" y="5" width="49" height="19"/>
+                                                <autoresizingMask key="autoresizingMask"/>
+                                                <textFieldCell key="cell" alignment="right" title="0" id="87">
+                                                    <font key="font" size="16" name="Helvetica"/>
+                                                    <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                                    <color key="backgroundColor" name="controlColor" catalog="System" colorSpace="catalog"/>
+                                                </textFieldCell>
+                                            </textField>
+                                        </subviews>
+                                    </view>
+                                    <font key="titleFont" metaFont="system" size="14"/>
+                                </box>
+                                <box fixedFrame="YES" title="Current" translatesAutoresizingMaskIntoConstraints="NO" id="50">
+                                    <rect key="frame" x="10" y="10" width="121" height="58"/>
+                                    <autoresizingMask key="autoresizingMask"/>
+                                    <view key="contentView" id="ZB8-am-82m">
+                                        <rect key="frame" x="3" y="3" width="115" height="37"/>
+                                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                                        <subviews>
+                                            <textField verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" fixedFrame="YES" preferredMaxLayoutWidth="41" translatesAutoresizingMaskIntoConstraints="NO" id="56">
+                                                <rect key="frame" x="18" y="21" width="45" height="19"/>
+                                                <autoresizingMask key="autoresizingMask"/>
+                                                <textFieldCell key="cell" alignment="right" title="Wins:" id="91">
+                                                    <font key="font" size="16" name="Helvetica"/>
+                                                    <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                                    <color key="backgroundColor" name="controlColor" catalog="System" colorSpace="catalog"/>
+                                                </textFieldCell>
+                                            </textField>
+                                            <textField verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" fixedFrame="YES" preferredMaxLayoutWidth="45" translatesAutoresizingMaskIntoConstraints="NO" id="49">
+                                                <rect key="frame" x="65" y="21" width="49" height="19"/>
+                                                <autoresizingMask key="autoresizingMask"/>
+                                                <textFieldCell key="cell" alignment="right" title="0" id="88">
+                                                    <font key="font" size="16" name="Helvetica"/>
+                                                    <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                                    <color key="backgroundColor" name="controlColor" catalog="System" colorSpace="catalog"/>
+                                                </textFieldCell>
+                                            </textField>
+                                            <textField verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" fixedFrame="YES" preferredMaxLayoutWidth="56" translatesAutoresizingMaskIntoConstraints="NO" id="51">
+                                                <rect key="frame" x="5" y="5" width="60" height="19"/>
+                                                <autoresizingMask key="autoresizingMask"/>
+                                                <textFieldCell key="cell" alignment="right" title="Losses:" id="89">
+                                                    <font key="font" size="16" name="Helvetica"/>
+                                                    <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                                    <color key="backgroundColor" name="controlColor" catalog="System" colorSpace="catalog"/>
+                                                </textFieldCell>
+                                            </textField>
+                                            <textField verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" fixedFrame="YES" preferredMaxLayoutWidth="45" translatesAutoresizingMaskIntoConstraints="NO" id="53">
+                                                <rect key="frame" x="65" y="5" width="49" height="19"/>
+                                                <autoresizingMask key="autoresizingMask"/>
+                                                <textFieldCell key="cell" alignment="right" title="0" id="90">
+                                                    <font key="font" size="16" name="Helvetica"/>
+                                                    <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                                    <color key="backgroundColor" name="controlColor" catalog="System" colorSpace="catalog"/>
+                                                </textFieldCell>
+                                            </textField>
+                                        </subviews>
+                                    </view>
+                                    <font key="titleFont" metaFont="system" size="14"/>
+                                </box>
+                                <textField verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" fixedFrame="YES" preferredMaxLayoutWidth="135" translatesAutoresizingMaskIntoConstraints="NO" id="75">
+                                    <rect key="frame" x="153" y="82" width="139" height="43"/>
+                                    <autoresizingMask key="autoresizingMask"/>
+                                    <textFieldCell key="cell" alignment="center" title="FreezeL" id="92">
+                                        <font key="font" size="36" name="Helvetica-Oblique"/>
+                                        <color key="textColor" white="1" alpha="1" colorSpace="calibratedWhite"/>
+                                        <color key="backgroundColor" white="0.0" alpha="1" colorSpace="calibratedWhite"/>
+                                    </textFieldCell>
+                                </textField>
+                            </subviews>
+                        </view>
+                        <font key="titleFont" size="12" name="Helvetica"/>
+                    </box>
+                </subviews>
+            </view>
+            <point key="canvasLocation" x="-181" y="122"/>
+        </window>
+        <customObject id="10" userLabel="FreezeLPrefs" customClass="FreezeLPrefs">
+            <connections>
+                <outlet property="currentLossesTF" destination="53" id="78"/>
+                <outlet property="currentWinsTF" destination="49" id="77"/>
+                <outlet property="lifetimeLossesTF" destination="37" id="81"/>
+                <outlet property="lifetimeWinsTF" destination="34" id="80"/>
+            </connections>
+        </customObject>
+        <customObject id="19" userLabel="FreezeLGameDelegate" customClass="FreezeLGameDelegate"/>
+    </objects>
+</document>

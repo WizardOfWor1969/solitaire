@@ -1,0 +1,970 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.Cocoa.XIB" version="3.0" toolsVersion="17701" targetRuntime="MacOSX.Cocoa" propertyAccessControl="none" useAutolayout="YES">
+    <dependencies>
+        <deployment version="1070" identifier="macosx"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.CocoaPlugin" version="17701"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <customObject id="-2" userLabel="File's Owner" customClass="Tenpile">
+            <connections>
+                <outlet property="rulesWindow" destination="5" id="6"/>
+            </connections>
+        </customObject>
+        <customObject id="-1" userLabel="First Responder" customClass="FirstResponder"/>
+        <customObject id="-3" userLabel="Application" customClass="NSObject"/>
+        <window title="Rules" allowsToolTipsWhenApplicationIsInactive="NO" autorecalculatesKeyViewLoop="NO" releasedWhenClosed="NO" visibleAtLaunch="NO" animationBehavior="default" id="5" userLabel="RulesPanel" customClass="NSPanel">
+            <windowStyleMask key="styleMask" titled="YES" closable="YES" resizable="YES"/>
+            <windowPositionMask key="initialPositionMask" leftStrut="YES" rightStrut="YES" topStrut="YES" bottomStrut="YES"/>
+            <rect key="contentRect" x="280" y="271" width="396" height="369"/>
+            <rect key="screenRect" x="0.0" y="0.0" width="2560" height="1417"/>
+            <value key="minSize" type="size" width="398" height="379"/>
+            <view key="contentView" id="3">
+                <rect key="frame" x="0.0" y="0.0" width="396" height="369"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <imageView fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="11">
+                        <rect key="frame" x="62" y="222" width="271" height="145"/>
+                        <autoresizingMask key="autoresizingMask" flexibleMinX="YES" flexibleMaxX="YES" flexibleMinY="YES"/>
+                        <imageCell key="cell" refusesFirstResponder="YES" alignment="left" imageFrameStyle="grayBezel" image="Layout" id="13"/>
+                    </imageView>
+                    <scrollView fixedFrame="YES" borderType="none" horizontalLineScroll="10" horizontalPageScroll="10" verticalLineScroll="10" verticalPageScroll="10" hasHorizontalScroller="NO" usesPredominantAxisScrolling="NO" translatesAutoresizingMaskIntoConstraints="NO" id="9">
+                        <rect key="frame" x="0.0" y="0.0" width="396" height="216"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <clipView key="contentView" id="UGu-c3-aJ2">
+                            <rect key="frame" x="0.0" y="0.0" width="381" height="216"/>
+                            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                            <subviews>
+                                <textView editable="NO" verticallyResizable="YES" baseWritingDirection="leftToRight" usesFontPanel="YES" usesRuler="YES" smartInsertDelete="YES" id="10">
+                                    <rect key="frame" x="0.0" y="-49" width="380" height="909"/>
+                                    <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                                    <color key="textColor" name="textColor" catalog="System" colorSpace="catalog"/>
+                                    <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                    <size key="minSize" width="380" height="216"/>
+                                    <size key="maxSize" width="396" height="10000000"/>
+                                    <attributedString key="textStorage">
+                                        <fragment>
+                                            <string key="content" base64-UTF8="YES">
+Cg
+</string>
+                                            <attributes>
+                                                <color key="NSColor" name="textColor" catalog="System" colorSpace="catalog"/>
+                                                <font key="NSFont" size="18" name="Helvetica-Bold"/>
+                                                <paragraphStyle key="NSParagraphStyle" alignment="center" lineBreakMode="wordWrapping" baseWritingDirection="leftToRight" tighteningFactorForTruncation="0.0" allowsDefaultTighteningForTruncation="NO">
+                                                    <tabStops>
+                                                        <textTab alignment="left" location="26">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="53">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="80">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="106">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="133">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="160">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="186">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="213">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="240">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="266">
+                                                            <options/>
+                                                        </textTab>
+                                                    </tabStops>
+                                                </paragraphStyle>
+                                            </attributes>
+                                        </fragment>
+                                        <fragment content="FreezeL">
+                                            <attributes>
+                                                <color key="NSColor" name="textColor" catalog="System" colorSpace="catalog"/>
+                                                <font key="NSFont" size="18" name="Helvetica-BoldOblique"/>
+                                                <paragraphStyle key="NSParagraphStyle" alignment="center" lineBreakMode="wordWrapping" baseWritingDirection="leftToRight" tighteningFactorForTruncation="0.0" allowsDefaultTighteningForTruncation="NO">
+                                                    <tabStops>
+                                                        <textTab alignment="left" location="26">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="53">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="80">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="106">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="133">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="160">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="186">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="213">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="240">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="266">
+                                                            <options/>
+                                                        </textTab>
+                                                    </tabStops>
+                                                </paragraphStyle>
+                                            </attributes>
+                                        </fragment>
+                                        <fragment>
+                                            <string key="content">
+________________
+</string>
+                                            <attributes>
+                                                <color key="NSColor" name="textColor" catalog="System" colorSpace="catalog"/>
+                                                <font key="NSFont" size="18" name="Helvetica-Bold"/>
+                                                <paragraphStyle key="NSParagraphStyle" alignment="center" lineBreakMode="wordWrapping" baseWritingDirection="leftToRight" tighteningFactorForTruncation="0.0" allowsDefaultTighteningForTruncation="NO">
+                                                    <tabStops>
+                                                        <textTab alignment="left" location="26">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="53">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="80">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="106">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="133">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="160">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="186">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="213">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="240">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="266">
+                                                            <options/>
+                                                        </textTab>
+                                                    </tabStops>
+                                                </paragraphStyle>
+                                            </attributes>
+                                        </fragment>
+                                        <fragment>
+                                            <string key="content" base64-UTF8="YES">
+Cg
+</string>
+                                            <attributes>
+                                                <color key="NSColor" name="textColor" catalog="System" colorSpace="catalog"/>
+                                                <font key="NSFont" size="18" name="Helvetica-Bold"/>
+                                                <paragraphStyle key="NSParagraphStyle" alignment="natural" lineBreakMode="wordWrapping" baseWritingDirection="leftToRight" tighteningFactorForTruncation="0.0" allowsDefaultTighteningForTruncation="NO">
+                                                    <tabStops>
+                                                        <textTab alignment="left" location="26">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="53">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="80">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="106">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="133">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="160">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="186">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="213">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="240">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="266">
+                                                            <options/>
+                                                        </textTab>
+                                                    </tabStops>
+                                                </paragraphStyle>
+                                            </attributes>
+                                        </fragment>
+                                        <fragment>
+                                            <string key="content">Object of the Game
+</string>
+                                            <attributes>
+                                                <color key="NSColor" name="textColor" catalog="System" colorSpace="catalog"/>
+                                                <font key="NSFont" size="14" name="Helvetica-Bold"/>
+                                                <paragraphStyle key="NSParagraphStyle" alignment="natural" lineBreakMode="wordWrapping" baseWritingDirection="leftToRight" tighteningFactorForTruncation="0.0" allowsDefaultTighteningForTruncation="NO">
+                                                    <tabStops>
+                                                        <textTab alignment="left" location="26">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="53">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="80">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="106">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="133">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="160">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="186">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="213">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="240">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="266">
+                                                            <options/>
+                                                        </textTab>
+                                                    </tabStops>
+                                                </paragraphStyle>
+                                            </attributes>
+                                        </fragment>
+                                        <fragment>
+                                            <string key="content">
+Move all aces, as they become available, to the foundation piles.  Build them up in suit to Kings.</string>
+                                            <attributes>
+                                                <color key="NSColor" name="textColor" catalog="System" colorSpace="catalog"/>
+                                                <font key="NSFont" size="14" name="Times-Roman"/>
+                                                <paragraphStyle key="NSParagraphStyle" alignment="natural" lineBreakMode="wordWrapping" baseWritingDirection="leftToRight" firstLineHeadIndent="26" headIndent="27" tighteningFactorForTruncation="0.0" allowsDefaultTighteningForTruncation="NO">
+                                                    <tabStops>
+                                                        <textTab alignment="left" location="26">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="53">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="80">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="106">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="133">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="160">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="186">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="213">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="240">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="266">
+                                                            <options/>
+                                                        </textTab>
+                                                    </tabStops>
+                                                </paragraphStyle>
+                                            </attributes>
+                                        </fragment>
+                                        <fragment>
+                                            <string key="content" base64-UTF8="YES">
+Cg
+</string>
+                                            <attributes>
+                                                <color key="NSColor" name="textColor" catalog="System" colorSpace="catalog"/>
+                                                <font key="NSFont" size="14" name="Helvetica-Bold"/>
+                                                <paragraphStyle key="NSParagraphStyle" alignment="natural" lineBreakMode="wordWrapping" baseWritingDirection="leftToRight" firstLineHeadIndent="26" headIndent="27" tighteningFactorForTruncation="0.0" allowsDefaultTighteningForTruncation="NO">
+                                                    <tabStops>
+                                                        <textTab alignment="left" location="26">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="53">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="80">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="106">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="133">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="160">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="186">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="213">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="240">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="266">
+                                                            <options/>
+                                                        </textTab>
+                                                    </tabStops>
+                                                </paragraphStyle>
+                                            </attributes>
+                                        </fragment>
+                                        <fragment>
+                                            <string key="content">
+Game Play
+</string>
+                                            <attributes>
+                                                <color key="NSColor" name="textColor" catalog="System" colorSpace="catalog"/>
+                                                <font key="NSFont" size="14" name="Helvetica-Bold"/>
+                                                <paragraphStyle key="NSParagraphStyle" alignment="natural" lineBreakMode="wordWrapping" baseWritingDirection="leftToRight" tighteningFactorForTruncation="0.0" allowsDefaultTighteningForTruncation="NO">
+                                                    <tabStops>
+                                                        <textTab alignment="left" location="26">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="53">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="80">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="106">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="133">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="160">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="186">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="213">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="240">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="266">
+                                                            <options/>
+                                                        </textTab>
+                                                    </tabStops>
+                                                </paragraphStyle>
+                                            </attributes>
+                                        </fragment>
+                                        <fragment>
+                                            <string key="content">
+On the face-up cards in the tableau, build down in alternating colors.  The top card of a pile is always available for play on a foundation or one of the temporary areas.
+
+Temporary spaces can hold one card each, independant of it's suit or value.  The cards on the temporary spaces are always available for play.
+
+A space made by clearing away an entire pile may be filled by any card or card sequence.
+
+</string>
+                                            <attributes>
+                                                <color key="NSColor" name="textColor" catalog="System" colorSpace="catalog"/>
+                                                <font key="NSFont" size="14" name="Times-Roman"/>
+                                                <paragraphStyle key="NSParagraphStyle" alignment="natural" lineBreakMode="wordWrapping" baseWritingDirection="leftToRight" firstLineHeadIndent="26" headIndent="27" tighteningFactorForTruncation="0.0" allowsDefaultTighteningForTruncation="NO">
+                                                    <tabStops>
+                                                        <textTab alignment="left" location="26">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="53">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="80">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="106">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="133">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="160">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="186">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="213">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="240">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="266">
+                                                            <options/>
+                                                        </textTab>
+                                                    </tabStops>
+                                                </paragraphStyle>
+                                            </attributes>
+                                        </fragment>
+                                        <fragment>
+                                            <string key="content">Shortcuts
+</string>
+                                            <attributes>
+                                                <color key="NSColor" name="textColor" catalog="System" colorSpace="catalog"/>
+                                                <font key="NSFont" size="14" name="Helvetica-Bold"/>
+                                                <paragraphStyle key="NSParagraphStyle" alignment="natural" lineBreakMode="wordWrapping" baseWritingDirection="leftToRight" tighteningFactorForTruncation="0.0" allowsDefaultTighteningForTruncation="NO">
+                                                    <tabStops>
+                                                        <textTab alignment="left" location="26">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="53">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="80">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="106">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="133">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="160">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="186">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="213">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="240">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="266">
+                                                            <options/>
+                                                        </textTab>
+                                                    </tabStops>
+                                                </paragraphStyle>
+                                            </attributes>
+                                        </fragment>
+                                        <fragment>
+                                            <string key="content">
+Cards are automatically moved to the foundations when it is legal to do so and the cards are not needed on the tableau.
+
+Double-click on a card to move it to the temporary piles (assuming it's a valid move, of course).
+
+You can move piles of cards if you have enough free tempoary spaces to perform the same operation by moving the cards to the temporary spaces, moving the selected card and moving the cards on the temporary spaces below the selected card.</string>
+                                            <attributes>
+                                                <color key="NSColor" name="textColor" catalog="System" colorSpace="catalog"/>
+                                                <font key="NSFont" size="14" name="Times-Roman"/>
+                                                <paragraphStyle key="NSParagraphStyle" alignment="natural" lineBreakMode="wordWrapping" baseWritingDirection="leftToRight" firstLineHeadIndent="26" headIndent="27" tighteningFactorForTruncation="0.0" allowsDefaultTighteningForTruncation="NO">
+                                                    <tabStops>
+                                                        <textTab alignment="left" location="26">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="53">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="80">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="106">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="133">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="160">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="186">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="213">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="240">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="266">
+                                                            <options/>
+                                                        </textTab>
+                                                    </tabStops>
+                                                </paragraphStyle>
+                                            </attributes>
+                                        </fragment>
+                                        <fragment>
+                                            <string key="content" base64-UTF8="YES">
+Cg
+</string>
+                                            <attributes>
+                                                <color key="NSColor" name="textColor" catalog="System" colorSpace="catalog"/>
+                                                <font key="NSFont" size="14" name="Helvetica-Bold"/>
+                                                <paragraphStyle key="NSParagraphStyle" alignment="natural" lineBreakMode="wordWrapping" baseWritingDirection="leftToRight" firstLineHeadIndent="26" headIndent="27" tighteningFactorForTruncation="0.0" allowsDefaultTighteningForTruncation="NO">
+                                                    <tabStops>
+                                                        <textTab alignment="left" location="26">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="53">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="80">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="106">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="133">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="160">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="186">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="213">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="240">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="266">
+                                                            <options/>
+                                                        </textTab>
+                                                    </tabStops>
+                                                </paragraphStyle>
+                                            </attributes>
+                                        </fragment>
+                                        <fragment>
+                                            <string key="content">
+Credits</string>
+                                            <attributes>
+                                                <color key="NSColor" name="textColor" catalog="System" colorSpace="catalog"/>
+                                                <font key="NSFont" size="14" name="Helvetica-Bold"/>
+                                                <paragraphStyle key="NSParagraphStyle" alignment="natural" lineBreakMode="wordWrapping" baseWritingDirection="leftToRight" tighteningFactorForTruncation="0.0" allowsDefaultTighteningForTruncation="NO">
+                                                    <tabStops>
+                                                        <textTab alignment="left" location="26">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="53">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="80">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="106">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="133">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="160">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="186">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="213">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="240">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="266">
+                                                            <options/>
+                                                        </textTab>
+                                                    </tabStops>
+                                                </paragraphStyle>
+                                            </attributes>
+                                        </fragment>
+                                        <fragment>
+                                            <string key="content" base64-UTF8="YES">
+Cg
+</string>
+                                            <attributes>
+                                                <color key="NSColor" name="textColor" catalog="System" colorSpace="catalog"/>
+                                                <font key="NSFont" size="18" name="Helvetica-Bold"/>
+                                                <paragraphStyle key="NSParagraphStyle" alignment="natural" lineBreakMode="wordWrapping" baseWritingDirection="leftToRight" tighteningFactorForTruncation="0.0" allowsDefaultTighteningForTruncation="NO">
+                                                    <tabStops>
+                                                        <textTab alignment="left" location="26">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="53">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="80">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="106">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="133">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="160">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="186">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="213">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="240">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="266">
+                                                            <options/>
+                                                        </textTab>
+                                                    </tabStops>
+                                                </paragraphStyle>
+                                            </attributes>
+                                        </fragment>
+                                        <fragment>
+                                            <string key="content">
+A great deal of this was copied from TenPile by
+</string>
+                                            <attributes>
+                                                <color key="NSColor" name="textColor" catalog="System" colorSpace="catalog"/>
+                                                <font key="NSFont" size="14" name="Times-Roman"/>
+                                                <paragraphStyle key="NSParagraphStyle" alignment="natural" lineBreakMode="wordWrapping" baseWritingDirection="leftToRight" firstLineHeadIndent="26" headIndent="27" tighteningFactorForTruncation="0.0" allowsDefaultTighteningForTruncation="NO">
+                                                    <tabStops>
+                                                        <textTab alignment="left" location="26">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="53">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="80">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="106">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="133">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="160">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="186">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="213">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="240">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="266">
+                                                            <options/>
+                                                        </textTab>
+                                                    </tabStops>
+                                                </paragraphStyle>
+                                            </attributes>
+                                        </fragment>
+                                        <fragment content="Michael Brouwer">
+                                            <attributes>
+                                                <color key="NSColor" name="textColor" catalog="System" colorSpace="catalog"/>
+                                                <font key="NSFont" size="14" name="Times-Italic"/>
+                                                <paragraphStyle key="NSParagraphStyle" alignment="natural" lineBreakMode="wordWrapping" baseWritingDirection="leftToRight" firstLineHeadIndent="26" headIndent="27" tighteningFactorForTruncation="0.0" allowsDefaultTighteningForTruncation="NO">
+                                                    <tabStops>
+                                                        <textTab alignment="left" location="26">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="53">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="80">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="106">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="133">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="160">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="186">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="213">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="240">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="266">
+                                                            <options/>
+                                                        </textTab>
+                                                    </tabStops>
+                                                </paragraphStyle>
+                                            </attributes>
+                                        </fragment>
+                                        <fragment>
+                                            <string key="content">&lt;michael@urc.tue.nl&gt;.  
+See the many Freecell-related sites on the web for more history of this game.
+
+
+</string>
+                                            <attributes>
+                                                <color key="NSColor" name="textColor" catalog="System" colorSpace="catalog"/>
+                                                <font key="NSFont" size="14" name="Times-Roman"/>
+                                                <paragraphStyle key="NSParagraphStyle" alignment="natural" lineBreakMode="wordWrapping" baseWritingDirection="leftToRight" firstLineHeadIndent="26" headIndent="27" tighteningFactorForTruncation="0.0" allowsDefaultTighteningForTruncation="NO">
+                                                    <tabStops>
+                                                        <textTab alignment="left" location="26">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="53">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="80">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="106">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="133">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="160">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="186">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="213">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="240">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="266">
+                                                            <options/>
+                                                        </textTab>
+                                                    </tabStops>
+                                                </paragraphStyle>
+                                            </attributes>
+                                        </fragment>
+                                        <fragment>
+                                            <string key="content">Revision History
+</string>
+                                            <attributes>
+                                                <color key="NSColor" name="textColor" catalog="System" colorSpace="catalog"/>
+                                                <font key="NSFont" size="14" name="Helvetica-Bold"/>
+                                                <paragraphStyle key="NSParagraphStyle" alignment="natural" lineBreakMode="wordWrapping" baseWritingDirection="leftToRight" tighteningFactorForTruncation="0.0" allowsDefaultTighteningForTruncation="NO">
+                                                    <tabStops>
+                                                        <textTab alignment="left" location="26">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="53">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="80">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="106">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="133">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="160">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="186">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="213">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="240">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="266">
+                                                            <options/>
+                                                        </textTab>
+                                                    </tabStops>
+                                                </paragraphStyle>
+                                            </attributes>
+                                        </fragment>
+                                        <fragment>
+                                            <string key="content">
+Version 1.0: (April 14, 1998) </string>
+                                            <attributes>
+                                                <color key="NSColor" name="textColor" catalog="System" colorSpace="catalog"/>
+                                                <font key="NSFont" size="14" name="Times-Roman"/>
+                                                <paragraphStyle key="NSParagraphStyle" alignment="natural" lineBreakMode="wordWrapping" baseWritingDirection="leftToRight" firstLineHeadIndent="26" headIndent="27" tighteningFactorForTruncation="0.0" allowsDefaultTighteningForTruncation="NO">
+                                                    <tabStops>
+                                                        <textTab alignment="left" location="26">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="53">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="80">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="106">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="133">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="160">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="186">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="213">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="240">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="266">
+                                                            <options/>
+                                                        </textTab>
+                                                    </tabStops>
+                                                </paragraphStyle>
+                                            </attributes>
+                                        </fragment>
+                                        <fragment content="Doug Dickinson">
+                                            <attributes>
+                                                <color key="NSColor" name="textColor" catalog="System" colorSpace="catalog"/>
+                                                <font key="NSFont" size="14" name="Times-Italic"/>
+                                                <paragraphStyle key="NSParagraphStyle" alignment="natural" lineBreakMode="wordWrapping" baseWritingDirection="leftToRight" firstLineHeadIndent="26" headIndent="27" tighteningFactorForTruncation="0.0" allowsDefaultTighteningForTruncation="NO">
+                                                    <tabStops>
+                                                        <textTab alignment="left" location="26">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="53">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="80">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="106">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="133">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="160">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="186">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="213">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="240">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="266">
+                                                            <options/>
+                                                        </textTab>
+                                                    </tabStops>
+                                                </paragraphStyle>
+                                            </attributes>
+                                        </fragment>
+                                        <fragment>
+                                            <string key="content"> &lt;Doug_Dickinson@apple.com&gt;
+• first general release
+</string>
+                                            <attributes>
+                                                <color key="NSColor" name="textColor" catalog="System" colorSpace="catalog"/>
+                                                <font key="NSFont" size="14" name="Times-Roman"/>
+                                                <paragraphStyle key="NSParagraphStyle" alignment="natural" lineBreakMode="wordWrapping" baseWritingDirection="leftToRight" firstLineHeadIndent="26" headIndent="27" tighteningFactorForTruncation="0.0" allowsDefaultTighteningForTruncation="NO">
+                                                    <tabStops>
+                                                        <textTab alignment="left" location="26">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="53">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="80">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="106">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="133">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="160">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="186">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="213">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="240">
+                                                            <options/>
+                                                        </textTab>
+                                                        <textTab alignment="left" location="266">
+                                                            <options/>
+                                                        </textTab>
+                                                    </tabStops>
+                                                </paragraphStyle>
+                                            </attributes>
+                                        </fragment>
+                                    </attributedString>
+                                    <color key="insertionPointColor" name="textColor" catalog="System" colorSpace="catalog"/>
+                                </textView>
+                            </subviews>
+                            <color key="backgroundColor" white="1" alpha="1" colorSpace="calibratedWhite"/>
+                        </clipView>
+                        <scroller key="horizontalScroller" hidden="YES" verticalHuggingPriority="750" doubleValue="1" horizontal="YES" id="15">
+                            <rect key="frame" x="-100" y="-100" width="87" height="18"/>
+                            <autoresizingMask key="autoresizingMask"/>
+                        </scroller>
+                        <scroller key="verticalScroller" verticalHuggingPriority="750" horizontal="NO" id="14">
+                            <rect key="frame" x="381" y="0.0" width="15" height="216"/>
+                            <autoresizingMask key="autoresizingMask"/>
+                        </scroller>
+                    </scrollView>
+                </subviews>
+            </view>
+            <connections>
+                <outlet property="delegate" destination="-2" id="7"/>
+            </connections>
+            <point key="canvasLocation" x="-180" y="122"/>
+        </window>
+    </objects>
+    <resources>
+        <image name="Layout" width="128" height="128"/>
+    </resources>
+</document>

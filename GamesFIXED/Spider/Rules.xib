@@ -1,0 +1,810 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<archive type="com.apple.InterfaceBuilder3.Cocoa.XIB" version="7.10">
+	<data>
+		<int key="IBDocument.SystemTarget">1070</int>
+		<string key="IBDocument.SystemVersion">11G63</string>
+		<string key="IBDocument.InterfaceBuilderVersion">3084</string>
+		<string key="IBDocument.AppKitVersion">1138.51</string>
+		<string key="IBDocument.HIToolboxVersion">569.00</string>
+		<object class="NSMutableDictionary" key="IBDocument.PluginVersions">
+			<string key="NS.key.0">com.apple.InterfaceBuilder.CocoaPlugin</string>
+			<string key="NS.object.0">3084</string>
+		</object>
+		<object class="NSArray" key="IBDocument.IntegratedClassDependencies">
+			<bool key="EncodedWithXMLCoder">YES</bool>
+			<string>NSCustomObject</string>
+			<string>NSScrollView</string>
+			<string>NSScroller</string>
+			<string>NSTextView</string>
+			<string>NSView</string>
+			<string>NSWindowTemplate</string>
+		</object>
+		<object class="NSArray" key="IBDocument.PluginDependencies">
+			<bool key="EncodedWithXMLCoder">YES</bool>
+			<string>com.apple.InterfaceBuilder.CocoaPlugin</string>
+		</object>
+		<object class="NSMutableDictionary" key="IBDocument.Metadata">
+			<string key="NS.key.0">PluginDependencyRecalculationVersion</string>
+			<integer value="1" key="NS.object.0"/>
+		</object>
+		<object class="NSMutableArray" key="IBDocument.RootObjects" id="458145998">
+			<bool key="EncodedWithXMLCoder">YES</bool>
+			<object class="NSCustomObject" id="633550268">
+				<string key="NSClassName">Spider</string>
+			</object>
+			<object class="NSCustomObject" id="162198013">
+				<string key="NSClassName">FirstResponder</string>
+			</object>
+			<object class="NSCustomObject" id="926705114">
+				<string key="NSClassName">NSApplication</string>
+			</object>
+			<object class="NSWindowTemplate" id="667650667">
+				<int key="NSWindowStyleMask">11</int>
+				<int key="NSWindowBacking">2</int>
+				<string key="NSWindowRect">{{732, 634}, {406, 343}}</string>
+				<int key="NSWTFlags">1618477056</int>
+				<string key="NSWindowTitle">Rules</string>
+				<string key="NSWindowClass">NSPanel</string>
+				<string key="NSViewClass">View</string>
+				<nil key="NSUserInterfaceItemIdentifier"/>
+				<object class="NSView" key="NSWindowView" id="290672428">
+					<reference key="NSNextResponder"/>
+					<int key="NSvFlags">256</int>
+					<object class="NSMutableArray" key="NSSubviews">
+						<bool key="EncodedWithXMLCoder">YES</bool>
+						<object class="NSScrollView" id="654690692">
+							<reference key="NSNextResponder" ref="290672428"/>
+							<int key="NSvFlags">274</int>
+							<object class="NSMutableArray" key="NSSubviews">
+								<bool key="EncodedWithXMLCoder">YES</bool>
+								<object class="NSClipView" id="140254571">
+									<reference key="NSNextResponder" ref="654690692"/>
+									<int key="NSvFlags">2304</int>
+									<object class="NSMutableArray" key="NSSubviews">
+										<bool key="EncodedWithXMLCoder">YES</bool>
+										<object class="NSTextView" id="450465394">
+											<reference key="NSNextResponder" ref="140254571"/>
+											<int key="NSvFlags">2322</int>
+											<object class="NSMutableSet" key="NSDragTypes">
+												<bool key="EncodedWithXMLCoder">YES</bool>
+												<object class="NSArray" key="set.sortedObjects">
+													<bool key="EncodedWithXMLCoder">YES</bool>
+													<string>NSColor pasteboard type</string>
+													<string>NSFilenamesPboardType</string>
+												</object>
+											</object>
+											<string key="NSFrameSize">{390, 999}</string>
+											<reference key="NSSuperview" ref="140254571"/>
+											<reference key="NSWindow"/>
+											<object class="NSTextContainer" key="NSTextContainer" id="914571818">
+												<object class="NSLayoutManager" key="NSLayoutManager">
+													<object class="NSTextStorage" key="NSTextStorage">
+														<object class="NSMutableString" key="NSString">
+															<bytes key="NS.bytes">ClNwaWRlcgpfX19fX19fX19fX19fX19fCgpPYmplY3Qgb2YgdGhlIEdhbWUKCkFzc2VtYmxlIHRoaXJ0
+ZWVuIGNhcmRzIG9mIGEgc3VpdCBpbiBzZXF1ZW5jZSAoZnJvbSBLaW5nIGF0IHRoZSBib3R0b20gb2Yg
+dGhlIHBpbGUsIHVwIHRvIEFjZSkuICBXaGVuIGEgc3VpdCBpcyBzbyBhc3NlbWJsZWQsIHRoZSBwaWxl
+IGNhbiBiZSBkaXNjYXJkZWQuICBEaXNjYXJkIGFsbCBlaWdodCBiYXRjaGVzIHRvIHdpbiB0aGUgZ2Ft
+ZS4KCkxheW91dAoK77+8CgpHYW1lIFBsYXkKClRoZSB0ZW4gcGlsZXMgc2VydmUgYXMgYm90aCB0YWJs
+ZWF1IGFuZCBmb3VuZGF0aW9ucy4gIFRoZSB0b3AgY2FyZCBvZiBhIHBpbGUgaXMgYWx3YXlzIGF2YWls
+YWJsZS4gIEJ1aWxkIGRvd24sIHJlZ2FyZGxlc3Mgb2Ygc3VpdCwgb24gdGhlIGZhY2UtdXAgY2FyZHMu
+ICBOb3RoaW5nIGNhbiBiZSBidWlsdCBvbiBhbiBhY2UuCgpBbnkgb3IgYWxsIHRoZSBmYWNlLXVwIGNh
+cmRzIG9uIHRoZSB0b3Agb2YgYSBwaWxlLCB3aGlsZSB0aGV5IGFyZSBpbiB0aGUgc2FtZSBzdWl0IGFu
+ZCBpbiBjb3JyZWN0IGRlc2NlbmRpbmcgc2VxdWVuY2UgbWF5IGJlIGxpZnRlZCBhbmQgbW92ZWQgYXMg
+YSB1bml0LgoKQSBzcGFjZSBtYWRlIGJ5IGNsZWFyaW5nIGF3YXkgYW4gZW50aXJlIHBpbGUgbWF5IGJl
+IGZpbGxlZCBieSBhbnkgYXZhaWxhYmxlIGNhcmQocykuCgpXaGVuIHBsYXkgY29tZXMgdG8gYSBzdGFu
+ZHN0aWxsLCBkZWFsIGFub3RoZXIgcm93IG9mIHRlbiBjYXJkcy4gIEFsbCBlbXB0eSBzcGFjZXMgbXVz
+dCBiZSBmaWxsZWQgcHJpb3IgdG8gc3VjaCBhIGRlYWwuCgpDcmVkaXRzCgpHYXJ5IFJpdGNoaWU8Z2Fy
+eUB1YW5ldXJvLnVhaC51YWxiZXJ0YS5jYT4gd3JvdGUgdGhlIGdhbWUuCgpNaWNoYWVsIE1jQ3VsbG9j
+aDxtaWNoYWVsQGhzdi50eWJyaW4uY29tPiBkaWQgdGhlIGdhbWUgaW5zcGVjdG9yIGFydHdvcmsuCgoK
+UmV2aXNpb24gSGlzdG9yeQoKVmVyc2lvbiAxLjA6ICBKYW51YXJ5IDIzLCAxOTk0CuKAoiBmaXJzdCBn
+ZW5lcmFsIHJlbGVhc2UKClZlcnNpb24gMS4xOiBBcHJpbCAxOCwgMTk5NCAoTWljaGFlbCBNY0N1bGxv
+Y2gpCuKAoiBhZGRlZCBtaW5pbWFsIGFuaW1hdGlvbiBhdCBzdGFydCBvZiBnYW1lCuKAoiBhZGRlZCBy
+ZXNpemUgYmFyIGZvciBnYW1lIHdpbmRvd3MK4oCiIG5ldyBhcnR3b3JrCg</bytes>
+														</object>
+														<object class="NSMutableArray" key="NSAttributes">
+															<bool key="EncodedWithXMLCoder">YES</bool>
+															<object class="NSDictionary">
+																<bool key="EncodedWithXMLCoder">YES</bool>
+																<object class="NSArray" key="dict.sortedKeys">
+																	<bool key="EncodedWithXMLCoder">YES</bool>
+																	<string>NSFont</string>
+																	<string>NSParagraphStyle</string>
+																</object>
+																<object class="NSArray" key="dict.values">
+																	<bool key="EncodedWithXMLCoder">YES</bool>
+																	<object class="NSFont" id="495768715">
+																		<string key="NSName">Helvetica-Bold</string>
+																		<double key="NSSize">18</double>
+																		<int key="NSfFlags">16</int>
+																	</object>
+																	<object class="NSParagraphStyle" id="825176228">
+																		<int key="NSAlignment">2</int>
+																		<object class="NSArray" key="NSTabStops">
+																			<bool key="EncodedWithXMLCoder">YES</bool>
+																			<object class="NSTextTab" id="144501195">
+																				<double key="NSLocation">26</double>
+																			</object>
+																			<object class="NSTextTab" id="172360789">
+																				<double key="NSLocation">53</double>
+																			</object>
+																			<object class="NSTextTab" id="444392801">
+																				<double key="NSLocation">80</double>
+																			</object>
+																			<object class="NSTextTab" id="906019419">
+																				<double key="NSLocation">106</double>
+																			</object>
+																			<object class="NSTextTab" id="826321752">
+																				<double key="NSLocation">133</double>
+																			</object>
+																			<object class="NSTextTab" id="931665551">
+																				<double key="NSLocation">160</double>
+																			</object>
+																			<object class="NSTextTab" id="915385794">
+																				<double key="NSLocation">186</double>
+																			</object>
+																			<object class="NSTextTab" id="493520947">
+																				<double key="NSLocation">213</double>
+																			</object>
+																			<object class="NSTextTab" id="1013099773">
+																				<double key="NSLocation">240</double>
+																			</object>
+																			<object class="NSTextTab" id="318055662">
+																				<double key="NSLocation">266</double>
+																			</object>
+																		</object>
+																		<int key="NSWritingDirection">1</int>
+																	</object>
+																</object>
+															</object>
+															<object class="NSDictionary">
+																<bool key="EncodedWithXMLCoder">YES</bool>
+																<object class="NSArray" key="dict.sortedKeys">
+																	<bool key="EncodedWithXMLCoder">YES</bool>
+																	<string>NSFont</string>
+																	<string>NSParagraphStyle</string>
+																</object>
+																<object class="NSArray" key="dict.values">
+																	<bool key="EncodedWithXMLCoder">YES</bool>
+																	<object class="NSFont">
+																		<string key="NSName">Helvetica-BoldOblique</string>
+																		<double key="NSSize">18</double>
+																		<int key="NSfFlags">16</int>
+																	</object>
+																	<reference ref="825176228"/>
+																</object>
+															</object>
+															<object class="NSDictionary">
+																<bool key="EncodedWithXMLCoder">YES</bool>
+																<object class="NSArray" key="dict.sortedKeys">
+																	<bool key="EncodedWithXMLCoder">YES</bool>
+																	<string>NSFont</string>
+																	<string>NSParagraphStyle</string>
+																</object>
+																<object class="NSArray" key="dict.values">
+																	<bool key="EncodedWithXMLCoder">YES</bool>
+																	<reference ref="495768715"/>
+																	<object class="NSParagraphStyle">
+																		<int key="NSAlignment">4</int>
+																		<object class="NSArray" key="NSTabStops">
+																			<bool key="EncodedWithXMLCoder">YES</bool>
+																			<reference ref="144501195"/>
+																			<reference ref="172360789"/>
+																			<reference ref="444392801"/>
+																			<reference ref="906019419"/>
+																			<reference ref="826321752"/>
+																			<reference ref="931665551"/>
+																			<reference ref="915385794"/>
+																			<reference ref="493520947"/>
+																			<reference ref="1013099773"/>
+																			<reference ref="318055662"/>
+																		</object>
+																		<int key="NSWritingDirection">1</int>
+																	</object>
+																</object>
+															</object>
+															<object class="NSDictionary">
+																<bool key="EncodedWithXMLCoder">YES</bool>
+																<object class="NSArray" key="dict.sortedKeys">
+																	<bool key="EncodedWithXMLCoder">YES</bool>
+																	<string>NSFont</string>
+																	<string>NSParagraphStyle</string>
+																</object>
+																<object class="NSArray" key="dict.values">
+																	<bool key="EncodedWithXMLCoder">YES</bool>
+																	<object class="NSFont">
+																		<string key="NSName">Helvetica-Bold</string>
+																		<double key="NSSize">14</double>
+																		<int key="NSfFlags">16</int>
+																	</object>
+																	<object class="NSParagraphStyle">
+																		<int key="NSAlignment">4</int>
+																		<object class="NSArray" key="NSTabStops">
+																			<bool key="EncodedWithXMLCoder">YES</bool>
+																			<reference ref="144501195"/>
+																			<reference ref="172360789"/>
+																			<reference ref="444392801"/>
+																			<reference ref="906019419"/>
+																			<reference ref="826321752"/>
+																			<reference ref="931665551"/>
+																			<reference ref="915385794"/>
+																			<reference ref="493520947"/>
+																			<reference ref="1013099773"/>
+																			<reference ref="318055662"/>
+																		</object>
+																		<int key="NSWritingDirection">1</int>
+																	</object>
+																</object>
+															</object>
+															<object class="NSDictionary">
+																<bool key="EncodedWithXMLCoder">YES</bool>
+																<object class="NSArray" key="dict.sortedKeys">
+																	<bool key="EncodedWithXMLCoder">YES</bool>
+																	<string>NSFont</string>
+																	<string>NSParagraphStyle</string>
+																</object>
+																<object class="NSArray" key="dict.values">
+																	<bool key="EncodedWithXMLCoder">YES</bool>
+																	<object class="NSFont">
+																		<string key="NSName">Times-Roman</string>
+																		<double key="NSSize">14</double>
+																		<int key="NSfFlags">16</int>
+																	</object>
+																	<object class="NSParagraphStyle">
+																		<int key="NSAlignment">4</int>
+																		<double key="NSHeadIndent">27</double>
+																		<double key="NSFirstLineHeadIndent">26</double>
+																		<object class="NSArray" key="NSTabStops">
+																			<bool key="EncodedWithXMLCoder">YES</bool>
+																			<reference ref="144501195"/>
+																			<reference ref="172360789"/>
+																			<reference ref="444392801"/>
+																			<reference ref="906019419"/>
+																			<reference ref="826321752"/>
+																			<reference ref="931665551"/>
+																			<reference ref="915385794"/>
+																			<reference ref="493520947"/>
+																			<reference ref="1013099773"/>
+																			<reference ref="318055662"/>
+																		</object>
+																		<int key="NSWritingDirection">1</int>
+																	</object>
+																</object>
+															</object>
+															<object class="NSDictionary">
+																<bool key="EncodedWithXMLCoder">YES</bool>
+																<object class="NSArray" key="dict.sortedKeys">
+																	<bool key="EncodedWithXMLCoder">YES</bool>
+																	<string>NSAttachment</string>
+																	<string>NSParagraphStyle</string>
+																</object>
+																<object class="NSArray" key="dict.values">
+																	<bool key="EncodedWithXMLCoder">YES</bool>
+																	<object class="NSTextAttachment">
+																		<object class="NSFileWrapper" key="NSFileWrapper">
+																			<object class="NSMutableData" key="NSFileWrapperData">
+																				<bytes key="NS.bytes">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
+LhAAAAAAAAAAtAEAAAIAAAABAAAAA</bytes>
+																			</object>
+																		</object>
+																	</object>
+																	<object class="NSParagraphStyle">
+																		<int key="NSAlignment">4</int>
+																		<double key="NSHeadIndent">27</double>
+																		<double key="NSFirstLineHeadIndent">26</double>
+																		<object class="NSArray" key="NSTabStops">
+																			<bool key="EncodedWithXMLCoder">YES</bool>
+																			<reference ref="144501195"/>
+																			<reference ref="172360789"/>
+																			<reference ref="444392801"/>
+																			<reference ref="906019419"/>
+																			<reference ref="826321752"/>
+																			<reference ref="931665551"/>
+																			<reference ref="915385794"/>
+																			<reference ref="493520947"/>
+																			<reference ref="1013099773"/>
+																			<reference ref="318055662"/>
+																		</object>
+																		<int key="NSWritingDirection">1</int>
+																	</object>
+																</object>
+															</object>
+															<object class="NSDictionary">
+																<bool key="EncodedWithXMLCoder">YES</bool>
+																<object class="NSArray" key="dict.sortedKeys">
+																	<bool key="EncodedWithXMLCoder">YES</bool>
+																	<string>NSFont</string>
+																	<string>NSParagraphStyle</string>
+																</object>
+																<object class="NSArray" key="dict.values">
+																	<bool key="EncodedWithXMLCoder">YES</bool>
+																	<object class="NSFont">
+																		<string key="NSName">Times-Italic</string>
+																		<double key="NSSize">14</double>
+																		<int key="NSfFlags">16</int>
+																	</object>
+																	<object class="NSParagraphStyle">
+																		<int key="NSAlignment">4</int>
+																		<double key="NSHeadIndent">27</double>
+																		<double key="NSFirstLineHeadIndent">26</double>
+																		<object class="NSArray" key="NSTabStops">
+																			<bool key="EncodedWithXMLCoder">YES</bool>
+																			<reference ref="144501195"/>
+																			<reference ref="172360789"/>
+																			<reference ref="444392801"/>
+																			<reference ref="906019419"/>
+																			<reference ref="826321752"/>
+																			<reference ref="931665551"/>
+																			<reference ref="915385794"/>
+																			<reference ref="493520947"/>
+																			<reference ref="1013099773"/>
+																			<reference ref="318055662"/>
+																		</object>
+																		<int key="NSWritingDirection">1</int>
+																	</object>
+																</object>
+															</object>
+														</object>
+														<object class="NSMutableData" key="NSAttributeInfo">
+															<bytes key="NS.bytes">AQAGARIAAQITA8cBBAcDAQQBBQIECgOkBAQHAwECAQQMBjAEEQY7BBEDxgEEA</bytes>
+														</object>
+														<nil key="NSDelegate"/>
+													</object>
+													<object class="NSMutableArray" key="NSTextContainers">
+														<bool key="EncodedWithXMLCoder">YES</bool>
+														<reference ref="914571818"/>
+													</object>
+													<int key="NSLMFlags">6</int>
+													<nil key="NSDelegate"/>
+												</object>
+												<reference key="NSTextView" ref="450465394"/>
+												<double key="NSWidth">390</double>
+												<int key="NSTCFlags">1</int>
+											</object>
+											<object class="NSTextViewSharedData" key="NSSharedData">
+												<int key="NSFlags">67111789</int>
+												<int key="NSTextCheckingTypes">0</int>
+												<nil key="NSMarkedAttributes"/>
+												<object class="NSColor" key="NSBackgroundColor" id="1001637277">
+													<int key="NSColorSpace">3</int>
+													<bytes key="NSWhite">MQA</bytes>
+												</object>
+												<object class="NSDictionary" key="NSSelectedAttributes">
+													<string key="NS.key.0">NSBackgroundColor</string>
+													<object class="NSColor" key="NS.object.0">
+														<int key="NSColorSpace">3</int>
+														<bytes key="NSWhite">MC42NjY2NjY2NjY3AA</bytes>
+													</object>
+												</object>
+												<object class="NSColor" key="NSInsertionColor">
+													<int key="NSColorSpace">3</int>
+													<bytes key="NSWhite">MAA</bytes>
+												</object>
+												<object class="NSDictionary" key="NSLinkAttributes">
+													<bool key="EncodedWithXMLCoder">YES</bool>
+													<object class="NSArray" key="dict.sortedKeys">
+														<bool key="EncodedWithXMLCoder">YES</bool>
+														<string>NSColor</string>
+														<string>NSCursor</string>
+														<string>NSUnderline</string>
+													</object>
+													<object class="NSArray" key="dict.values">
+														<bool key="EncodedWithXMLCoder">YES</bool>
+														<object class="NSColor">
+															<int key="NSColorSpace">1</int>
+															<bytes key="NSRGB">MCAwIDEAA</bytes>
+														</object>
+														<object class="NSCursor">
+															<string key="NSHotSpot">{8, -8}</string>
+															<int key="NSCursorType">13</int>
+														</object>
+														<integer value="1"/>
+													</object>
+												</object>
+												<nil key="NSDefaultParagraphStyle"/>
+												<nil key="NSTextFinder"/>
+												<int key="NSPreferredTextFinderStyle">0</int>
+											</object>
+											<int key="NSTVFlags">6</int>
+											<string key="NSMaxSize">{391, 10000000}</string>
+											<string key="NSMinize">{391, 343}</string>
+											<nil key="NSDelegate"/>
+										</object>
+									</object>
+									<string key="NSFrameSize">{391, 343}</string>
+									<reference key="NSSuperview" ref="654690692"/>
+									<reference key="NSWindow"/>
+									<reference key="NSNextKeyView" ref="450465394"/>
+									<reference key="NSDocView" ref="450465394"/>
+									<reference key="NSBGColor" ref="1001637277"/>
+									<object class="NSCursor" key="NSCursor">
+										<string key="NSHotSpot">{4, 5}</string>
+										<object class="NSImage" key="NSImage">
+											<int key="NSImageFlags">79691776</int>
+											<object class="NSArray" key="NSReps">
+												<bool key="EncodedWithXMLCoder">YES</bool>
+												<object class="NSArray">
+													<bool key="EncodedWithXMLCoder">YES</bool>
+													<integer value="5"/>
+													<object class="NSURL">
+														<nil key="NS.base"/>
+														<object class="NSMutableString" key="NS.relative">
+															<characters key="NS.bytes">file://localhost/Applications/Xcode.app/Contents/SharedFrameworks/DVTKit.framework/Resources/DVTIbeamCursor.tiff</characters>
+														</object>
+													</object>
+												</object>
+											</object>
+											<object class="NSColor" key="NSColor">
+												<int key="NSColorSpace">3</int>
+												<bytes key="NSWhite">MCAwAA</bytes>
+											</object>
+										</object>
+									</object>
+									<int key="NScvFlags">4</int>
+								</object>
+								<object class="NSScroller" id="868479954">
+									<reference key="NSNextResponder" ref="654690692"/>
+									<int key="NSvFlags">256</int>
+									<string key="NSFrame">{{391, 0}, {15, 343}}</string>
+									<reference key="NSSuperview" ref="654690692"/>
+									<reference key="NSWindow"/>
+									<bool key="NSEnabled">YES</bool>
+									<reference key="NSTarget" ref="654690692"/>
+									<string key="NSAction">_doScroller:</string>
+									<double key="NSPercent">0.34334334334334332</double>
+								</object>
+								<object class="NSScroller" id="221183502">
+									<reference key="NSNextResponder" ref="654690692"/>
+									<int key="NSvFlags">-2147483392</int>
+									<string key="NSFrame">{{-100, -100}, {87, 18}}</string>
+									<reference key="NSSuperview" ref="654690692"/>
+									<reference key="NSWindow"/>
+									<int key="NSsFlags">1</int>
+									<reference key="NSTarget" ref="654690692"/>
+									<string key="NSAction">_doScroller:</string>
+									<double key="NSCurValue">1</double>
+									<double key="NSPercent">0.94565220000000005</double>
+								</object>
+							</object>
+							<string key="NSFrameSize">{406, 343}</string>
+							<reference key="NSSuperview" ref="290672428"/>
+							<reference key="NSWindow"/>
+							<reference key="NSNextKeyView" ref="140254571"/>
+							<int key="NSsFlags">133200</int>
+							<reference key="NSVScroller" ref="868479954"/>
+							<reference key="NSHScroller" ref="221183502"/>
+							<reference key="NSContentView" ref="140254571"/>
+						</object>
+					</object>
+					<string key="NSFrameSize">{406, 343}</string>
+					<reference key="NSSuperview"/>
+					<reference key="NSWindow"/>
+				</object>
+				<string key="NSScreenRect">{{0, 0}, {1920, 1058}}</string>
+				<string key="NSMaxSize">{10000000000000, 10000000000000}</string>
+				<bool key="NSWindowIsRestorable">YES</bool>
+			</object>
+		</object>
+		<object class="IBObjectContainer" key="IBDocument.Objects">
+			<object class="NSMutableArray" key="connectionRecords">
+				<bool key="EncodedWithXMLCoder">YES</bool>
+				<object class="IBConnectionRecord">
+					<object class="IBOutletConnection" key="connection">
+						<string key="label">rulesWindow</string>
+						<reference key="source" ref="633550268"/>
+						<reference key="destination" ref="667650667"/>
+					</object>
+					<int key="connectionID">6</int>
+				</object>
+				<object class="IBConnectionRecord">
+					<object class="IBOutletConnection" key="connection">
+						<string key="label">delegate</string>
+						<reference key="source" ref="667650667"/>
+						<reference key="destination" ref="633550268"/>
+					</object>
+					<int key="connectionID">7</int>
+				</object>
+			</object>
+			<object class="IBMutableOrderedSet" key="objectRecords">
+				<object class="NSArray" key="orderedObjects">
+					<bool key="EncodedWithXMLCoder">YES</bool>
+					<object class="IBObjectRecord">
+						<int key="objectID">0</int>
+						<object class="NSArray" key="object" id="0">
+							<bool key="EncodedWithXMLCoder">YES</bool>
+						</object>
+						<reference key="children" ref="458145998"/>
+						<nil key="parent"/>
+					</object>
+					<object class="IBObjectRecord">
+						<int key="objectID">-2</int>
+						<reference key="object" ref="633550268"/>
+						<reference key="parent" ref="0"/>
+						<string key="objectName">File's Owner</string>
+					</object>
+					<object class="IBObjectRecord">
+						<int key="objectID">-1</int>
+						<reference key="object" ref="162198013"/>
+						<reference key="parent" ref="0"/>
+						<string key="objectName">First Responder</string>
+					</object>
+					<object class="IBObjectRecord">
+						<int key="objectID">-3</int>
+						<reference key="object" ref="926705114"/>
+						<reference key="parent" ref="0"/>
+						<string key="objectName">Application</string>
+					</object>
+					<object class="IBObjectRecord">
+						<int key="objectID">4</int>
+						<reference key="object" ref="667650667"/>
+						<object class="NSMutableArray" key="children">
+							<bool key="EncodedWithXMLCoder">YES</bool>
+							<reference ref="290672428"/>
+						</object>
+						<reference key="parent" ref="0"/>
+						<string key="objectName">RulesPanel</string>
+					</object>
+					<object class="IBObjectRecord">
+						<int key="objectID">3</int>
+						<reference key="object" ref="290672428"/>
+						<object class="NSMutableArray" key="children">
+							<bool key="EncodedWithXMLCoder">YES</bool>
+							<reference ref="654690692"/>
+						</object>
+						<reference key="parent" ref="667650667"/>
+					</object>
+					<object class="IBObjectRecord">
+						<int key="objectID">9</int>
+						<reference key="object" ref="654690692"/>
+						<object class="NSMutableArray" key="children">
+							<bool key="EncodedWithXMLCoder">YES</bool>
+							<reference ref="450465394"/>
+							<reference ref="868479954"/>
+							<reference ref="221183502"/>
+						</object>
+						<reference key="parent" ref="290672428"/>
+					</object>
+					<object class="IBObjectRecord">
+						<int key="objectID">10</int>
+						<reference key="object" ref="450465394"/>
+						<reference key="parent" ref="654690692"/>
+					</object>
+					<object class="IBObjectRecord">
+						<int key="objectID">12</int>
+						<reference key="object" ref="868479954"/>
+						<reference key="parent" ref="654690692"/>
+					</object>
+					<object class="IBObjectRecord">
+						<int key="objectID">13</int>
+						<reference key="object" ref="221183502"/>
+						<reference key="parent" ref="654690692"/>
+					</object>
+				</object>
+			</object>
+			<object class="NSMutableDictionary" key="flattenedProperties">
+				<bool key="EncodedWithXMLCoder">YES</bool>
+				<object class="NSArray" key="dict.sortedKeys">
+					<bool key="EncodedWithXMLCoder">YES</bool>
+					<string>-1.IBPluginDependency</string>
+					<string>-2.IBPluginDependency</string>
+					<string>-3.IBPluginDependency</string>
+					<string>10.IBPluginDependency</string>
+					<string>12.IBPluginDependency</string>
+					<string>12.IBShouldRemoveOnLegacySave</string>
+					<string>13.IBPluginDependency</string>
+					<string>13.IBShouldRemoveOnLegacySave</string>
+					<string>3.IBPluginDependency</string>
+					<string>4.IBPluginDependency</string>
+					<string>9.IBPluginDependency</string>
+				</object>
+				<object class="NSArray" key="dict.values">
+					<bool key="EncodedWithXMLCoder">YES</bool>
+					<string>com.apple.InterfaceBuilder.CocoaPlugin</string>
+					<string>com.apple.InterfaceBuilder.CocoaPlugin</string>
+					<string>com.apple.InterfaceBuilder.CocoaPlugin</string>
+					<string>com.apple.InterfaceBuilder.CocoaPlugin</string>
+					<string>com.apple.InterfaceBuilder.CocoaPlugin</string>
+					<integer value="1"/>
+					<string>com.apple.InterfaceBuilder.CocoaPlugin</string>
+					<integer value="1"/>
+					<string>com.apple.InterfaceBuilder.CocoaPlugin</string>
+					<string>com.apple.InterfaceBuilder.CocoaPlugin</string>
+					<string>com.apple.InterfaceBuilder.CocoaPlugin</string>
+				</object>
+			</object>
+			<object class="NSMutableDictionary" key="unlocalizedProperties">
+				<bool key="EncodedWithXMLCoder">YES</bool>
+				<reference key="dict.sortedKeys" ref="0"/>
+				<reference key="dict.values" ref="0"/>
+			</object>
+			<nil key="activeLocalization"/>
+			<object class="NSMutableDictionary" key="localizations">
+				<bool key="EncodedWithXMLCoder">YES</bool>
+				<reference key="dict.sortedKeys" ref="0"/>
+				<reference key="dict.values" ref="0"/>
+			</object>
+			<nil key="sourceID"/>
+			<int key="maxID">13</int>
+		</object>
+		<object class="IBClassDescriber" key="IBDocument.Classes">
+			<object class="NSMutableArray" key="referencedPartialClassDescriptions">
+				<bool key="EncodedWithXMLCoder">YES</bool>
+				<object class="IBPartialClassDescription">
+					<string key="className">GameModule</string>
+					<string key="superclassName">NSObject</string>
+					<object class="NSMutableDictionary" key="actions">
+						<bool key="EncodedWithXMLCoder">YES</bool>
+						<object class="NSArray" key="dict.sortedKeys">
+							<bool key="EncodedWithXMLCoder">YES</bool>
+							<string>endGame:</string>
+							<string>inspector:</string>
+							<string>restartGame:</string>
+							<string>showRules:</string>
+							<string>startGame:</string>
+							<string>windowDidMove:</string>
+							<string>windowWillClose:</string>
+						</object>
+						<object class="NSArray" key="dict.values">
+							<bool key="EncodedWithXMLCoder">YES</bool>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+						</object>
+					</object>
+					<object class="NSMutableDictionary" key="actionInfosByName">
+						<bool key="EncodedWithXMLCoder">YES</bool>
+						<object class="NSArray" key="dict.sortedKeys">
+							<bool key="EncodedWithXMLCoder">YES</bool>
+							<string>endGame:</string>
+							<string>inspector:</string>
+							<string>restartGame:</string>
+							<string>showRules:</string>
+							<string>startGame:</string>
+							<string>windowDidMove:</string>
+							<string>windowWillClose:</string>
+						</object>
+						<object class="NSArray" key="dict.values">
+							<bool key="EncodedWithXMLCoder">YES</bool>
+							<object class="IBActionInfo">
+								<string key="name">endGame:</string>
+								<string key="candidateClassName">id</string>
+							</object>
+							<object class="IBActionInfo">
+								<string key="name">inspector:</string>
+								<string key="candidateClassName">id</string>
+							</object>
+							<object class="IBActionInfo">
+								<string key="name">restartGame:</string>
+								<string key="candidateClassName">id</string>
+							</object>
+							<object class="IBActionInfo">
+								<string key="name">showRules:</string>
+								<string key="candidateClassName">id</string>
+							</object>
+							<object class="IBActionInfo">
+								<string key="name">startGame:</string>
+								<string key="candidateClassName">id</string>
+							</object>
+							<object class="IBActionInfo">
+								<string key="name">windowDidMove:</string>
+								<string key="candidateClassName">id</string>
+							</object>
+							<object class="IBActionInfo">
+								<string key="name">windowWillClose:</string>
+								<string key="candidateClassName">id</string>
+							</object>
+						</object>
+					</object>
+					<object class="NSMutableDictionary" key="outlets">
+						<bool key="EncodedWithXMLCoder">YES</bool>
+						<object class="NSArray" key="dict.sortedKeys">
+							<bool key="EncodedWithXMLCoder">YES</bool>
+							<string>bundle</string>
+							<string>gameWindow</string>
+							<string>inspector</string>
+							<string>prefs</string>
+							<string>rulesWindow</string>
+						</object>
+						<object class="NSArray" key="dict.values">
+							<bool key="EncodedWithXMLCoder">YES</bool>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+						</object>
+					</object>
+					<object class="NSMutableDictionary" key="toOneOutletInfosByName">
+						<bool key="EncodedWithXMLCoder">YES</bool>
+						<object class="NSArray" key="dict.sortedKeys">
+							<bool key="EncodedWithXMLCoder">YES</bool>
+							<string>bundle</string>
+							<string>gameWindow</string>
+							<string>inspector</string>
+							<string>prefs</string>
+							<string>rulesWindow</string>
+						</object>
+						<object class="NSArray" key="dict.values">
+							<bool key="EncodedWithXMLCoder">YES</bool>
+							<object class="IBToOneOutletInfo">
+								<string key="name">bundle</string>
+								<string key="candidateClassName">id</string>
+							</object>
+							<object class="IBToOneOutletInfo">
+								<string key="name">gameWindow</string>
+								<string key="candidateClassName">id</string>
+							</object>
+							<object class="IBToOneOutletInfo">
+								<string key="name">inspector</string>
+								<string key="candidateClassName">id</string>
+							</object>
+							<object class="IBToOneOutletInfo">
+								<string key="name">prefs</string>
+								<string key="candidateClassName">id</string>
+							</object>
+							<object class="IBToOneOutletInfo">
+								<string key="name">rulesWindow</string>
+								<string key="candidateClassName">id</string>
+							</object>
+						</object>
+					</object>
+					<object class="IBClassDescriptionSource" key="sourceIdentifier">
+						<string key="majorKey">IBProjectSource</string>
+						<string key="minorKey">./Classes/GameModule.h</string>
+					</object>
+				</object>
+				<object class="IBPartialClassDescription">
+					<string key="className">Spider</string>
+					<string key="superclassName">GameModule</string>
+					<object class="IBClassDescriptionSource" key="sourceIdentifier">
+						<string key="majorKey">IBProjectSource</string>
+						<string key="minorKey">./Classes/Spider.h</string>
+					</object>
+				</object>
+			</object>
+		</object>
+		<int key="IBDocument.localizationMode">0</int>
+		<string key="IBDocument.TargetRuntimeIdentifier">IBCocoaFramework</string>
+		<object class="NSMutableDictionary" key="IBDocument.PluginDeclaredDependencies">
+			<string key="NS.key.0">com.apple.InterfaceBuilder.CocoaPlugin.macosx</string>
+			<real value="1070" key="NS.object.0"/>
+		</object>
+		<object class="NSMutableDictionary" key="IBDocument.PluginDeclaredDevelopmentDependencies">
+			<string key="NS.key.0">com.apple.InterfaceBuilder.CocoaPlugin.InterfaceBuilder3</string>
+			<integer value="3000" key="NS.object.0"/>
+		</object>
+		<bool key="IBDocument.PluginDeclaredDependenciesTrackSystemTargetVersion">YES</bool>
+		<int key="IBDocument.defaultPropertyAccessControl">3</int>
+	</data>
+</archive>

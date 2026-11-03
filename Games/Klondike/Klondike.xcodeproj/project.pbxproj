@@ -1,0 +1,362 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 50;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		1B5EA3A62956491C000D980E /* KlondikePrefs.m in Sources */ = {isa = PBXBuildFile; fileRef = 1B5EA3932956491C000D980E /* KlondikePrefs.m */; };
+		1B5EA3A72956491C000D980E /* GamePileDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = 1B5EA3952956491C000D980E /* GamePileDelegate.m */; };
+		1B5EA3A82956491C000D980E /* Klondike.m in Sources */ = {isa = PBXBuildFile; fileRef = 1B5EA3962956491C000D980E /* Klondike.m */; };
+		1B5EA3A92956491C000D980E /* Rules-Fixed.xib in Resources */ = {isa = PBXBuildFile; fileRef = 1B5EA39A2956491C000D980E /* Rules-Fixed.xib */; };
+		1B5EA3AA2956491C000D980E /* LargeGame.xib in Resources */ = {isa = PBXBuildFile; fileRef = 1B5EA39B2956491C000D980E /* LargeGame.xib */; };
+		1B5EA3AB2956491C000D980E /* DiscardPileDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = 1B5EA39E2956491C000D980E /* DiscardPileDelegate.m */; };
+		1B5EA3AC2956491C000D980E /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = 1B5EA39F2956491C000D980E /* Localizable.strings */; };
+		1B5EA3AD2956491C000D980E /* SuitPileDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = 1B5EA3A12956491C000D980E /* SuitPileDelegate.m */; };
+		1B5EA3AE2956491C000D980E /* Engine.xib in Resources */ = {isa = PBXBuildFile; fileRef = 1B5EA3A22956491C000D980E /* Engine.xib */; };
+		1B5EA3B02956491C000D980E /* DrawPileDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = 1B5EA3A42956491C000D980E /* DrawPileDelegate.m */; };
+		1B5EA3B12956491C000D980E /* SmallGame.xib in Resources */ = {isa = PBXBuildFile; fileRef = 1B5EA3A52956491C000D980E /* SmallGame.xib */; };
+		1B711544295F57DB00F82B15 /* SolitaireKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 1B711543295F57DB00F82B15 /* SolitaireKit.framework */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		1B5EA38829564870000D980E /* Klondike.bundle */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = Klondike.bundle; sourceTree = BUILT_PRODUCTS_DIR; };
+		1B5EA38B29564870000D980E /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		1B5EA3932956491C000D980E /* KlondikePrefs.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = KlondikePrefs.m; sourceTree = "<group>"; };
+		1B5EA3942956491C000D980E /* DiscardPileDelegate.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = DiscardPileDelegate.h; sourceTree = "<group>"; };
+		1B5EA3952956491C000D980E /* GamePileDelegate.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = GamePileDelegate.m; sourceTree = "<group>"; };
+		1B5EA3962956491C000D980E /* Klondike.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = Klondike.m; sourceTree = "<group>"; };
+		1B5EA3972956491C000D980E /* GamePileDelegate.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = GamePileDelegate.h; sourceTree = "<group>"; };
+		1B5EA3982956491C000D980E /* DrawPileDelegate.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = DrawPileDelegate.h; sourceTree = "<group>"; };
+		1B5EA3992956491C000D980E /* KlondikePrefs.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = KlondikePrefs.h; sourceTree = "<group>"; };
+		1B5EA39A2956491C000D980E /* Rules-Fixed.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; path = "Rules-Fixed.xib"; sourceTree = "<group>"; };
+		1B5EA39B2956491C000D980E /* LargeGame.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; path = LargeGame.xib; sourceTree = "<group>"; };
+		1B5EA39C2956491C000D980E /* localstrings.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = localstrings.h; sourceTree = "<group>"; };
+		1B5EA39D2956491C000D980E /* Klondike.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = Klondike.h; sourceTree = "<group>"; };
+		1B5EA39E2956491C000D980E /* DiscardPileDelegate.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = DiscardPileDelegate.m; sourceTree = "<group>"; };
+		1B5EA39F2956491C000D980E /* Localizable.strings */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.strings; path = Localizable.strings; sourceTree = "<group>"; };
+		1B5EA3A02956491C000D980E /* SuitPileDelegate.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = SuitPileDelegate.h; sourceTree = "<group>"; };
+		1B5EA3A12956491C000D980E /* SuitPileDelegate.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = SuitPileDelegate.m; sourceTree = "<group>"; };
+		1B5EA3A22956491C000D980E /* Engine.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; path = Engine.xib; sourceTree = "<group>"; };
+		1B5EA3A42956491C000D980E /* DrawPileDelegate.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = DrawPileDelegate.m; sourceTree = "<group>"; };
+		1B5EA3A52956491C000D980E /* SmallGame.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; path = SmallGame.xib; sourceTree = "<group>"; };
+		1B711543295F57DB00F82B15 /* SolitaireKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SolitaireKit.framework; path = ../../SolitaireKit/Build/Products/Release/SolitaireKit.framework; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		1B5EA38529564870000D980E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1B711544295F57DB00F82B15 /* SolitaireKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		1B5EA37F29564870000D980E = {
+			isa = PBXGroup;
+			children = (
+				1B711543295F57DB00F82B15 /* SolitaireKit.framework */,
+				1B5EA38A29564870000D980E /* Klondike */,
+				1B5EA38929564870000D980E /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		1B5EA38929564870000D980E /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				1B5EA38829564870000D980E /* Klondike.bundle */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		1B5EA38A29564870000D980E /* Klondike */ = {
+			isa = PBXGroup;
+			children = (
+				1B5EA3942956491C000D980E /* DiscardPileDelegate.h */,
+				1B5EA39E2956491C000D980E /* DiscardPileDelegate.m */,
+				1B5EA3982956491C000D980E /* DrawPileDelegate.h */,
+				1B5EA3A42956491C000D980E /* DrawPileDelegate.m */,
+				1B5EA3A22956491C000D980E /* Engine.xib */,
+				1B5EA3972956491C000D980E /* GamePileDelegate.h */,
+				1B5EA3952956491C000D980E /* GamePileDelegate.m */,
+				1B5EA39D2956491C000D980E /* Klondike.h */,
+				1B5EA3962956491C000D980E /* Klondike.m */,
+				1B5EA3992956491C000D980E /* KlondikePrefs.h */,
+				1B5EA3932956491C000D980E /* KlondikePrefs.m */,
+				1B5EA39B2956491C000D980E /* LargeGame.xib */,
+				1B5EA39F2956491C000D980E /* Localizable.strings */,
+				1B5EA39C2956491C000D980E /* localstrings.h */,
+				1B5EA39A2956491C000D980E /* Rules-Fixed.xib */,
+				1B5EA3A52956491C000D980E /* SmallGame.xib */,
+				1B5EA3A02956491C000D980E /* SuitPileDelegate.h */,
+				1B5EA3A12956491C000D980E /* SuitPileDelegate.m */,
+				1B5EA38B29564870000D980E /* Info.plist */,
+			);
+			path = Klondike;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		1B5EA38729564870000D980E /* Klondike */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1B5EA38E29564870000D980E /* Build configuration list for PBXNativeTarget "Klondike" */;
+			buildPhases = (
+				1B5EA38429564870000D980E /* Sources */,
+				1B5EA38529564870000D980E /* Frameworks */,
+				1B5EA38629564870000D980E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Klondike;
+			productName = Klondike;
+			productReference = 1B5EA38829564870000D980E /* Klondike.bundle */;
+			productType = "com.apple.product-type.bundle";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		1B5EA38029564870000D980E /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastUpgradeCheck = 1240;
+				TargetAttributes = {
+					1B5EA38729564870000D980E = {
+						CreatedOnToolsVersion = 12.4;
+					};
+				};
+			};
+			buildConfigurationList = 1B5EA38329564870000D980E /* Build configuration list for PBXProject "Klondike" */;
+			compatibilityVersion = "Xcode 9.3";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 1B5EA37F29564870000D980E;
+			productRefGroup = 1B5EA38929564870000D980E /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				1B5EA38729564870000D980E /* Klondike */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		1B5EA38629564870000D980E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1B5EA3A92956491C000D980E /* Rules-Fixed.xib in Resources */,
+				1B5EA3AE2956491C000D980E /* Engine.xib in Resources */,
+				1B5EA3B12956491C000D980E /* SmallGame.xib in Resources */,
+				1B5EA3AC2956491C000D980E /* Localizable.strings in Resources */,
+				1B5EA3AA2956491C000D980E /* LargeGame.xib in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		1B5EA38429564870000D980E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1B5EA3B02956491C000D980E /* DrawPileDelegate.m in Sources */,
+				1B5EA3A72956491C000D980E /* GamePileDelegate.m in Sources */,
+				1B5EA3A62956491C000D980E /* KlondikePrefs.m in Sources */,
+				1B5EA3A82956491C000D980E /* Klondike.m in Sources */,
+				1B5EA3AD2956491C000D980E /* SuitPileDelegate.m in Sources */,
+				1B5EA3AB2956491C000D980E /* DiscardPileDelegate.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		1B5EA38C29564870000D980E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = NO;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 10.15;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		1B5EA38D29564870000D980E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = NO;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 10.15;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		1B5EA38F29564870000D980E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				DEVELOPMENT_TEAM = PMMV672KXP;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(PROJECT_DIR)",
+					"/Users/adamchall/Development/Solitaire/SolitaireKit/Build/Products/Release/**",
+				);
+				INFOPLIST_FILE = Klondike/Info.plist;
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Bundles";
+				PRODUCT_BUNDLE_IDENTIFIER = org.nextstep-solitaire.Klondike;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				WRAPPER_EXTENSION = bundle;
+			};
+			name = Debug;
+		};
+		1B5EA39029564870000D980E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				DEVELOPMENT_TEAM = PMMV672KXP;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(PROJECT_DIR)",
+					"/Users/adamchall/Development/Solitaire/SolitaireKit/Build/Products/Release/**",
+				);
+				INFOPLIST_FILE = Klondike/Info.plist;
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Bundles";
+				PRODUCT_BUNDLE_IDENTIFIER = org.nextstep-solitaire.Klondike;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				WRAPPER_EXTENSION = bundle;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		1B5EA38329564870000D980E /* Build configuration list for PBXProject "Klondike" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1B5EA38C29564870000D980E /* Debug */,
+				1B5EA38D29564870000D980E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		1B5EA38E29564870000D980E /* Build configuration list for PBXNativeTarget "Klondike" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1B5EA38F29564870000D980E /* Debug */,
+				1B5EA39029564870000D980E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 1B5EA38029564870000D980E /* Project object */;
+}

@@ -1,0 +1,777 @@
+{\rtf0\ansi\paperw16228 \paperh18648 \margl-907 \margr0 \margt0 \margb0
+{\fonttbl\f0\fswiss Helvetica;\f1\froman Times;\f2\fmodern Courier;\f3\ftech Symbol;}
+{\stylesheet{\s0 \li2116 \fi0 \ri1007 \ql \tx2494 \tx2872 \tx3250   Body;}{\s1 \li2493 \fi0 \ri1007 \ql \tx2872 \tx3250 \tx3642   BodyIndented;}{\s2 \li2493 \fi-376 \ri1007 \ql \tx2494 \tx2872 \tx3250   BulletLong;}{\s3 \li2494 \fi-378 \ri1007 \ql   BulletShort;}{\s4 \li4888 \fi-2771 \ri1007 \ql \tx4888   CategoryOf;}{\s5 \li2116 \fi0 \ri1007 \ql   ClassName;}{\s6 \li2494 \fi0 \ri1007 \ql   CodeExamp;}{\s7 \li2872 \fi0 \ri1007 \ql   CodeExamp2;}{\s8 \li2116 \fi0 \ri1007 \ql   CodeExampNoInd;}{\s9 \li4888 \fi-2771 \ri1007 \ql \tx4888   ConformsTo;}{\s10 \li4888 \fi-2771 \ri1007 \ql   DeclaredIn;}{\s11 \li6148 \fi-4031 \ri1007 \ql \tx6148 \tx9676 \tx10180   FirstVar/TypeLine1;}{\s12 \li0 \fi0 \ri0 \ql \tx-25 \tx8290 \tx9172   Footer;}{\s13 \li1360 \fi0 \ri1007 \ql   Heading;}{\s14 \li4888 \fi-2771 \ri1007 \ql \tx4888   ImplementedBy;}{\s15 \li2116 \fi0 \ri1007 \ql   Important;}{\s16 \li4888 \fi-2771 \ri1007 \ql \tx4888   Incorporates;}{\s17 \li4888 \fi-2771 \ri1007 \ql   InheritsFrom;}{\s18 \li2116 \fi0 \ri1007 \ql \tx2872   InstanceVar;}{\s19 \li2493 \fi-376 \ri1007 \ql   Method;}{\s20 \li3249 \fi-756 \ri1007 \ql   MethodDesc;}{\s21 \li2493 \fi-376 \ri1007 \ql   MethodFirst;}{\s22 \li2116 \fi0 \ri1007 \ql   Note;}{\s23 \li2493 \fi-376 \ri1007 \ql \tx2494 \tx2872 \tx3250   Num1Long;}{\s24 \li2494 \fi-378 \ri1007 \ql   Num1Short;}{\s25 \li2493 \fi-376 \ri1007 \ql   NumLong;}{\s26 \li2494 \fi-378 \ri1007 \ql   NumShort;}{\s27 \li2116 \fi0 \ri1007 \ql   SeeAlso;}{\s28 \li2493 \fi-376 \ri1007 \ql   Step;}{\s29 \li2493 \fi-376 \ri1007 \ql   Step1;}{\s30 \li2116 \fi0 \ri1007 \ql   SubHeading;}{\s31 \li2494 \fi0 \ri1007 \ql \tx6148 \tx10180   TableBody1;}{\s32 \li6148 \fi-3654 \ri1007 \ql \tx6148 \tx10432   TableBody2;}{\s33 \li2493 \fi0 \ri1007 \ql \tx6148 \tx10180   TableHead;}{\s34 \li6652 \fi-503 \ri1007 \ql \tx9676 \tx10180   Var/Type;}{\s35 \li6148 \fi-4031 \ri1007 \ql \tx6148 \tx9676 \tx10180   Var/TypeLine1;}{\s36 \li2116 \fi-2015 \ri1007 \ql \tx806 \tx2116   Warning;}}
+\li0 \fi0 \ri0 \ql \sb0 \f1 \fs24 
+Copyright \f3 \'e3\f1  1998 All Rights Reserved.  \i \i0 \
+
+{\fs16 \
+\
+\
+}\pard \s5 \li2116 \fi0 \ri1007 \ql \f0 \fs56 \b CardPileView\b0 \
+{\fs16 \
+\
+\
+\
+\
+}
+\pard \s17 \li4888 \fi-2771 \ri1007 \ql \tx4888 \f0 \fs28 \b Inherits From:\b0 \f1 \fs28 	NSView\
+
+\pard \s17 \li4888 \fi-2771 \ri1007 \ql \tx4888 \f0 \fs28 \b Declared In:\b0 \f1 \fs28 	CardPileView.h\
+
+\pard \s13 \li1360 \fi0 \ri1007 \ql \fs16 \
+\
+\
+\
+\f0 \fs36 \b Class Description\b0 \
+{\fs16 \
+}
+\fs36 \pard \s0 \li2116 \fi0 \ri1007 \ql \tx2494 \tx2872 \tx3250 \f1 \fs28 Instances of this class provide a visual representation of a pile of cards.  CardPileView uses CardPile as the underlying representation, but adds a visual aspect and user interaction.  Users can click on CardPileViews and drag cards from one view to another.  The decisions on when this is allowed and what happens as a result are left to the CardPileView's delegate.\
+\fs16 \
+\fs28 Dragging cards between applications is disabled by default.  It can be enabled by subclassing and overriding \b draggingSourceOperationMaskForLocal:\b0 .  \
+\fs16 \
+\fs28 \b Notifying the CardPileView Object's Delegate\b0 \
+\fs16 \
+\fs28 The logic of a card game is primarily implemented through the delegate mechanism.  The delegate has the option of implementing the following methods:\
+\fs16 \
+\fs28 clickedCard:in: doubleClickedCard:in: draggedPile:from: canAcceptPile:from:in: acceptPile:in: removedPile:from: getOffset::\
+\fs16 \
+\fs28 Knowing the sequence in which these delegate messages are sent is critical in using the CardSet objects to create card games.  If there is no delegate (or the delegate does not implement the above methods) the cards on a pile may not be dragged, flipped, or have cards dropped on them.\
+\fs16 \
+\fs28 When the user single clicks on a CardPileView, the message \b clickedCard:\b0 \i aCard\i0  \b in:\b0 \i aCardPileView\i0  is sent to the delegate.  Note that the parameter \i aCard\i0  will be \b nil\b0  if the pile was empty, or if the user clicked in an area of the pile where there is no Card displayed.  This message is sent even if the user keeps holding down the mouse button (ie.  dragging) after clicking.\
+\fs16 \
+\fs28 If the user holds down the mouse button, and is pointing at a Card, the delegate receives the message \b draggedPile:\b0 \i aCardPile\i0  \b from:\b0 \i aCardPileView\i0 .  \i aCardPile\i0  is a temporary pile containing the Card that the user clicked on.  The delegate may add additional cards to this pile, if desired.  This would typically be done in games where the user can click on a card part-way down a deck, and drag that card and all the cards above it.  The delegate is responsible for adding the cards above the clicked card to \i aCardPile\i0 .\
+\fs16 \
+\fs28 If \b draggedPile:from:\b0  returns YES, CardPileView performs the dragging animation with the cards on the temporary CardPile.  If the user releases the dragged pile on any CardPileView (other than the source pile), that CardPileView's delegate receives the \b canAcceptPile:\b0 \i dropPile\i0  \b from:\b0 \i sender\i0  \b in:\b0 \i cardPileView\i0  message, where \i dropPile\i0  is the pile that wants to be dropped, \i cardPileView\i0  is the pile receiving the cards, and \i sender\i0  is the CardPileView that the cards were dragged from.  If this method returns NO, the dragged cards return to the source pile.\
+\fs16 \
+\fs28 If a CardPileView agrees to accept some dragged cards, they are automatically added to that pile.  Then the delegate receives the \b acceptPile:\b0 \i dropPile\i0  \b in:\b0 \i \b self\b0 \i0  message, which lets the pile know which cards were added to it.  Note that the dropped cards are, at this point, on both the original pile (where the cards were dragged from), and on the pile that they have been dropped on.\
+\fs16 \
+\fs28 The cards are now removed from the original CardPileView, and its delegate receives the \b removePile:\b0 \i aCardPile\i0  \b from:\b0 \i aCardPileView\i0  message.\
+\fs16 \
+\fs28 The \b getOffset::\b0  message allows the delegate to control the amount of stagger that the deck has when it draws. \
+
+\pard \s13 \li1360 \fi0 \ri1007 \ql \fs16 \
+\
+\
+\
+\f0 \fs36 \b Symbolic Constants\b0 \
+{\fs16 \
+}
+\pard \tx2116 \tx6148 \tx6794 \tx7440 \tx8086 \tx9378\li6148 \fi-4421 \fc0 \cf0 \f0 \fs20 \b SYNOPSIS\b0 \
+
+\pard \s11 \li6148 \fi-4031 \ri1007 \ql \tx7440 \tx8086 \tx8732 \tx9378 \tx10024 \tx10670\f1 \fs28 
+ CS_CARDWIDTH0 	107\
+
+ CS_CARDHEIGHT0 	168\
+
+ CS_SMALLCARDWIDTH0 	80\
+
+ CS_SMALLCARDHEIGHT0 	126\
+
+ CS_SHOWALL0 	2147483647\
+
+ CS_SHOWALL0 	2147483647\
+
+ CS_CLICKED0 	(1 << 0)\
+
+ CS_DRAGGED0 	(1 << 1)\
+
+ CS_CANACCEPT0 	(1 << 2)\
+
+ CS_ACCEPT0 	(1 << 3)\
+
+ CS_REMOVED0 	(1 << 4)\
+
+ CS_GETOFFSET0 	(1 << 5)\
+
+ CS_DOUBLECLICKED0 	(1 << 6)\
+
+\pard \s13 \li1360 \fi0 \ri1007 \ql \fs16 \
+\
+\
+\
+\f0 \fs36 \b Instance Variables\b0 \
+{\fs16 \
+}
+\fs36 \pard \s0 \li2116 \fi0 \ri1007 \ql \tx2494 \tx2872 \tx3250 \f1 \fs28 float xOffset, \b yOffset\b0 ;\
+CardPile* \b cardPile\b0 ;\
+CardPile* \b dragCardPile\b0 ;\
+BOOL \b useDragCardPile\b0 ;\
+\b id\b0  \b delegate\b0 ;\
+int \b delegateFlags\b0 ;\
+int \b tag\b0 ;\
+NSColor* \b backgroundColor\b0 ;\
+float \b backgroundGray\b0 ;\
+BOOL \b drawOutline\b0 ;\
+int \b maxVisibleCards\b0 ;\
+BOOL \b coversOthers\b0 ;\
+CardPileView* \b coverPile1\b0 ;\
+CardPileView* \b coverPile2\b0 ;\
+CardPileView* \b coverPile3\b0 ;\
+CardPileView* \b coverPile4\b0 ;\
+NSBitmapImageRep* \b beneath\b0 ;\
+CardPileView* \b currentCardView\b0 ;\ \
+
+{\fs16 \
+\
+}
+\pard \s11 \li6148 \fi-4031 \ri1007 \ql \tx6148 \f1 \fs28 
+yOffset	The current drawing offset between cards.\
+
+{\fs16 \
+}
+\pard \s11 \li6148 \fi-4031 \ri1007 \ql \tx6148 \f1 \fs28 
+cardPile	The CardPile holding all the cards.\
+
+{\fs16 \
+}
+\pard \s11 \li6148 \fi-4031 \ri1007 \ql \tx6148 \f1 \fs28 
+dragCardPile	Used internally for dragging cards.\
+
+{\fs16 \
+}
+\pard \s11 \li6148 \fi-4031 \ri1007 \ql \tx6148 \f1 \fs28 
+useDragCardPile	Used internally for dragging cards.\
+
+{\fs16 \
+}
+\pard \s11 \li6148 \fi-4031 \ri1007 \ql \tx6148 \f1 \fs28 
+delegate	The object's delegate.\
+
+{\fs16 \
+}
+\pard \s11 \li6148 \fi-4031 \ri1007 \ql \tx6148 \f1 \fs28 
+delegateFlags	Used internally.\
+
+{\fs16 \
+}
+\pard \s11 \li6148 \fi-4031 \ri1007 \ql \tx6148 \f1 \fs28 
+tag	The pile's tag.\
+
+{\fs16 \
+}
+\pard \s11 \li6148 \fi-4031 \ri1007 \ql \tx6148 \f1 \fs28 
+backgroundColor	Background color.\
+
+{\fs16 \
+}
+\pard \s11 \li6148 \fi-4031 \ri1007 \ql \tx6148 \f1 \fs28 
+backgroundGray	I'll be removing this.\
+
+{\fs16 \
+}
+\pard \s11 \li6148 \fi-4031 \ri1007 \ql \tx6148 \f1 \fs28 
+drawOutline	Do we draw an outline around our view?\
+
+{\fs16 \
+}
+\pard \s11 \li6148 \fi-4031 \ri1007 \ql \tx6148 \f1 \fs28 
+maxVisibleCards	The number of overlapping cards you'll see.\
+
+{\fs16 \
+}
+\pard \s11 \li6148 \fi-4031 \ri1007 \ql \tx6148 \f1 \fs28 
+coversOthers	YES if this pile overlaps other piles.\
+
+{\fs16 \
+}
+\pard \s11 \li6148 \fi-4031 \ri1007 \ql \tx6148 \f1 \fs28 
+coverPile1	A CardPileView overlapped by this pile.\
+
+{\fs16 \
+}
+\pard \s11 \li6148 \fi-4031 \ri1007 \ql \tx6148 \f1 \fs28 
+coverPile2	A CardPileView overlapped by this pile.\
+
+{\fs16 \
+}
+\pard \s11 \li6148 \fi-4031 \ri1007 \ql \tx6148 \f1 \fs28 
+coverPile3	A CardPileView overlapped by this pile.\
+
+{\fs16 \
+}
+\pard \s11 \li6148 \fi-4031 \ri1007 \ql \tx6148 \f1 \fs28 
+coverPile4	A CardPileView overlapped by this pile.\
+
+{\fs16 \
+}
+\pard \s11 \li6148 \fi-4031 \ri1007 \ql \tx6148 \f1 \fs28 
+beneath	Used internally.\
+
+{\fs16 \
+}
+\pard \s11 \li6148 \fi-4031 \ri1007 \ql \tx6148 \f1 \fs28 
+currentCardView	No description.\
+
+\pard \s13 \li1360 \fi0 \ri1007 \ql \fs16 \
+\
+\
+\
+\f0 \fs36 \b Method Types\b0 \
+{\fs16 \
+}
+\pard \s11 \li6148 \fi-4031 \ri1007 \ql \tx6148 \f1 \fs28 
+Class initialization\
+	+ initialize\
+
+{\fs16 \
+}
+Creating/releasing\
+	{\f3 -} initWithFrame:\
+
+	{\f3 -} dealloc\
+
+{\fs16 \
+}
+Our visible cards\
+	{\f3 -} setMaxVisibleCards:\
+
+	{\f3 -} maxVisibleCards\
+
+{\fs16 \
+}
+Accessors\
+	{\f3 -} setDelegate:\
+
+	{\f3 -} delegate\
+
+	{\f3 -} cardPile\
+
+	{\f3 -} currentCardView\
+
+	{\f3 -} setCurrentCardView:\
+
+{\fs16 \
+}
+Display attributes\
+	{\f3 -} backgroundColor\
+
+	{\f3 -} setBackgroundColor:\
+
+	{\f3 -} setCardSize:\
+
+	{\f3 -} willDrawOutline\
+
+	{\f3 -} setDrawOutline:\
+
+	{\f3 -} drawRect:\
+
+{\fs16 \
+}
+Overlapping piles\
+	{\f3 -} pileCovered:\
+
+	{\f3 -} pileCoveredBy:\
+
+	{\f3 -} setCoversOthers:\
+
+	{\f3 -} setCoverPile:to:\
+
+	{\f3 -} resetBacking:\
+
+{\fs16 \
+}
+Responder methods\
+	{\f3 -} mouseDown:\
+
+{\fs16 \
+}
+Dragging methods\
+	{\f3 -} draggingSourceOperationMaskForLocal:\
+
+	{\f3 -} draggedImage:beganAt:\
+
+	{\f3 -} draggedImage:endedAt:deposited:\
+
+	{\f3 -} draggingEntered:\
+
+	{\f3 -} prepareForDragOperation:\
+
+	{\f3 -} performDragOperation:\
+
+{\fs16 \
+}
+Utility\
+	{\f3 -} findCardAtPoint:\
+
+	{\f3 -} getRectForCard:\
+
+	{\f3 -} drawDragCard:\
+
+	{\f3 -} setTag:\
+
+	{\f3 -} tag\
+
+\pard \s13 \li1360 \fi0 \ri1007 \ql \fs16 \
+\
+\
+\
+\f0 \fs36 \b Class Methods\b0 \
+{\fs16 \
+}
+\fs36 \pard \s0 \li2116 \fi0 \ri1007 \ql \tx2494 \tx2872 \tx3250 \f1 \fs28 \f0 \fs28 \b initialize\b0 \
+
+\f1 \fs28 {\fs8 \
+}
+\pard \tx3240 \li2100 \fi-760 \li3240\f1 \fs28 
++ (void)\b initialize\b0 \
+{\fs16 \
+}
+\fs36 \pard \s0 \li2116 \fi0 \ri1007 \ql \tx2494 \tx2872 \tx3250 \f1 \fs28 Initializes our class object.  We set our CardPileBPBoardType. \
+
+\pard \s13 \li1360 \fi0 \ri1007 \ql \fs16 \
+\
+\
+\
+\f0 \fs36 \b Instance Methods\b0 \
+{\fs16 \
+}
+\fs36 \pard \s0 \li2116 \fi0 \ri1007 \ql \tx2494 \tx2872 \tx3250 \f1 \fs28 \f0 \fs28 \b backgroundColor\b0 \
+
+\f1 \fs28 {\fs8 \
+}
+\pard \tx3240 \li2100 \fi-760 \li3240\f1 \fs28 
+{\f3 -} (NSColor *)\b backgroundColor\b0 \
+{\fs16 \
+}
+\fs36 \pard \s0 \li2116 \fi0 \ri1007 \ql \tx2494 \tx2872 \tx3250 \f1 \fs28 Returns the current background color. \
+
+{\fs16 \
+\
+\
+}
+\fs36 \pard \s0 \li2116 \fi0 \ri1007 \ql \tx2494 \tx2872 \tx3250 \f1 \fs28 \f0 \fs28 \b cardPile\b0 \
+
+\f1 \fs28 {\fs8 \
+}
+\pard \tx3240 \li2100 \fi-760 \li3240\f1 \fs28 
+{\f3 -} (CardPile*)\b cardPile\b0 \
+{\fs16 \
+}
+\fs36 \pard \s0 \li2116 \fi0 \ri1007 \ql \tx2494 \tx2872 \tx3250 \f1 \fs28 Returns our CardPile instance that holds all the cards we're displaying. \
+
+{\fs16 \
+\
+\
+}
+\fs36 \pard \s0 \li2116 \fi0 \ri1007 \ql \tx2494 \tx2872 \tx3250 \f1 \fs28 \f0 \fs28 \b currentCardView\b0 \
+
+\f1 \fs28 {\fs8 \
+}
+\pard \tx3240 \li2100 \fi-760 \li3240\f1 \fs28 
+{\f3 -} (CardPileView *)\b currentCardView\b0 \
+{\fs16 \
+}
+\fs36 \pard \s0 \li2116 \fi0 \ri1007 \ql \tx2494 \tx2872 \tx3250 \f1 \fs28 No method description. \
+
+{\fs16 \
+\
+\
+}
+\fs36 \pard \s0 \li2116 \fi0 \ri1007 \ql \tx2494 \tx2872 \tx3250 \f1 \fs28 \f0 \fs28 \b dealloc\b0 \
+
+\f1 \fs28 {\fs8 \
+}
+\pard \tx3240 \li2100 \fi-760 \li3240\f1 \fs28 
+{\f3 -} (void)\b dealloc\b0 \
+{\fs16 \
+}
+\fs36 \pard \s0 \li2116 \fi0 \ri1007 \ql \tx2494 \tx2872 \tx3250 \f1 \fs28 Frees our resources. \
+
+{\fs16 \
+\
+\
+}
+\fs36 \pard \s0 \li2116 \fi0 \ri1007 \ql \tx2494 \tx2872 \tx3250 \f1 \fs28 \f0 \fs28 \b delegate\b0 \
+
+\f1 \fs28 {\fs8 \
+}
+\pard \tx3240 \li2100 \fi-760 \li3240\f1 \fs28 
+{\f3 -} (id)\b delegate\b0 \
+{\fs16 \
+}
+\fs36 \pard \s0 \li2116 \fi0 \ri1007 \ql \tx2494 \tx2872 \tx3250 \f1 \fs28 Returns our current delegate.  If we don't have one then \b nil\b0  is returned. \
+
+{\fs16 \
+\
+\
+}
+\fs36 \pard \s0 \li2116 \fi0 \ri1007 \ql \tx2494 \tx2872 \tx3250 \f1 \fs28 \f0 \fs28 \b draggedImage:beganAt:\b0 \
+
+\f1 \fs28 {\fs8 \
+}
+\pard \tx3240 \li2100 \fi-760 \li3240\f1 \fs28 
+{\f3 -} (void)\b draggedImage\b0 \b :\b0 (NSImage *)\i image\i0 \
+	\b  beganAt\b0 \b :\b0 (NSPoint)\i screenPoint\i0 \
+{\fs16 \
+}
+\fs36 \pard \s0 \li2116 \fi0 \ri1007 \ql \tx2494 \tx2872 \tx3250 \f1 \fs28 After the dragged \i image\i0  has been displayed, redraw ourselves without the cards being dragged. \
+
+{\fs16 \
+\
+\
+}
+\fs36 \pard \s0 \li2116 \fi0 \ri1007 \ql \tx2494 \tx2872 \tx3250 \f1 \fs28 \f0 \fs28 \b draggedImage:endedAt:deposited:\b0 \
+
+\f1 \fs28 {\fs8 \
+}
+\pard \tx3240 \li2100 \fi-760 \li3240\f1 \fs28 
+{\f3 -} (void)\b draggedImage\b0 \b :\b0 (NSImage *)\i image\i0 \
+	\b  endedAt\b0 \b :\b0 (NSPoint)\i screenPoint\i0 \
+	\b  deposited\b0 \b :\b0 (BOOL)\i flag\i0 \
+{\fs16 \
+}
+\fs36 \pard \s0 \li2116 \fi0 \ri1007 \ql \tx2494 \tx2872 \tx3250 \f1 \fs28 After the cards have been dragged successfully, remove them from the pile and notify our delegate, if appropriate.  Redraw ourselves whether cards were removed or not. \
+
+{\fs16 \
+\
+\
+}
+\fs36 \pard \s0 \li2116 \fi0 \ri1007 \ql \tx2494 \tx2872 \tx3250 \f1 \fs28 \f0 \fs28 \b draggingEntered:\b0 \
+
+\f1 \fs28 {\fs8 \
+}
+\pard \tx3240 \li2100 \fi-760 \li3240\f1 \fs28 
+{\f3 -} (unsigned int)\b draggingEntered\b0 \b :\b0 \i sender\i0 \
+{\fs16 \
+}
+\fs36 \pard \s0 \li2116 \fi0 \ri1007 \ql \tx2494 \tx2872 \tx3250 \f1 \fs28 Ask our delegate if the cards dragged in can be dropped. \
+
+{\fs16 \
+\
+\
+}
+\fs36 \pard \s0 \li2116 \fi0 \ri1007 \ql \tx2494 \tx2872 \tx3250 \f1 \fs28 \f0 \fs28 \b draggingSourceOperationMaskForLocal:\b0 \
+
+\f1 \fs28 {\fs8 \
+}
+\pard \tx3240 \li2100 \fi-760 \li3240\f1 \fs28 
+{\f3 -} (unsigned int)\b draggingSourceOperationMaskForLocal\b0 \b :\b0 (BOOL)\i flag\i0 \
+{\fs16 \
+}
+\fs36 \pard \s0 \li2116 \fi0 \ri1007 \ql \tx2494 \tx2872 \tx3250 \f1 \fs28 Let the dragging mechanism know that only generic dragging is available, | and then only within the same application. \
+
+{\fs16 \
+\
+\
+}
+\fs36 \pard \s0 \li2116 \fi0 \ri1007 \ql \tx2494 \tx2872 \tx3250 \f1 \fs28 \f0 \fs28 \b drawDragCard:\b0 \
+
+\f1 \fs28 {\fs8 \
+}
+\pard \tx3240 \li2100 \fi-760 \li3240\f1 \fs28 
+{\f3 -} (void)\b drawDragCard\b0 \b :\b0 \i sender\i0 \
+{\fs16 \
+}
+\fs36 \pard \s0 \li2116 \fi0 \ri1007 \ql \tx2494 \tx2872 \tx3250 \f1 \fs28 No method description. \
+
+{\fs16 \
+\
+\
+}
+\fs36 \pard \s0 \li2116 \fi0 \ri1007 \ql \tx2494 \tx2872 \tx3250 \f1 \fs28 \f0 \fs28 \b drawRect:\b0 \
+
+\f1 \fs28 {\fs8 \
+}
+\pard \tx3240 \li2100 \fi-760 \li3240\f1 \fs28 
+{\f3 -} (void)\b drawRect\b0 \b :\b0 (NSRect)\i theRect\i0 \
+{\fs16 \
+}
+\fs36 \pard \s0 \li2116 \fi0 \ri1007 \ql \tx2494 \tx2872 \tx3250 \f1 \fs28 Draws a visual representation of our CardPile.  Use the \b display\b0  message, rather than calling this method directly.  You must call \b display\b0  (or preferably \b displayIfNeeded\b0  ) after any change to a CardPileView. \
+
+{\fs16 \
+\
+\
+}
+\fs36 \pard \s0 \li2116 \fi0 \ri1007 \ql \tx2494 \tx2872 \tx3250 \f1 \fs28 \f0 \fs28 \b findCardAtPoint:\b0 \
+
+\f1 \fs28 {\fs8 \
+}
+\pard \tx3240 \li2100 \fi-760 \li3240\f1 \fs28 
+{\f3 -} (Card*)\b findCardAtPoint\b0 \b :\b0 (NSPoint)\i thePoint\i0 \
+{\fs16 \
+}
+\fs36 \pard \s0 \li2116 \fi0 \ri1007 \ql \tx2494 \tx2872 \tx3250 \f1 \fs28 Returns the Card object at \i thePoint\i0 , or \b nil\b0  if there is no card at that location. \
+
+{\fs16 \
+\
+\
+}
+\fs36 \pard \s0 \li2116 \fi0 \ri1007 \ql \tx2494 \tx2872 \tx3250 \f1 \fs28 \f0 \fs28 \b getRectForCard:\b0 \
+
+\f1 \fs28 {\fs8 \
+}
+\pard \tx3240 \li2100 \fi-760 \li3240\f1 \fs28 
+{\f3 -} (NSRect)\b getRectForCard\b0 \b :\b0 (Card*)\i aCard\i0 \
+{\fs16 \
+}
+\fs36 \pard \s0 \li2116 \fi0 \ri1007 \ql \tx2494 \tx2872 \tx3250 \f1 \fs28 Returns an NSRect for the bounding rectangle of \i aCard\i0 .  If \i aCard\i0  isn't in our CardPile then the returned NSRect will be all zeros. \
+
+{\fs16 \
+\
+\
+}
+\fs36 \pard \s0 \li2116 \fi0 \ri1007 \ql \tx2494 \tx2872 \tx3250 \f1 \fs28 \f0 \fs28 \b initWithFrame:\b0 \
+
+\f1 \fs28 {\fs8 \
+}
+\pard \tx3240 \li2100 \fi-760 \li3240\f1 \fs28 
+{\f3 -} (id)\b initWithFrame\b0 \b :\b0 (NSRect)\i frameRect\i0 \
+{\fs16 \
+}
+\fs36 \pard \s0 \li2116 \fi0 \ri1007 \ql \tx2494 \tx2872 \tx3250 \f1 \fs28 Creates an empty CardPile object to be managed by the CardPileView.  If theFrame is wider and/or taller than the size required by a single Card object, then the pile will automatically be drawn with an offset in that direction.  Returns \b self\b0 . \
+
+{\fs16 \
+\
+\
+}
+\fs36 \pard \s0 \li2116 \fi0 \ri1007 \ql \tx2494 \tx2872 \tx3250 \f1 \fs28 \f0 \fs28 \b maxVisibleCards\b0 \
+
+\f1 \fs28 {\fs8 \
+}
+\pard \tx3240 \li2100 \fi-760 \li3240\f1 \fs28 
+{\f3 -} (int)\b maxVisibleCards\b0 \
+{\fs16 \
+}
+\fs36 \pard \s0 \li2116 \fi0 \ri1007 \ql \tx2494 \tx2872 \tx3250 \f1 \fs28 Returns the maximum number of visible cards at any one time.  The default is CS_SHOWALL. \
+
+{\fs16 \
+\
+\
+}
+\fs36 \pard \s0 \li2116 \fi0 \ri1007 \ql \tx2494 \tx2872 \tx3250 \f1 \fs28 \f0 \fs28 \b mouseDown:\b0 \
+
+\f1 \fs28 {\fs8 \
+}
+\pard \tx3240 \li2100 \fi-760 \li3240\f1 \fs28 
+{\f3 -} (void)\b mouseDown\b0 \b :\b0 (NSEvent *)\i theEvent\i0 \
+{\fs16 \
+}
+\fs36 \pard \s0 \li2116 \fi0 \ri1007 \ql \tx2494 \tx2872 \tx3250 \f1 \fs28 Used internally to handle card dragging and clicking. \
+
+{\fs16 \
+\
+\
+}
+\fs36 \pard \s0 \li2116 \fi0 \ri1007 \ql \tx2494 \tx2872 \tx3250 \f1 \fs28 \f0 \fs28 \b performDragOperation:\b0 \
+
+\f1 \fs28 {\fs8 \
+}
+\pard \tx3240 \li2100 \fi-760 \li3240\f1 \fs28 
+{\f3 -} (BOOL)\b performDragOperation\b0 \b :\b0 \i sender\i0 \
+{\fs16 \
+}
+\fs36 \pard \s0 \li2116 \fi0 \ri1007 \ql \tx2494 \tx2872 \tx3250 \f1 \fs28 Returns YES. \
+
+{\fs16 \
+\
+\
+}
+\fs36 \pard \s0 \li2116 \fi0 \ri1007 \ql \tx2494 \tx2872 \tx3250 \f1 \fs28 \f0 \fs28 \b pileCovered:\b0 \
+
+\f1 \fs28 {\fs8 \
+}
+\pard \tx3240 \li2100 \fi-760 \li3240\f1 \fs28 
+{\f3 -} (BOOL)\b pileCovered\b0 \b :\b0 \i sender\i0 \
+{\fs16 \
+}
+\fs36 \pard \s0 \li2116 \fi0 \ri1007 \ql \tx2494 \tx2872 \tx3250 \f1 \fs28 Returns YES if any of the CardPileViews connected to coverPile1, coverPile2, coverPile3, or coverPile4 contain cards.  Returns NO if these \b id\b0 's are \b nil\b0 , or if the covering piles are empty. \
+
+{\fs16 \
+\
+\
+}
+\fs36 \pard \s0 \li2116 \fi0 \ri1007 \ql \tx2494 \tx2872 \tx3250 \f1 \fs28 \f0 \fs28 \b pileCoveredBy:\b0 \
+
+\f1 \fs28 {\fs8 \
+}
+\pard \tx3240 \li2100 \fi-760 \li3240\f1 \fs28 
+{\f3 -} (BOOL)\b pileCoveredBy\b0 \b :\b0 (CardPileView*)\i aCardPileView\i0 \
+{\fs16 \
+}
+\fs36 \pard \s0 \li2116 \fi0 \ri1007 \ql \tx2494 \tx2872 \tx3250 \f1 \fs28 Returns YES if aCarePileView is non-empty (ie.  contains cards) and covers this CardPileView (ie.  is connected to coverPile1, coverPile2, coverPile3, or coverPile4). \
+
+{\fs16 \
+\
+\
+}
+\fs36 \pard \s0 \li2116 \fi0 \ri1007 \ql \tx2494 \tx2872 \tx3250 \f1 \fs28 \f0 \fs28 \b prepareForDragOperation:\b0 \
+
+\f1 \fs28 {\fs8 \
+}
+\pard \tx3240 \li2100 \fi-760 \li3240\f1 \fs28 
+{\f3 -} (BOOL)\b prepareForDragOperation\b0 \b :\b0 \i sender\i0 \
+{\fs16 \
+}
+\fs36 \pard \s0 \li2116 \fi0 \ri1007 \ql \tx2494 \tx2872 \tx3250 \f1 \fs28 Add cards dropped on our pile to the top of the pile and notify our delegate, if possible.  Redisplay the pile afterwards in any case. \
+
+{\fs16 \
+\
+\
+}
+\fs36 \pard \s0 \li2116 \fi0 \ri1007 \ql \tx2494 \tx2872 \tx3250 \f1 \fs28 \f0 \fs28 \b resetBacking:\b0 \
+
+\f1 \fs28 {\fs8 \
+}
+\pard \tx3240 \li2100 \fi-760 \li3240\f1 \fs28 
+{\f3 -} (void)\b resetBacking\b0 \b :\b0 \i sender\i0 \
+{\fs16 \
+}
+\fs36 \pard \s0 \li2116 \fi0 \ri1007 \ql \tx2494 \tx2872 \tx3250 \f1 \fs28 Discards the current backing, and reloads it when the pile is redisplayed.  Only relevant if \b setCoversOthers:\b0  is set to YES. \
+
+{\fs16 \
+\
+\
+}
+\fs36 \pard \s0 \li2116 \fi0 \ri1007 \ql \tx2494 \tx2872 \tx3250 \f1 \fs28 \f0 \fs28 \b setBackgroundColor:\b0 \
+
+\f1 \fs28 {\fs8 \
+}
+\pard \tx3240 \li2100 \fi-760 \li3240\f1 \fs28 
+{\f3 -} (void)\b setBackgroundColor\b0 \b :\b0 (NSColor *)\i aColor\i0 \
+{\fs16 \
+}
+\fs36 \pard \s0 \li2116 \fi0 \ri1007 \ql \tx2494 \tx2872 \tx3250 \f1 \fs28 Returns the current background color. \
+
+{\fs16 \
+\
+\
+}
+\fs36 \pard \s0 \li2116 \fi0 \ri1007 \ql \tx2494 \tx2872 \tx3250 \f1 \fs28 \f0 \fs28 \b setCardSize:\b0 \
+
+\f1 \fs28 {\fs8 \
+}
+\pard \tx3240 \li2100 \fi-760 \li3240\f1 \fs28 
+{\f3 -} (void)\b setCardSize\b0 \b :\b0 (CardSize)\i aSize\i0 \
+{\fs16 \
+}
+\fs36 \pard \s0 \li2116 \fi0 \ri1007 \ql \tx2494 \tx2872 \tx3250 \f1 \fs28 Sets the size of cards displayed in this pile.  \
+\fs16 \
+\fs28 \b Constant Description\b0  CS_SMALL Small cards CS_LARGE Big cards \
+
+{\fs16 \
+\
+\
+}
+\fs36 \pard \s0 \li2116 \fi0 \ri1007 \ql \tx2494 \tx2872 \tx3250 \f1 \fs28 \f0 \fs28 \b setCoverPile:to:\b0 \
+
+\f1 \fs28 {\fs8 \
+}
+\pard \tx3240 \li2100 \fi-760 \li3240\f1 \fs28 
+{\f3 -} (void)\b setCoverPile\b0 \b :\b0 (int)\i offset\i0  \b  to\b0 \b :\b0 (CardPileView*)\i aPile\i0 \
+{\fs16 \
+}
+\fs36 \pard \s0 \li2116 \fi0 \ri1007 \ql \tx2494 \tx2872 \tx3250 \f1 \fs28 Set the cover pile indicated by \i offset\i0  (which must be in the range 1 to 4) to \i aPile\i0 . \
+
+{\fs16 \
+\
+\
+}
+\fs36 \pard \s0 \li2116 \fi0 \ri1007 \ql \tx2494 \tx2872 \tx3250 \f1 \fs28 \f0 \fs28 \b setCoversOthers:\b0 \
+
+\f1 \fs28 {\fs8 \
+}
+\pard \tx3240 \li2100 \fi-760 \li3240\f1 \fs28 
+{\f3 -} (void)\b setCoversOthers\b0 \b :\b0 (BOOL)\i doesCover\i0 \
+{\fs16 \
+}
+\fs36 \pard \s0 \li2116 \fi0 \ri1007 \ql \tx2494 \tx2872 \tx3250 \f1 \fs28 If this flag is set to YES, the pile will cache and restore the area under the pile, rather that just drawing a rectangle in the current background color, when the pile is redrawn.  Used when one card pile overlaps another. \
+
+{\fs16 \
+\
+\
+}
+\fs36 \pard \s0 \li2116 \fi0 \ri1007 \ql \tx2494 \tx2872 \tx3250 \f1 \fs28 \f0 \fs28 \b setCurrentCardView:\b0 \
+
+\f1 \fs28 {\fs8 \
+}
+\pard \tx3240 \li2100 \fi-760 \li3240\f1 \fs28 
+{\f3 -} (void)\b setCurrentCardView\b0 \b :\b0 (CardPileView *)\i theView\i0 \
+{\fs16 \
+}
+\fs36 \pard \s0 \li2116 \fi0 \ri1007 \ql \tx2494 \tx2872 \tx3250 \f1 \fs28 No method description. \
+
+{\fs16 \
+\
+\
+}
+\fs36 \pard \s0 \li2116 \fi0 \ri1007 \ql \tx2494 \tx2872 \tx3250 \f1 \fs28 \f0 \fs28 \b setDelegate:\b0 \
+
+\f1 \fs28 {\fs8 \
+}
+\pard \tx3240 \li2100 \fi-760 \li3240\f1 \fs28 
+{\f3 -} (void)\b setDelegate\b0 \b :\b0 (id)\i anObject\i0 \
+{\fs16 \
+}
+\fs36 \pard \s0 \li2116 \fi0 \ri1007 \ql \tx2494 \tx2872 \tx3250 \f1 \fs28 Sets our delegate. \
+
+{\fs16 \
+\
+\
+}
+\fs36 \pard \s0 \li2116 \fi0 \ri1007 \ql \tx2494 \tx2872 \tx3250 \f1 \fs28 \f0 \fs28 \b setDrawOutline:\b0 \
+
+\f1 \fs28 {\fs8 \
+}
+\pard \tx3240 \li2100 \fi-760 \li3240\f1 \fs28 
+{\f3 -} (void)\b setDrawOutline\b0 \b :\b0 (BOOL)\i aFlag\i0 \
+{\fs16 \
+}
+\fs36 \pard \s0 \li2116 \fi0 \ri1007 \ql \tx2494 \tx2872 \tx3250 \f1 \fs28 Sets whether we'll draw a border around ourselves.  The default is YES. \
+
+{\fs16 \
+\
+\
+}
+\fs36 \pard \s0 \li2116 \fi0 \ri1007 \ql \tx2494 \tx2872 \tx3250 \f1 \fs28 \f0 \fs28 \b setMaxVisibleCards:\b0 \
+
+\f1 \fs28 {\fs8 \
+}
+\pard \tx3240 \li2100 \fi-760 \li3240\f1 \fs28 
+{\f3 -} (void)\b setMaxVisibleCards\b0 \b :\b0 (int)\i cardsVisible\i0 \
+{\fs16 \
+}
+\fs36 \pard \s0 \li2116 \fi0 \ri1007 \ql \tx2494 \tx2872 \tx3250 \f1 \fs28 Sets the maximum number of cards visible at any one time.  An example of this would be when you are playing 3 card Klondike and you can see the edges of three cards at one time.  The default is CS_SHOWALL. \
+
+{\fs16 \
+\
+\
+}
+\fs36 \pard \s0 \li2116 \fi0 \ri1007 \ql \tx2494 \tx2872 \tx3250 \f1 \fs28 \f0 \fs28 \b setTag:\b0 \
+
+\f1 \fs28 {\fs8 \
+}
+\pard \tx3240 \li2100 \fi-760 \li3240\f1 \fs28 
+{\f3 -} (void)\b setTag\b0 \b :\b0 (int)\i theTag\i0 \
+{\fs16 \
+}
+\fs36 \pard \s0 \li2116 \fi0 \ri1007 \ql \tx2494 \tx2872 \tx3250 \f1 \fs28 Sets our tag. \
+
+{\fs16 \
+\
+\
+}
+\fs36 \pard \s0 \li2116 \fi0 \ri1007 \ql \tx2494 \tx2872 \tx3250 \f1 \fs28 \f0 \fs28 \b tag\b0 \
+
+\f1 \fs28 {\fs8 \
+}
+\pard \tx3240 \li2100 \fi-760 \li3240\f1 \fs28 
+{\f3 -} (int)\b tag\b0 \
+{\fs16 \
+}
+\fs36 \pard \s0 \li2116 \fi0 \ri1007 \ql \tx2494 \tx2872 \tx3250 \f1 \fs28 Returns our tag. \
+
+{\fs16 \
+\
+\
+}
+\fs36 \pard \s0 \li2116 \fi0 \ri1007 \ql \tx2494 \tx2872 \tx3250 \f1 \fs28 \f0 \fs28 \b willDrawOutline\b0 \
+
+\f1 \fs28 {\fs8 \
+}
+\pard \tx3240 \li2100 \fi-760 \li3240\f1 \fs28 
+{\f3 -} (BOOL)\b willDrawOutline\b0 \
+{\fs16 \
+}
+\fs36 \pard \s0 \li2116 \fi0 \ri1007 \ql \tx2494 \tx2872 \tx3250 \f1 \fs28 Returns YES if the CardPileView will draw a border, NO otherwise. \
+
+}

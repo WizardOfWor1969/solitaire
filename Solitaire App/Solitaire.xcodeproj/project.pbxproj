@@ -1,0 +1,490 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 50;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		1B5A94192954FFF70040A426 /* Author.tiff in Resources */ = {isa = PBXBuildFile; fileRef = 1B5A94182954FFF70040A426 /* Author.tiff */; };
+		1B5A9445295500270040A426 /* m.template in Resources */ = {isa = PBXBuildFile; fileRef = 1B5A941B295500250040A426 /* m.template */; };
+		1B5A9446295500270040A426 /* TODO in Resources */ = {isa = PBXBuildFile; fileRef = 1B5A941C295500250040A426 /* TODO */; };
+		1B5A9447295500270040A426 /* SolitairePanels.xib in Resources */ = {isa = PBXBuildFile; fileRef = 1B5A941E295500260040A426 /* SolitairePanels.xib */; };
+		1B5A9448295500270040A426 /* Winner.xib in Resources */ = {isa = PBXBuildFile; fileRef = 1B5A9420295500260040A426 /* Winner.xib */; };
+		1B5A944A295500270040A426 /* Info.xib in Resources */ = {isa = PBXBuildFile; fileRef = 1B5A9424295500260040A426 /* Info.xib */; };
+		1B5A944B295500270040A426 /* Preferences.xib in Resources */ = {isa = PBXBuildFile; fileRef = 1B5A9426295500260040A426 /* Preferences.xib */; };
+		1B5A944C295500270040A426 /* Solitaire.xib in Resources */ = {isa = PBXBuildFile; fileRef = 1B5A9428295500260040A426 /* Solitaire.xib */; };
+		1B5A944D295500270040A426 /* Preferences.m in Sources */ = {isa = PBXBuildFile; fileRef = 1B5A942A295500260040A426 /* Preferences.m */; };
+		1B5A944E295500270040A426 /* Info.tiff in Resources */ = {isa = PBXBuildFile; fileRef = 1B5A942B295500260040A426 /* Info.tiff */; };
+		1B5A944F295500270040A426 /* Solitaire_main.m in Sources */ = {isa = PBXBuildFile; fileRef = 1B5A942C295500260040A426 /* Solitaire_main.m */; };
+		1B5A9451295500270040A426 /* InfoView.m in Sources */ = {isa = PBXBuildFile; fileRef = 1B5A942E295500260040A426 /* InfoView.m */; };
+		1B5A9452295500270040A426 /* ModuleList.m in Sources */ = {isa = PBXBuildFile; fileRef = 1B5A9430295500260040A426 /* ModuleList.m */; };
+		1B5A9453295500270040A426 /* SolitaireMore.m in Sources */ = {isa = PBXBuildFile; fileRef = 1B5A9431295500260040A426 /* SolitaireMore.m */; };
+		1B5A9454295500270040A426 /* Solitaire.iconheader in Resources */ = {isa = PBXBuildFile; fileRef = 1B5A9434295500260040A426 /* Solitaire.iconheader */; };
+		1B5A9455295500270040A426 /* Solitaire.m in Sources */ = {isa = PBXBuildFile; fileRef = 1B5A9435295500260040A426 /* Solitaire.m */; };
+		1B5A9456295500270040A426 /* GameModuleAdditions.m in Sources */ = {isa = PBXBuildFile; fileRef = 1B5A9437295500260040A426 /* GameModuleAdditions.m */; };
+		1B5A9457295500270040A426 /* Trumpet.snd in Resources */ = {isa = PBXBuildFile; fileRef = 1B5A9438295500260040A426 /* Trumpet.snd */; };
+		1B5A9458295500270040A426 /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = 1B5A943A295500270040A426 /* Localizable.strings */; };
+		1B5A9459295500270040A426 /* h.template in Resources */ = {isa = PBXBuildFile; fileRef = 1B5A943C295500270040A426 /* h.template */; };
+		1B5A945A295500270040A426 /* Settings.tiff in Resources */ = {isa = PBXBuildFile; fileRef = 1B5A943D295500270040A426 /* Settings.tiff */; };
+		1B6EECB6295F5E5800EACAEB /* Klondike.bundle in Resources */ = {isa = PBXBuildFile; fileRef = 1B6EECB5295F5E5800EACAEB /* Klondike.bundle */; };
+		1B6EECBC295F5F3000EACAEB /* SolitaireKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 1B6EECBB295F5F3000EACAEB /* SolitaireKit.framework */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		1BEF108829560AFB00602E18 /* Embed Frameworks */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 10;
+			files = (
+			);
+			name = "Embed Frameworks";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		1B5A94182954FFF70040A426 /* Author.tiff */ = {isa = PBXFileReference; lastKnownFileType = image.tiff; path = Author.tiff; sourceTree = "<group>"; };
+		1B5A941B295500250040A426 /* m.template */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = m.template; sourceTree = "<group>"; };
+		1B5A941C295500250040A426 /* TODO */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = TODO; sourceTree = "<group>"; };
+		1B5A941F295500260040A426 /* English */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = English; path = SolitairePanels.xib; sourceTree = "<group>"; };
+		1B5A9421295500260040A426 /* English */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = English; path = Winner.xib; sourceTree = "<group>"; };
+		1B5A9425295500260040A426 /* English */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = English; path = Info.xib; sourceTree = "<group>"; };
+		1B5A9427295500260040A426 /* English */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = English; path = Preferences.xib; sourceTree = "<group>"; };
+		1B5A9429295500260040A426 /* English */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = English; path = Solitaire.xib; sourceTree = "<group>"; };
+		1B5A942A295500260040A426 /* Preferences.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = Preferences.m; sourceTree = "<group>"; };
+		1B5A942B295500260040A426 /* Info.tiff */ = {isa = PBXFileReference; lastKnownFileType = image.tiff; path = Info.tiff; sourceTree = "<group>"; };
+		1B5A942C295500260040A426 /* Solitaire_main.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = Solitaire_main.m; sourceTree = "<group>"; };
+		1B5A942E295500260040A426 /* InfoView.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = InfoView.m; sourceTree = "<group>"; };
+		1B5A942F295500260040A426 /* ModuleList.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ModuleList.h; sourceTree = "<group>"; };
+		1B5A9430295500260040A426 /* ModuleList.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = ModuleList.m; sourceTree = "<group>"; };
+		1B5A9431295500260040A426 /* SolitaireMore.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = SolitaireMore.m; sourceTree = "<group>"; };
+		1B5A9432295500260040A426 /* Solitaire.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = Solitaire.h; sourceTree = "<group>"; };
+		1B5A9433295500260040A426 /* InfoView.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = InfoView.h; sourceTree = "<group>"; };
+		1B5A9434295500260040A426 /* Solitaire.iconheader */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = Solitaire.iconheader; sourceTree = "<group>"; };
+		1B5A9435295500260040A426 /* Solitaire.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = Solitaire.m; sourceTree = "<group>"; };
+		1B5A9436295500260040A426 /* Preferences.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = Preferences.h; sourceTree = "<group>"; };
+		1B5A9437295500260040A426 /* GameModuleAdditions.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = GameModuleAdditions.m; sourceTree = "<group>"; };
+		1B5A9438295500260040A426 /* Trumpet.snd */ = {isa = PBXFileReference; lastKnownFileType = file; path = Trumpet.snd; sourceTree = "<group>"; };
+		1B5A9439295500270040A426 /* localstrings.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = localstrings.h; sourceTree = "<group>"; };
+		1B5A943A295500270040A426 /* Localizable.strings */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.strings; path = Localizable.strings; sourceTree = "<group>"; };
+		1B5A943B295500270040A426 /* Solitaire.entitlements */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.entitlements; path = Solitaire.entitlements; sourceTree = "<group>"; };
+		1B5A943C295500270040A426 /* h.template */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = h.template; sourceTree = "<group>"; };
+		1B5A943D295500270040A426 /* Settings.tiff */ = {isa = PBXFileReference; lastKnownFileType = image.tiff; path = Settings.tiff; sourceTree = "<group>"; };
+		1B5A9444295500270040A426 /* GameModuleAdditions.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = GameModuleAdditions.h; sourceTree = "<group>"; };
+		1B6EECB5295F5E5800EACAEB /* Klondike.bundle */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.plug-in"; name = Klondike.bundle; path = ../Games/Klondike/Build/Products/Release/Klondike.bundle; sourceTree = "<group>"; };
+		1B6EECBB295F5F3000EACAEB /* SolitaireKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; path = SolitaireKit.framework; sourceTree = "<group>"; };
+		1BC8A98A294BC39C003E5C63 /* Solitaire.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Solitaire.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		1BC8A995294BC3A4003E5C63 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		1BC8A998294BC3A4003E5C63 /* Solitaire.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Solitaire.entitlements; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		1BC8A987294BC39C003E5C63 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1B6EECBC295F5F3000EACAEB /* SolitaireKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		1B30D01029561B8D00707D91 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				1B6EECBB295F5F3000EACAEB /* SolitaireKit.framework */,
+				1B6EECB5295F5E5800EACAEB /* Klondike.bundle */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		1B5A941D295500260040A426 /* English.lproj */ = {
+			isa = PBXGroup;
+			children = (
+				1B5A941E295500260040A426 /* SolitairePanels.xib */,
+				1B5A9420295500260040A426 /* Winner.xib */,
+				1B5A9424295500260040A426 /* Info.xib */,
+				1B5A9426295500260040A426 /* Preferences.xib */,
+				1B5A9428295500260040A426 /* Solitaire.xib */,
+			);
+			path = English.lproj;
+			sourceTree = "<group>";
+		};
+		1BC8A981294BC39C003E5C63 = {
+			isa = PBXGroup;
+			children = (
+				1BC8A98C294BC39C003E5C63 /* Solitaire */,
+				1BC8A98B294BC39C003E5C63 /* Products */,
+				1B30D01029561B8D00707D91 /* Frameworks */,
+			);
+			sourceTree = "<group>";
+		};
+		1BC8A98B294BC39C003E5C63 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				1BC8A98A294BC39C003E5C63 /* Solitaire.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		1BC8A98C294BC39C003E5C63 /* Solitaire */ = {
+			isa = PBXGroup;
+			children = (
+				1B5A94182954FFF70040A426 /* Author.tiff */,
+				1BC8A995294BC3A4003E5C63 /* Info.plist */,
+				1B5A941D295500260040A426 /* English.lproj */,
+				1B5A9444295500270040A426 /* GameModuleAdditions.h */,
+				1B5A9437295500260040A426 /* GameModuleAdditions.m */,
+				1B5A943C295500270040A426 /* h.template */,
+				1B5A942B295500260040A426 /* Info.tiff */,
+				1B5A9433295500260040A426 /* InfoView.h */,
+				1B5A942E295500260040A426 /* InfoView.m */,
+				1B5A943A295500270040A426 /* Localizable.strings */,
+				1B5A9439295500270040A426 /* localstrings.h */,
+				1B5A941B295500250040A426 /* m.template */,
+				1B5A942F295500260040A426 /* ModuleList.h */,
+				1B5A9430295500260040A426 /* ModuleList.m */,
+				1B5A9436295500260040A426 /* Preferences.h */,
+				1B5A942A295500260040A426 /* Preferences.m */,
+				1B5A943D295500270040A426 /* Settings.tiff */,
+				1B5A942C295500260040A426 /* Solitaire_main.m */,
+				1B5A943B295500270040A426 /* Solitaire.entitlements */,
+				1B5A9432295500260040A426 /* Solitaire.h */,
+				1B5A9434295500260040A426 /* Solitaire.iconheader */,
+				1B5A9435295500260040A426 /* Solitaire.m */,
+				1B5A9431295500260040A426 /* SolitaireMore.m */,
+				1B5A941C295500250040A426 /* TODO */,
+				1B5A9438295500260040A426 /* Trumpet.snd */,
+				1BC8A998294BC3A4003E5C63 /* Solitaire.entitlements */,
+			);
+			path = Solitaire;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		1BC8A989294BC39C003E5C63 /* Solitaire */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1BC8A99B294BC3A4003E5C63 /* Build configuration list for PBXNativeTarget "Solitaire" */;
+			buildPhases = (
+				1BC8A986294BC39C003E5C63 /* Sources */,
+				1BC8A987294BC39C003E5C63 /* Frameworks */,
+				1BC8A988294BC39C003E5C63 /* Resources */,
+				1BEF108829560AFB00602E18 /* Embed Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Solitaire;
+			productName = Solitaire;
+			productReference = 1BC8A98A294BC39C003E5C63 /* Solitaire.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		1BC8A982294BC39C003E5C63 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastUpgradeCheck = 1240;
+				TargetAttributes = {
+					1BC8A989294BC39C003E5C63 = {
+						CreatedOnToolsVersion = 12.4;
+					};
+				};
+			};
+			buildConfigurationList = 1BC8A985294BC39C003E5C63 /* Build configuration list for PBXProject "Solitaire" */;
+			compatibilityVersion = "Xcode 9.3";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+				English,
+			);
+			mainGroup = 1BC8A981294BC39C003E5C63;
+			productRefGroup = 1BC8A98B294BC39C003E5C63 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				1BC8A989294BC39C003E5C63 /* Solitaire */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		1BC8A988294BC39C003E5C63 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1B6EECB6295F5E5800EACAEB /* Klondike.bundle in Resources */,
+				1B5A944A295500270040A426 /* Info.xib in Resources */,
+				1B5A944C295500270040A426 /* Solitaire.xib in Resources */,
+				1B5A9458295500270040A426 /* Localizable.strings in Resources */,
+				1B5A944B295500270040A426 /* Preferences.xib in Resources */,
+				1B5A945A295500270040A426 /* Settings.tiff in Resources */,
+				1B5A9454295500270040A426 /* Solitaire.iconheader in Resources */,
+				1B5A9459295500270040A426 /* h.template in Resources */,
+				1B5A9446295500270040A426 /* TODO in Resources */,
+				1B5A9448295500270040A426 /* Winner.xib in Resources */,
+				1B5A944E295500270040A426 /* Info.tiff in Resources */,
+				1B5A94192954FFF70040A426 /* Author.tiff in Resources */,
+				1B5A9457295500270040A426 /* Trumpet.snd in Resources */,
+				1B5A9445295500270040A426 /* m.template in Resources */,
+				1B5A9447295500270040A426 /* SolitairePanels.xib in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		1BC8A986294BC39C003E5C63 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1B5A9456295500270040A426 /* GameModuleAdditions.m in Sources */,
+				1B5A944D295500270040A426 /* Preferences.m in Sources */,
+				1B5A9452295500270040A426 /* ModuleList.m in Sources */,
+				1B5A9455295500270040A426 /* Solitaire.m in Sources */,
+				1B5A944F295500270040A426 /* Solitaire_main.m in Sources */,
+				1B5A9451295500270040A426 /* InfoView.m in Sources */,
+				1B5A9453295500270040A426 /* SolitaireMore.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		1B5A941E295500260040A426 /* SolitairePanels.xib */ = {
+			isa = PBXVariantGroup;
+			children = (
+				1B5A941F295500260040A426 /* English */,
+			);
+			name = SolitairePanels.xib;
+			sourceTree = "<group>";
+		};
+		1B5A9420295500260040A426 /* Winner.xib */ = {
+			isa = PBXVariantGroup;
+			children = (
+				1B5A9421295500260040A426 /* English */,
+			);
+			name = Winner.xib;
+			sourceTree = "<group>";
+		};
+		1B5A9424295500260040A426 /* Info.xib */ = {
+			isa = PBXVariantGroup;
+			children = (
+				1B5A9425295500260040A426 /* English */,
+			);
+			name = Info.xib;
+			sourceTree = "<group>";
+		};
+		1B5A9426295500260040A426 /* Preferences.xib */ = {
+			isa = PBXVariantGroup;
+			children = (
+				1B5A9427295500260040A426 /* English */,
+			);
+			name = Preferences.xib;
+			sourceTree = "<group>";
+		};
+		1B5A9428295500260040A426 /* Solitaire.xib */ = {
+			isa = PBXVariantGroup;
+			children = (
+				1B5A9429295500260040A426 /* English */,
+			);
+			name = Solitaire.xib;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		1BC8A999294BC3A4003E5C63 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = NO;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 10.9;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		1BC8A99A294BC3A4003E5C63 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = NO;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 10.9;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		1BC8A99C294BC3A4003E5C63 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Solitaire/Solitaire.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				DEVELOPMENT_TEAM = PMMV672KXP;
+				ENABLE_HARDENED_RUNTIME = YES;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(PROJECT_DIR)",
+				);
+				"FRAMEWORK_SEARCH_PATHS[arch=*]" = /Users/adamchall/Development/Solitaire/SolitaireKit/Build/Products/Debug;
+				INFOPLIST_FILE = Solitaire/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = org.nextstep-solitaire.Solitaire;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Debug;
+		};
+		1BC8A99D294BC3A4003E5C63 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Solitaire/Solitaire.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				DEVELOPMENT_TEAM = PMMV672KXP;
+				ENABLE_HARDENED_RUNTIME = YES;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(PROJECT_DIR)",
+				);
+				INFOPLIST_FILE = Solitaire/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = org.nextstep-solitaire.Solitaire;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		1BC8A985294BC39C003E5C63 /* Build configuration list for PBXProject "Solitaire" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1BC8A999294BC3A4003E5C63 /* Debug */,
+				1BC8A99A294BC3A4003E5C63 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		1BC8A99B294BC3A4003E5C63 /* Build configuration list for PBXNativeTarget "Solitaire" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1BC8A99C294BC3A4003E5C63 /* Debug */,
+				1BC8A99D294BC3A4003E5C63 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 1BC8A982294BC39C003E5C63 /* Project object */;
+}

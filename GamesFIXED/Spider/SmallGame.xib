@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.Cocoa.XIB" version="3.0" toolsVersion="17701" targetRuntime="MacOSX.Cocoa" propertyAccessControl="none" useAutolayout="YES">
+    <dependencies>
+        <deployment version="1070" identifier="macosx"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.CocoaPlugin" version="17701"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <customObject id="-2" userLabel="File's Owner" customClass="Spider">
+            <connections>
+                <outlet property="drawPileView" destination="23" id="50"/>
+                <outlet property="gamePileView1" destination="14" id="60"/>
+                <outlet property="gamePileView10" destination="19" id="70"/>
+                <outlet property="gamePileView2" destination="17" id="62"/>
+                <outlet property="gamePileView3" destination="16" id="63"/>
+                <outlet property="gamePileView4" destination="24" id="64"/>
+                <outlet property="gamePileView5" destination="6" id="65"/>
+                <outlet property="gamePileView6" destination="4" id="66"/>
+                <outlet property="gamePileView7" destination="3" id="67"/>
+                <outlet property="gamePileView8" destination="20" id="68"/>
+                <outlet property="gamePileView9" destination="13" id="69"/>
+                <outlet property="gameWindow" destination="15" id="59"/>
+                <outlet property="suitPileView1" destination="12" id="51"/>
+                <outlet property="suitPileView2" destination="8" id="52"/>
+                <outlet property="suitPileView3" destination="9" id="53"/>
+                <outlet property="suitPileView4" destination="11" id="54"/>
+                <outlet property="suitPileView5" destination="25" id="55"/>
+                <outlet property="suitPileView6" destination="22" id="56"/>
+                <outlet property="suitPileView7" destination="7" id="57"/>
+                <outlet property="suitPileView8" destination="2" id="58"/>
+            </connections>
+        </customObject>
+        <customObject id="-1" userLabel="First Responder" customClass="FirstResponder"/>
+        <customObject id="-3" userLabel="Application"/>
+        <window title="Spider" allowsToolTipsWhenApplicationIsInactive="NO" autorecalculatesKeyViewLoop="NO" visibleAtLaunch="NO" animationBehavior="default" id="15" userLabel="Window">
+            <windowStyleMask key="styleMask" titled="YES" closable="YES" miniaturizable="YES" resizable="YES"/>
+            <windowPositionMask key="initialPositionMask" leftStrut="YES" rightStrut="YES" topStrut="YES" bottomStrut="YES"/>
+            <rect key="contentRect" x="666" y="248" width="836" height="688"/>
+            <rect key="screenRect" x="0.0" y="0.0" width="2560" height="1417"/>
+            <value key="minSize" type="size" width="838" height="690"/>
+            <view key="contentView" id="10">
+                <rect key="frame" x="0.0" y="0.0" width="836" height="688"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <customView fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="24" customClass="CardPileView">
+                        <rect key="frame" x="253" y="0.0" width="80" height="544"/>
+                        <autoresizingMask key="autoresizingMask" flexibleMinX="YES" flexibleMaxX="YES" heightSizable="YES"/>
+                    </customView>
+                    <customView fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="16" customClass="CardPileView">
+                        <rect key="frame" x="170" y="0.0" width="80" height="544"/>
+                        <autoresizingMask key="autoresizingMask" flexibleMinX="YES" flexibleMaxX="YES" heightSizable="YES"/>
+                    </customView>
+                    <customView fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="17" customClass="CardPileView">
+                        <rect key="frame" x="87" y="0.0" width="80" height="544"/>
+                        <autoresizingMask key="autoresizingMask" flexibleMinX="YES" flexibleMaxX="YES" heightSizable="YES"/>
+                    </customView>
+                    <customView fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="14" customClass="CardPileView">
+                        <rect key="frame" x="4" y="0.0" width="80" height="544"/>
+                        <autoresizingMask key="autoresizingMask" flexibleMinX="YES" flexibleMaxX="YES" heightSizable="YES"/>
+                    </customView>
+                    <customView fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="6" customClass="CardPileView">
+                        <rect key="frame" x="336" y="0.0" width="80" height="544"/>
+                        <autoresizingMask key="autoresizingMask" flexibleMinX="YES" flexibleMaxX="YES" heightSizable="YES"/>
+                    </customView>
+                    <customView fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="3" customClass="CardPileView">
+                        <rect key="frame" x="502" y="0.0" width="80" height="544"/>
+                        <autoresizingMask key="autoresizingMask" flexibleMinX="YES" flexibleMaxX="YES" heightSizable="YES"/>
+                    </customView>
+                    <customView fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="4" customClass="CardPileView">
+                        <rect key="frame" x="419" y="0.0" width="80" height="544"/>
+                        <autoresizingMask key="autoresizingMask" flexibleMinX="YES" flexibleMaxX="YES" heightSizable="YES"/>
+                    </customView>
+                    <customView fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="20" customClass="CardPileView">
+                        <rect key="frame" x="585" y="0.0" width="80" height="544"/>
+                        <autoresizingMask key="autoresizingMask" flexibleMinX="YES" flexibleMaxX="YES" heightSizable="YES"/>
+                    </customView>
+                    <customView fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="23" customClass="CardPileView">
+                        <rect key="frame" x="4" y="546" width="96" height="138"/>
+                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                    </customView>
+                    <customView fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="11" customClass="CardPileView">
+                        <rect key="frame" x="419" y="556" width="80" height="128"/>
+                        <autoresizingMask key="autoresizingMask" flexibleMinX="YES" flexibleMinY="YES"/>
+                    </customView>
+                    <customView fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="9" customClass="CardPileView">
+                        <rect key="frame" x="336" y="556" width="80" height="128"/>
+                        <autoresizingMask key="autoresizingMask" flexibleMinX="YES" flexibleMinY="YES"/>
+                    </customView>
+                    <customView fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="8" customClass="CardPileView">
+                        <rect key="frame" x="253" y="556" width="80" height="128"/>
+                        <autoresizingMask key="autoresizingMask" flexibleMinX="YES" flexibleMinY="YES"/>
+                    </customView>
+                    <customView fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="12" customClass="CardPileView">
+                        <rect key="frame" x="170" y="556" width="80" height="128"/>
+                        <autoresizingMask key="autoresizingMask" flexibleMinX="YES" flexibleMinY="YES"/>
+                    </customView>
+                    <customView fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="25" customClass="CardPileView">
+                        <rect key="frame" x="502" y="556" width="80" height="128"/>
+                        <autoresizingMask key="autoresizingMask" flexibleMinX="YES" flexibleMinY="YES"/>
+                    </customView>
+                    <customView fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="22" customClass="CardPileView">
+                        <rect key="frame" x="585" y="556" width="80" height="128"/>
+                        <autoresizingMask key="autoresizingMask" flexibleMinX="YES" flexibleMinY="YES"/>
+                    </customView>
+                    <customView fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="19" customClass="CardPileView">
+                        <rect key="frame" x="751" y="0.0" width="80" height="544"/>
+                        <autoresizingMask key="autoresizingMask" flexibleMinX="YES" flexibleMaxX="YES" heightSizable="YES"/>
+                    </customView>
+                    <customView fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="13" customClass="CardPileView">
+                        <rect key="frame" x="668" y="0.0" width="80" height="544"/>
+                        <autoresizingMask key="autoresizingMask" flexibleMinX="YES" flexibleMaxX="YES" heightSizable="YES"/>
+                    </customView>
+                    <customView fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="7" customClass="CardPileView">
+                        <rect key="frame" x="668" y="556" width="80" height="128"/>
+                        <autoresizingMask key="autoresizingMask" flexibleMinX="YES" flexibleMinY="YES"/>
+                    </customView>
+                    <customView fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="2" customClass="CardPileView">
+                        <rect key="frame" x="751" y="556" width="80" height="128"/>
+                        <autoresizingMask key="autoresizingMask" flexibleMinX="YES" flexibleMinY="YES"/>
+                    </customView>
+                    <matrix verticalHuggingPriority="750" fixedFrame="YES" mode="highlight" allowsEmptySelection="NO" autosizesCells="NO" translatesAutoresizingMaskIntoConstraints="NO" id="5">
+                        <rect key="frame" x="108" y="593" width="52" height="46"/>
+                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                        <color key="backgroundColor" white="1" alpha="1" colorSpace="calibratedWhite"/>
+                        <size key="cellSize" width="52" height="21"/>
+                        <size key="intercellSpacing" width="4" height="4"/>
+                        <buttonCell key="prototype" type="push" title="New" bezelStyle="rounded" alignment="center" borderStyle="border" inset="2" id="74">
+                            <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                            <font key="font" size="12" name="Helvetica"/>
+                        </buttonCell>
+                        <cells>
+                            <column>
+                                <buttonCell type="push" title="New" bezelStyle="rounded" alignment="center" borderStyle="border" inset="2" id="21">
+                                    <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                    <font key="font" size="12" name="Helvetica"/>
+                                    <connections>
+                                        <action selector="startGame:" target="-2" id="72"/>
+                                    </connections>
+                                </buttonCell>
+                                <buttonCell type="push" title="Restart" bezelStyle="rounded" alignment="center" borderStyle="border" tag="1" inset="2" id="18">
+                                    <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                    <font key="font" size="12" name="Helvetica"/>
+                                    <connections>
+                                        <action selector="restartGame:" target="-2" id="71"/>
+                                    </connections>
+                                </buttonCell>
+                            </column>
+                        </cells>
+                    </matrix>
+                </subviews>
+            </view>
+            <connections>
+                <outlet property="delegate" destination="-2" id="26"/>
+            </connections>
+            <point key="canvasLocation" x="-180" y="122"/>
+        </window>
+    </objects>
+</document>

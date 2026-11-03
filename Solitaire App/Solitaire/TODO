@@ -1,0 +1,27 @@
+- Clean up all the id types.
+- Clean up the source code quite a bit more. The tabbing is messed up. 
+- See if you can save color objects to the defaults database.
+- Add undo.
+- Remove any float gray ivars (CardPileView has one for backgroundGray).
+- The localized stuff probably doesn't work at all.
+
+these have been fixed (dd - 10 april 1998):
+
+CardPile.m - changed 2 occurences of indexOfObject: to indexOfObjectIdenticalTo:, expanded removeCard: to remove only the identical card, not all equivalent cards.
+
+spider - small card nib, hooked up new game and restart buttons.
+
+klondike - honour cards to deal selection
+
+tenpile - remove s from scheckForWin: (!)
+
+solitaire - moved settings panel and inspector to SolitairePanels.nib
+
+solitaire - added Solitaire-windows nib, with a more-or-less Windows-like menu
+
+added FreezeL.  in the same way that "FreezeL" sounds a bit like "FreeCell", so FreezeL plays a bit like FreeCell. (in other words, i couldn't be arsed to get it exactly the same).
+
+
+things i didn't do, but think need looking at:
+
+the dragging in cardpileview is decidedly dodgy.  at the very least i think the actual work should be done in performDrag rather than in prepareForDrag, that may eliminate the need for all the kluges?

@@ -1,0 +1,887 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 50;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		1B30CEFA295618E800707D91 /* SolitaireKit.h in Headers */ = {isa = PBXBuildFile; fileRef = 1B30CEF8295618E800707D91 /* SolitaireKit.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		1B30CF0B2956191A00707D91 /* GamePref.h in Headers */ = {isa = PBXBuildFile; fileRef = 1B30CF012956191900707D91 /* GamePref.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		1B30CF0C2956191A00707D91 /* Import Log.rtf in Resources */ = {isa = PBXBuildFile; fileRef = 1B30CF022956191900707D91 /* Import Log.rtf */; };
+		1B30CF0D2956191A00707D91 /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = 1B30CF032956191900707D91 /* Localizable.strings */; };
+		1B30CF0E2956191A00707D91 /* h.template in Resources */ = {isa = PBXBuildFile; fileRef = 1B30CF042956191A00707D91 /* h.template */; };
+		1B30CF0F2956191A00707D91 /* m.template in Resources */ = {isa = PBXBuildFile; fileRef = 1B30CF052956191A00707D91 /* m.template */; };
+		1B30CF102956191A00707D91 /* externs.h in Headers */ = {isa = PBXBuildFile; fileRef = 1B30CF062956191A00707D91 /* externs.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		1B30CF112956191A00707D91 /* GameModule.h in Headers */ = {isa = PBXBuildFile; fileRef = 1B30CF072956191A00707D91 /* GameModule.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		1B30CF122956191A00707D91 /* GamePref.m in Sources */ = {isa = PBXBuildFile; fileRef = 1B30CF082956191A00707D91 /* GamePref.m */; };
+		1B30CF132956191A00707D91 /* localstrings.h in Headers */ = {isa = PBXBuildFile; fileRef = 1B30CF092956191A00707D91 /* localstrings.h */; };
+		1B30CF142956191A00707D91 /* GameModule.m in Sources */ = {isa = PBXBuildFile; fileRef = 1B30CF0A2956191A00707D91 /* GameModule.m */; };
+		1B30CF512956193700707D91 /* TradBack.tiff in Resources */ = {isa = PBXBuildFile; fileRef = 1B30CF172956193700707D91 /* TradBack.tiff */; };
+		1B30CF522956193700707D91 /* sQueenHearts.tiff in Resources */ = {isa = PBXBuildFile; fileRef = 1B30CF182956193700707D91 /* sQueenHearts.tiff */; };
+		1B30CF532956193700707D91 /* sShip.tiff in Resources */ = {isa = PBXBuildFile; fileRef = 1B30CF192956193700707D91 /* sShip.tiff */; };
+		1B30CF542956193700707D91 /* sQueenSpades.tiff in Resources */ = {isa = PBXBuildFile; fileRef = 1B30CF1A2956193700707D91 /* sQueenSpades.tiff */; };
+		1B30CF552956193700707D91 /* CardPileView.h in Headers */ = {isa = PBXBuildFile; fileRef = 1B30CF1B2956193700707D91 /* CardPileView.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		1B30CF562956193700707D91 /* sQueenDiamonds.tiff in Resources */ = {isa = PBXBuildFile; fileRef = 1B30CF1C2956193700707D91 /* sQueenDiamonds.tiff */; };
+		1B30CF572956193700707D91 /* QueenDiamonds.tiff in Resources */ = {isa = PBXBuildFile; fileRef = 1B30CF1D2956193700707D91 /* QueenDiamonds.tiff */; };
+		1B30CF582956193700707D91 /* QueenSpades.tiff in Resources */ = {isa = PBXBuildFile; fileRef = 1B30CF1E2956193700707D91 /* QueenSpades.tiff */; };
+		1B30CF592956193700707D91 /* JackHearts.tiff in Resources */ = {isa = PBXBuildFile; fileRef = 1B30CF1F2956193700707D91 /* JackHearts.tiff */; };
+		1B30CF5A2956193700707D91 /* QueenHearts.tiff in Resources */ = {isa = PBXBuildFile; fileRef = 1B30CF202956193700707D91 /* QueenHearts.tiff */; };
+		1B30CF5B2956193700707D91 /* JackSpades.tiff in Resources */ = {isa = PBXBuildFile; fileRef = 1B30CF212956193700707D91 /* JackSpades.tiff */; };
+		1B30CF5C2956193700707D91 /* Card.h in Headers */ = {isa = PBXBuildFile; fileRef = 1B30CF222956193700707D91 /* Card.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		1B30CF5D2956193700707D91 /* sBack.tiff in Resources */ = {isa = PBXBuildFile; fileRef = 1B30CF232956193700707D91 /* sBack.tiff */; };
+		1B30CF5E2956193700707D91 /* sJackClubs.tiff in Resources */ = {isa = PBXBuildFile; fileRef = 1B30CF242956193700707D91 /* sJackClubs.tiff */; };
+		1B30CF5F2956193700707D91 /* CardPile.m in Sources */ = {isa = PBXBuildFile; fileRef = 1B30CF252956193700707D91 /* CardPile.m */; };
+		1B30CF602956193700707D91 /* sJackDiamonds.tiff in Resources */ = {isa = PBXBuildFile; fileRef = 1B30CF262956193700707D91 /* sJackDiamonds.tiff */; };
+		1B30CF612956193700707D91 /* ReleaseNotes.rtf in Resources */ = {isa = PBXBuildFile; fileRef = 1B30CF272956193700707D91 /* ReleaseNotes.rtf */; };
+		1B30CF622956193700707D91 /* JackDiamonds.tiff in Resources */ = {isa = PBXBuildFile; fileRef = 1B30CF282956193700707D91 /* JackDiamonds.tiff */; };
+		1B30CF632956193700707D91 /* sCard.tiff in Resources */ = {isa = PBXBuildFile; fileRef = 1B30CF292956193700707D91 /* sCard.tiff */; };
+		1B30CF642956193700707D91 /* sKingDiamonds.tiff in Resources */ = {isa = PBXBuildFile; fileRef = 1B30CF2A2956193700707D91 /* sKingDiamonds.tiff */; };
+		1B30CF652956193700707D91 /* KingDiamonds.tiff in Resources */ = {isa = PBXBuildFile; fileRef = 1B30CF2B2956193700707D91 /* KingDiamonds.tiff */; };
+		1B30CF662956193700707D91 /* sSymbols.tiff in Resources */ = {isa = PBXBuildFile; fileRef = 1B30CF2C2956193700707D91 /* sSymbols.tiff */; };
+		1B30CF672956193700707D91 /* QueenClubs.tiff in Resources */ = {isa = PBXBuildFile; fileRef = 1B30CF2D2956193700707D91 /* QueenClubs.tiff */; };
+		1B30CF682956193700707D91 /* SmallCard.m in Sources */ = {isa = PBXBuildFile; fileRef = 1B30CF2E2956193700707D91 /* SmallCard.m */; };
+		1B30CF692956193700707D91 /* KingSpades.tiff in Resources */ = {isa = PBXBuildFile; fileRef = 1B30CF2F2956193700707D91 /* KingSpades.tiff */; };
+		1B30CF6A2956193700707D91 /* KingHearts.tiff in Resources */ = {isa = PBXBuildFile; fileRef = 1B30CF302956193700707D91 /* KingHearts.tiff */; };
+		1B30CF6B2956193700707D91 /* JackClubs.tiff in Resources */ = {isa = PBXBuildFile; fileRef = 1B30CF312956193700707D91 /* JackClubs.tiff */; };
+		1B30CF6C2956193700707D91 /* NSPasteboard-CardSet.h in Headers */ = {isa = PBXBuildFile; fileRef = 1B30CF322956193700707D91 /* NSPasteboard-CardSet.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		1B30CF6D2956193700707D91 /* sJackSpades.tiff in Resources */ = {isa = PBXBuildFile; fileRef = 1B30CF332956193700707D91 /* sJackSpades.tiff */; };
+		1B30CF6E2956193700707D91 /* CardSet.h in Headers */ = {isa = PBXBuildFile; fileRef = 1B30CF342956193700707D91 /* CardSet.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		1B30CF6F2956193700707D91 /* sTradBack.tiff in Resources */ = {isa = PBXBuildFile; fileRef = 1B30CF352956193700707D91 /* sTradBack.tiff */; };
+		1B30CF702956193700707D91 /* sJackHearts.tiff in Resources */ = {isa = PBXBuildFile; fileRef = 1B30CF362956193700707D91 /* sJackHearts.tiff */; };
+		1B30CF712956193700707D91 /* Symbols.tiff in Resources */ = {isa = PBXBuildFile; fileRef = 1B30CF372956193700707D91 /* Symbols.tiff */; };
+		1B30CF722956193700707D91 /* CardPile.h in Headers */ = {isa = PBXBuildFile; fileRef = 1B30CF382956193700707D91 /* CardPile.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		1B30CF732956193700707D91 /* Card.m in Sources */ = {isa = PBXBuildFile; fileRef = 1B30CF392956193700707D91 /* Card.m */; };
+		1B30CF742956193700707D91 /* KingClubs.tiff in Resources */ = {isa = PBXBuildFile; fileRef = 1B30CF3A2956193700707D91 /* KingClubs.tiff */; };
+		1B30CF752956193700707D91 /* CardPileView.m in Sources */ = {isa = PBXBuildFile; fileRef = 1B30CF3B2956193700707D91 /* CardPileView.m */; };
+		1B30CF762956193700707D91 /* Ship.tiff in Resources */ = {isa = PBXBuildFile; fileRef = 1B30CF3C2956193700707D91 /* Ship.tiff */; };
+		1B30CF772956193700707D91 /* sKingHearts.tiff in Resources */ = {isa = PBXBuildFile; fileRef = 1B30CF3D2956193700707D91 /* sKingHearts.tiff */; };
+		1B30CF782956193700707D91 /* sAceOfSpades.tiff in Resources */ = {isa = PBXBuildFile; fileRef = 1B30CF3E2956193700707D91 /* sAceOfSpades.tiff */; };
+		1B30CF792956193700707D91 /* sKingSpades.tiff in Resources */ = {isa = PBXBuildFile; fileRef = 1B30CF3F2956193700707D91 /* sKingSpades.tiff */; };
+		1B30CF7A2956193700707D91 /* AceOfSpades.tiff in Resources */ = {isa = PBXBuildFile; fileRef = 1B30CF402956193700707D91 /* AceOfSpades.tiff */; };
+		1B30CF7B2956193700707D91 /* NSPasteboard-CardSet.m in Sources */ = {isa = PBXBuildFile; fileRef = 1B30CF412956193700707D91 /* NSPasteboard-CardSet.m */; };
+		1B30CF7C2956193700707D91 /* card-defs.h in Headers */ = {isa = PBXBuildFile; fileRef = 1B30CF422956193700707D91 /* card-defs.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		1B30CF7D2956193700707D91 /* Back.tiff in Resources */ = {isa = PBXBuildFile; fileRef = 1B30CF432956193700707D91 /* Back.tiff */; };
+		1B30CF7E2956193700707D91 /* sQueenClubs.tiff in Resources */ = {isa = PBXBuildFile; fileRef = 1B30CF442956193700707D91 /* sQueenClubs.tiff */; };
+		1B30CF7F2956193700707D91 /* sKingClubs.tiff in Resources */ = {isa = PBXBuildFile; fileRef = 1B30CF452956193700707D91 /* sKingClubs.tiff */; };
+		1B30CF802956193700707D91 /* SmallCard.h in Headers */ = {isa = PBXBuildFile; fileRef = 1B30CF462956193700707D91 /* SmallCard.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		1B30CF812956193700707D91 /* Card.tiff in Resources */ = {isa = PBXBuildFile; fileRef = 1B30CF472956193700707D91 /* Card.tiff */; };
+		1B30CF822956193700707D91 /* Change.m in Sources */ = {isa = PBXBuildFile; fileRef = 1B30CF492956193700707D91 /* Change.m */; };
+		1B30CF832956193700707D91 /* ChangeManager.h in Headers */ = {isa = PBXBuildFile; fileRef = 1B30CF4A2956193700707D91 /* ChangeManager.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		1B30CF842956193700707D91 /* MultipleChange.h in Headers */ = {isa = PBXBuildFile; fileRef = 1B30CF4B2956193700707D91 /* MultipleChange.h */; };
+		1B30CF852956193700707D91 /* Change.h in Headers */ = {isa = PBXBuildFile; fileRef = 1B30CF4C2956193700707D91 /* Change.h */; };
+		1B30CF862956193700707D91 /* ChangeManager.m in Sources */ = {isa = PBXBuildFile; fileRef = 1B30CF4D2956193700707D91 /* ChangeManager.m */; };
+		1B30CF872956193700707D91 /* MultipleChange.m in Sources */ = {isa = PBXBuildFile; fileRef = 1B30CF4E2956193700707D91 /* MultipleChange.m */; };
+		1B30CF882956193700707D91 /* LocalizableStringsForUndo.h in Headers */ = {isa = PBXBuildFile; fileRef = 1B30CF4F2956193700707D91 /* LocalizableStringsForUndo.h */; };
+		1B30CF892956193700707D91 /* undochange.h in Headers */ = {isa = PBXBuildFile; fileRef = 1B30CF502956193700707D91 /* undochange.h */; };
+		1B30CFCC2956197A00707D91 /* PPObjCUtilities.m in Sources */ = {isa = PBXBuildFile; fileRef = 1B30CF8C2956197A00707D91 /* PPObjCUtilities.m */; };
+		1B30CFCD2956197A00707D91 /* PPSRGBUtilities.h in Headers */ = {isa = PBXBuildFile; fileRef = 1B30CF8D2956197A00707D91 /* PPSRGBUtilities.h */; };
+		1B30CFCE2956197A00707D91 /* NSObject_PPUtilities_MethodSwizzling.m in Sources */ = {isa = PBXBuildFile; fileRef = 1B30CF8E2956197A00707D91 /* NSObject_PPUtilities_MethodSwizzling.m */; };
+		1B30CFCF2956197A00707D91 /* PPAppBootUtilities.m in Sources */ = {isa = PBXBuildFile; fileRef = 1B30CF8F2956197A00707D91 /* PPAppBootUtilities.m */; };
+		1B30CFD02956197A00707D91 /* NSObject_PPUtilities.m in Sources */ = {isa = PBXBuildFile; fileRef = 1B30CF902956197A00707D91 /* NSObject_PPUtilities.m */; };
+		1B30CFD12956197A00707D91 /* PPObjCUtilities.h in Headers */ = {isa = PBXBuildFile; fileRef = 1B30CF912956197A00707D91 /* PPObjCUtilities.h */; };
+		1B30CFD22956197A00707D91 /* PPSRGBUtilities.m in Sources */ = {isa = PBXBuildFile; fileRef = 1B30CF922956197A00707D91 /* PPSRGBUtilities.m */; };
+		1B30CFD32956197A00707D91 /* NSObject_PPUtilities.h in Headers */ = {isa = PBXBuildFile; fileRef = 1B30CF932956197A00707D91 /* NSObject_PPUtilities.h */; };
+		1B30CFD42956197A00707D91 /* PPAppBootUtilities.h in Headers */ = {isa = PBXBuildFile; fileRef = 1B30CF942956197A00707D91 /* PPAppBootUtilities.h */; };
+		1B30CFD52956197A00707D91 /* RDECocoaGlue_NXGeometry.h in Headers */ = {isa = PBXBuildFile; fileRef = 1B30CF962956197A00707D91 /* RDECocoaGlue_NXGeometry.h */; };
+		1B30CFD62956197A00707D91 /* RDECocoaGlue_NXAlertPanel.h in Headers */ = {isa = PBXBuildFile; fileRef = 1B30CF972956197A00707D91 /* RDECocoaGlue_NXAlertPanel.h */; };
+		1B30CFD72956197A00707D91 /* RDECocoaGlue_Text.h in Headers */ = {isa = PBXBuildFile; fileRef = 1B30CF982956197A00707D91 /* RDECocoaGlue_Text.h */; };
+		1B30CFD82956197A00707D91 /* RDECocoaGlue_Form.h in Headers */ = {isa = PBXBuildFile; fileRef = 1B30CF992956197A00707D91 /* RDECocoaGlue_Form.h */; };
+		1B30CFD92956197A00707D91 /* RDECocoaGlue_Menu.m in Sources */ = {isa = PBXBuildFile; fileRef = 1B30CF9A2956197A00707D91 /* RDECocoaGlue_Menu.m */; };
+		1B30CFDA2956197A00707D91 /* RDECocoaGlue_Storage.h in Headers */ = {isa = PBXBuildFile; fileRef = 1B30CF9B2956197A00707D91 /* RDECocoaGlue_Storage.h */; };
+		1B30CFDB2956197A00707D91 /* RDECocoaGlue_NXStream.m in Sources */ = {isa = PBXBuildFile; fileRef = 1B30CF9C2956197A00707D91 /* RDECocoaGlue_NXStream.m */; };
+		1B30CFDC2956197A00707D91 /* RDECocoaGlue_NXGraphics.h in Headers */ = {isa = PBXBuildFile; fileRef = 1B30CF9D2956197A00707D91 /* RDECocoaGlue_NXGraphics.h */; };
+		1B30CFDD2956197A00707D91 /* RDECocoaGlue_List.m in Sources */ = {isa = PBXBuildFile; fileRef = 1B30CF9E2956197A00707D91 /* RDECocoaGlue_List.m */; };
+		1B30CFDE2956197A00707D91 /* RDECocoaGlue_Sound.m in Sources */ = {isa = PBXBuildFile; fileRef = 1B30CF9F2956197A00707D91 /* RDECocoaGlue_Sound.m */; };
+		1B30CFDF2956197A00707D91 /* RDECocoaGlue_Matrix.h in Headers */ = {isa = PBXBuildFile; fileRef = 1B30CFA02956197A00707D91 /* RDECocoaGlue_Matrix.h */; };
+		1B30CFE02956197A00707D91 /* RDECocoaGlue_NXDefaults.h in Headers */ = {isa = PBXBuildFile; fileRef = 1B30CFA12956197A00707D91 /* RDECocoaGlue_NXDefaults.h */; };
+		1B30CFE12956197A00707D91 /* RDECocoaGlue_DisplayPostScript.m in Sources */ = {isa = PBXBuildFile; fileRef = 1B30CFA22956197A00707D91 /* RDECocoaGlue_DisplayPostScript.m */; };
+		1B30CFE22956197A00707D91 /* RDECocoaGlue_Window.h in Headers */ = {isa = PBXBuildFile; fileRef = 1B30CFA32956197A00707D91 /* RDECocoaGlue_Window.h */; };
+		1B30CFE32956197A00707D91 /* RDECocoaGlue_PanelUtilities.h in Headers */ = {isa = PBXBuildFile; fileRef = 1B30CFA42956197A00707D91 /* RDECocoaGlue_PanelUtilities.h */; };
+		1B30CFE42956197A00707D91 /* RDECocoaGlue_Classnames.h in Headers */ = {isa = PBXBuildFile; fileRef = 1B30CFA52956197A00707D91 /* RDECocoaGlue_Classnames.h */; };
+		1B30CFE52956197A00707D91 /* RDECocoaGlue_PopUpList.m in Sources */ = {isa = PBXBuildFile; fileRef = 1B30CFA62956197A00707D91 /* RDECocoaGlue_PopUpList.m */; };
+		1B30CFE62956197A00707D91 /* RDECocoaGlue_OpenPanel.h in Headers */ = {isa = PBXBuildFile; fileRef = 1B30CFA72956197A00707D91 /* RDECocoaGlue_OpenPanel.h */; };
+		1B30CFE72956197A00707D91 /* RDECocoaGlue_View.h in Headers */ = {isa = PBXBuildFile; fileRef = 1B30CFA82956197A00707D91 /* RDECocoaGlue_View.h */; };
+		1B30CFE82956197A00707D91 /* RDECocoaGlue_ScrollView.h in Headers */ = {isa = PBXBuildFile; fileRef = 1B30CFA92956197A00707D91 /* RDECocoaGlue_ScrollView.h */; };
+		1B30CFE92956197A00707D91 /* RDECocoaGlue_Constants.h in Headers */ = {isa = PBXBuildFile; fileRef = 1B30CFAA2956197A00707D91 /* RDECocoaGlue_Constants.h */; };
+		1B30CFEA2956197A00707D91 /* RDECocoaGlue_StringUtilities.m in Sources */ = {isa = PBXBuildFile; fileRef = 1B30CFAB2956197A00707D91 /* RDECocoaGlue_StringUtilities.m */; };
+		1B30CFEB2956197A00707D91 /* RDECocoaGlue_NXImage.h in Headers */ = {isa = PBXBuildFile; fileRef = 1B30CFAC2956197A00707D91 /* RDECocoaGlue_NXImage.h */; };
+		1B30CFEC2956197A00707D91 /* RDECocoaGlue_Functions.h in Headers */ = {isa = PBXBuildFile; fileRef = 1B30CFAD2956197A00707D91 /* RDECocoaGlue_Functions.h */; };
+		1B30CFED2956197A00707D91 /* RDECocoaGlue_Application.m in Sources */ = {isa = PBXBuildFile; fileRef = 1B30CFAE2956197A00707D91 /* RDECocoaGlue_Application.m */; };
+		1B30CFEE2956197A00707D91 /* RDECocoaGlue_NXBitmapImageRep.m in Sources */ = {isa = PBXBuildFile; fileRef = 1B30CFAF2956197A00707D91 /* RDECocoaGlue_NXBitmapImageRep.m */; };
+		1B30CFEF2956197A00707D91 /* RDECocoaGlue_NXColor.m in Sources */ = {isa = PBXBuildFile; fileRef = 1B30CFB02956197A00707D91 /* RDECocoaGlue_NXColor.m */; };
+		1B30CFF02956197A00707D91 /* RDECocoaGlue_Object.m in Sources */ = {isa = PBXBuildFile; fileRef = 1B30CFB12956197A00707D91 /* RDECocoaGlue_Object.m */; };
+		1B30CFF12956197A00707D91 /* RDECocoaGlue_Menu.h in Headers */ = {isa = PBXBuildFile; fileRef = 1B30CFB22956197A00707D91 /* RDECocoaGlue_Menu.h */; };
+		1B30CFF22956197A00707D91 /* RDECocoaGlue_Form.m in Sources */ = {isa = PBXBuildFile; fileRef = 1B30CFB32956197A00707D91 /* RDECocoaGlue_Form.m */; };
+		1B30CFF32956197A00707D91 /* RDECocoaGlue_NXAlertPanel.m in Sources */ = {isa = PBXBuildFile; fileRef = 1B30CFB42956197A00707D91 /* RDECocoaGlue_NXAlertPanel.m */; };
+		1B30CFF42956197A00707D91 /* RDECocoaGlue_Text.m in Sources */ = {isa = PBXBuildFile; fileRef = 1B30CFB52956197A00707D91 /* RDECocoaGlue_Text.m */; };
+		1B30CFF52956197A00707D91 /* RDECocoaGlue_DisplayPostScript.h in Headers */ = {isa = PBXBuildFile; fileRef = 1B30CFB62956197A00707D91 /* RDECocoaGlue_DisplayPostScript.h */; };
+		1B30CFF62956197A00707D91 /* RDECocoaGlue_NXDefaults.m in Sources */ = {isa = PBXBuildFile; fileRef = 1B30CFB72956197A00707D91 /* RDECocoaGlue_NXDefaults.m */; };
+		1B30CFF72956197A00707D91 /* RDECocoaGlue_Window.m in Sources */ = {isa = PBXBuildFile; fileRef = 1B30CFB82956197A00707D91 /* RDECocoaGlue_Window.m */; };
+		1B30CFF82956197A00707D91 /* RDECocoaGlue_Sound.h in Headers */ = {isa = PBXBuildFile; fileRef = 1B30CFB92956197A00707D91 /* RDECocoaGlue_Sound.h */; };
+		1B30CFF92956197A00707D91 /* RDECocoaGlue_Matrix.m in Sources */ = {isa = PBXBuildFile; fileRef = 1B30CFBA2956197A00707D91 /* RDECocoaGlue_Matrix.m */; };
+		1B30CFFA2956197A00707D91 /* RDECocoaGlue_List.h in Headers */ = {isa = PBXBuildFile; fileRef = 1B30CFBB2956197A00707D91 /* RDECocoaGlue_List.h */; };
+		1B30CFFB2956197A00707D91 /* RDECocoaGlue.h in Headers */ = {isa = PBXBuildFile; fileRef = 1B30CFBC2956197A00707D91 /* RDECocoaGlue.h */; };
+		1B30CFFC2956197A00707D91 /* RDECocoaGlue_NXStream.h in Headers */ = {isa = PBXBuildFile; fileRef = 1B30CFBD2956197A00707D91 /* RDECocoaGlue_NXStream.h */; };
+		1B30CFFD2956197A00707D91 /* RDECocoaGlue_NXGraphics.m in Sources */ = {isa = PBXBuildFile; fileRef = 1B30CFBE2956197A00707D91 /* RDECocoaGlue_NXGraphics.m */; };
+		1B30CFFE2956197A00707D91 /* RDECocoaGlue_Storage.m in Sources */ = {isa = PBXBuildFile; fileRef = 1B30CFBF2956197A00707D91 /* RDECocoaGlue_Storage.m */; };
+		1B30CFFF2956197A00707D91 /* RDECocoaGlue_ScrollView.m in Sources */ = {isa = PBXBuildFile; fileRef = 1B30CFC02956197A00707D91 /* RDECocoaGlue_ScrollView.m */; };
+		1B30D0002956197A00707D91 /* RDECocoaGlue_PopUpList.h in Headers */ = {isa = PBXBuildFile; fileRef = 1B30CFC12956197A00707D91 /* RDECocoaGlue_PopUpList.h */; };
+		1B30D0012956197A00707D91 /* RDECocoaGlue_View.m in Sources */ = {isa = PBXBuildFile; fileRef = 1B30CFC22956197A00707D91 /* RDECocoaGlue_View.m */; };
+		1B30D0022956197A00707D91 /* RDECocoaGlue_OpenPanel.m in Sources */ = {isa = PBXBuildFile; fileRef = 1B30CFC32956197A00707D91 /* RDECocoaGlue_OpenPanel.m */; };
+		1B30D0032956197A00707D91 /* RDECocoaGlue_PanelUtilities.m in Sources */ = {isa = PBXBuildFile; fileRef = 1B30CFC42956197A00707D91 /* RDECocoaGlue_PanelUtilities.m */; };
+		1B30D0042956197A00707D91 /* RDECocoaGlue_NXColor.h in Headers */ = {isa = PBXBuildFile; fileRef = 1B30CFC52956197A00707D91 /* RDECocoaGlue_NXColor.h */; };
+		1B30D0052956197A00707D91 /* RDECocoaGlue_Object.h in Headers */ = {isa = PBXBuildFile; fileRef = 1B30CFC62956197A00707D91 /* RDECocoaGlue_Object.h */; };
+		1B30D0062956197A00707D91 /* RDECocoaGlue_NXBitmapImageRep.h in Headers */ = {isa = PBXBuildFile; fileRef = 1B30CFC72956197A00707D91 /* RDECocoaGlue_NXBitmapImageRep.h */; };
+		1B30D0072956197A00707D91 /* RDECocoaGlue_Application.h in Headers */ = {isa = PBXBuildFile; fileRef = 1B30CFC82956197A00707D91 /* RDECocoaGlue_Application.h */; };
+		1B30D0082956197A00707D91 /* RDECocoaGlue_NXImage.m in Sources */ = {isa = PBXBuildFile; fileRef = 1B30CFC92956197A00707D91 /* RDECocoaGlue_NXImage.m */; };
+		1B30D0092956197A00707D91 /* RDECocoaGlue_StringUtilities.h in Headers */ = {isa = PBXBuildFile; fileRef = 1B30CFCA2956197A00707D91 /* RDECocoaGlue_StringUtilities.h */; };
+		1B30D00A2956197A00707D91 /* RDECocoaGlue_Macros.h in Headers */ = {isa = PBXBuildFile; fileRef = 1B30CFCB2956197A00707D91 /* RDECocoaGlue_Macros.h */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		1B30CEF5295618E800707D91 /* SolitaireKit.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = SolitaireKit.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		1B30CEF8295618E800707D91 /* SolitaireKit.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = SolitaireKit.h; sourceTree = "<group>"; };
+		1B30CEF9295618E800707D91 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		1B30CF012956191900707D91 /* GamePref.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = GamePref.h; sourceTree = "<group>"; };
+		1B30CF022956191900707D91 /* Import Log.rtf */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.rtf; path = "Import Log.rtf"; sourceTree = "<group>"; };
+		1B30CF032956191900707D91 /* Localizable.strings */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.strings; path = Localizable.strings; sourceTree = "<group>"; };
+		1B30CF042956191A00707D91 /* h.template */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = h.template; sourceTree = "<group>"; };
+		1B30CF052956191A00707D91 /* m.template */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = m.template; sourceTree = "<group>"; };
+		1B30CF062956191A00707D91 /* externs.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = externs.h; sourceTree = "<group>"; };
+		1B30CF072956191A00707D91 /* GameModule.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = GameModule.h; sourceTree = "<group>"; };
+		1B30CF082956191A00707D91 /* GamePref.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = GamePref.m; sourceTree = "<group>"; };
+		1B30CF092956191A00707D91 /* localstrings.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = localstrings.h; sourceTree = "<group>"; };
+		1B30CF0A2956191A00707D91 /* GameModule.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = GameModule.m; sourceTree = "<group>"; };
+		1B30CF172956193700707D91 /* TradBack.tiff */ = {isa = PBXFileReference; lastKnownFileType = image.tiff; path = TradBack.tiff; sourceTree = "<group>"; };
+		1B30CF182956193700707D91 /* sQueenHearts.tiff */ = {isa = PBXFileReference; lastKnownFileType = image.tiff; path = sQueenHearts.tiff; sourceTree = "<group>"; };
+		1B30CF192956193700707D91 /* sShip.tiff */ = {isa = PBXFileReference; lastKnownFileType = image.tiff; path = sShip.tiff; sourceTree = "<group>"; };
+		1B30CF1A2956193700707D91 /* sQueenSpades.tiff */ = {isa = PBXFileReference; lastKnownFileType = image.tiff; path = sQueenSpades.tiff; sourceTree = "<group>"; };
+		1B30CF1B2956193700707D91 /* CardPileView.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = CardPileView.h; sourceTree = "<group>"; };
+		1B30CF1C2956193700707D91 /* sQueenDiamonds.tiff */ = {isa = PBXFileReference; lastKnownFileType = image.tiff; path = sQueenDiamonds.tiff; sourceTree = "<group>"; };
+		1B30CF1D2956193700707D91 /* QueenDiamonds.tiff */ = {isa = PBXFileReference; lastKnownFileType = image.tiff; path = QueenDiamonds.tiff; sourceTree = "<group>"; };
+		1B30CF1E2956193700707D91 /* QueenSpades.tiff */ = {isa = PBXFileReference; lastKnownFileType = image.tiff; path = QueenSpades.tiff; sourceTree = "<group>"; };
+		1B30CF1F2956193700707D91 /* JackHearts.tiff */ = {isa = PBXFileReference; lastKnownFileType = image.tiff; path = JackHearts.tiff; sourceTree = "<group>"; };
+		1B30CF202956193700707D91 /* QueenHearts.tiff */ = {isa = PBXFileReference; lastKnownFileType = image.tiff; path = QueenHearts.tiff; sourceTree = "<group>"; };
+		1B30CF212956193700707D91 /* JackSpades.tiff */ = {isa = PBXFileReference; lastKnownFileType = image.tiff; path = JackSpades.tiff; sourceTree = "<group>"; };
+		1B30CF222956193700707D91 /* Card.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = Card.h; sourceTree = "<group>"; };
+		1B30CF232956193700707D91 /* sBack.tiff */ = {isa = PBXFileReference; lastKnownFileType = image.tiff; path = sBack.tiff; sourceTree = "<group>"; };
+		1B30CF242956193700707D91 /* sJackClubs.tiff */ = {isa = PBXFileReference; lastKnownFileType = image.tiff; path = sJackClubs.tiff; sourceTree = "<group>"; };
+		1B30CF252956193700707D91 /* CardPile.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = CardPile.m; sourceTree = "<group>"; };
+		1B30CF262956193700707D91 /* sJackDiamonds.tiff */ = {isa = PBXFileReference; lastKnownFileType = image.tiff; path = sJackDiamonds.tiff; sourceTree = "<group>"; };
+		1B30CF272956193700707D91 /* ReleaseNotes.rtf */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.rtf; path = ReleaseNotes.rtf; sourceTree = "<group>"; };
+		1B30CF282956193700707D91 /* JackDiamonds.tiff */ = {isa = PBXFileReference; lastKnownFileType = image.tiff; path = JackDiamonds.tiff; sourceTree = "<group>"; };
+		1B30CF292956193700707D91 /* sCard.tiff */ = {isa = PBXFileReference; lastKnownFileType = image.tiff; path = sCard.tiff; sourceTree = "<group>"; };
+		1B30CF2A2956193700707D91 /* sKingDiamonds.tiff */ = {isa = PBXFileReference; lastKnownFileType = image.tiff; path = sKingDiamonds.tiff; sourceTree = "<group>"; };
+		1B30CF2B2956193700707D91 /* KingDiamonds.tiff */ = {isa = PBXFileReference; lastKnownFileType = image.tiff; path = KingDiamonds.tiff; sourceTree = "<group>"; };
+		1B30CF2C2956193700707D91 /* sSymbols.tiff */ = {isa = PBXFileReference; lastKnownFileType = image.tiff; path = sSymbols.tiff; sourceTree = "<group>"; };
+		1B30CF2D2956193700707D91 /* QueenClubs.tiff */ = {isa = PBXFileReference; lastKnownFileType = image.tiff; path = QueenClubs.tiff; sourceTree = "<group>"; };
+		1B30CF2E2956193700707D91 /* SmallCard.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = SmallCard.m; sourceTree = "<group>"; };
+		1B30CF2F2956193700707D91 /* KingSpades.tiff */ = {isa = PBXFileReference; lastKnownFileType = image.tiff; path = KingSpades.tiff; sourceTree = "<group>"; };
+		1B30CF302956193700707D91 /* KingHearts.tiff */ = {isa = PBXFileReference; lastKnownFileType = image.tiff; path = KingHearts.tiff; sourceTree = "<group>"; };
+		1B30CF312956193700707D91 /* JackClubs.tiff */ = {isa = PBXFileReference; lastKnownFileType = image.tiff; path = JackClubs.tiff; sourceTree = "<group>"; };
+		1B30CF322956193700707D91 /* NSPasteboard-CardSet.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = "NSPasteboard-CardSet.h"; sourceTree = "<group>"; };
+		1B30CF332956193700707D91 /* sJackSpades.tiff */ = {isa = PBXFileReference; lastKnownFileType = image.tiff; path = sJackSpades.tiff; sourceTree = "<group>"; };
+		1B30CF342956193700707D91 /* CardSet.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = CardSet.h; sourceTree = "<group>"; };
+		1B30CF352956193700707D91 /* sTradBack.tiff */ = {isa = PBXFileReference; lastKnownFileType = image.tiff; path = sTradBack.tiff; sourceTree = "<group>"; };
+		1B30CF362956193700707D91 /* sJackHearts.tiff */ = {isa = PBXFileReference; lastKnownFileType = image.tiff; path = sJackHearts.tiff; sourceTree = "<group>"; };
+		1B30CF372956193700707D91 /* Symbols.tiff */ = {isa = PBXFileReference; lastKnownFileType = image.tiff; path = Symbols.tiff; sourceTree = "<group>"; };
+		1B30CF382956193700707D91 /* CardPile.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = CardPile.h; sourceTree = "<group>"; };
+		1B30CF392956193700707D91 /* Card.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = Card.m; sourceTree = "<group>"; };
+		1B30CF3A2956193700707D91 /* KingClubs.tiff */ = {isa = PBXFileReference; lastKnownFileType = image.tiff; path = KingClubs.tiff; sourceTree = "<group>"; };
+		1B30CF3B2956193700707D91 /* CardPileView.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = CardPileView.m; sourceTree = "<group>"; };
+		1B30CF3C2956193700707D91 /* Ship.tiff */ = {isa = PBXFileReference; lastKnownFileType = image.tiff; path = Ship.tiff; sourceTree = "<group>"; };
+		1B30CF3D2956193700707D91 /* sKingHearts.tiff */ = {isa = PBXFileReference; lastKnownFileType = image.tiff; path = sKingHearts.tiff; sourceTree = "<group>"; };
+		1B30CF3E2956193700707D91 /* sAceOfSpades.tiff */ = {isa = PBXFileReference; lastKnownFileType = image.tiff; path = sAceOfSpades.tiff; sourceTree = "<group>"; };
+		1B30CF3F2956193700707D91 /* sKingSpades.tiff */ = {isa = PBXFileReference; lastKnownFileType = image.tiff; path = sKingSpades.tiff; sourceTree = "<group>"; };
+		1B30CF402956193700707D91 /* AceOfSpades.tiff */ = {isa = PBXFileReference; lastKnownFileType = image.tiff; path = AceOfSpades.tiff; sourceTree = "<group>"; };
+		1B30CF412956193700707D91 /* NSPasteboard-CardSet.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = "NSPasteboard-CardSet.m"; sourceTree = "<group>"; };
+		1B30CF422956193700707D91 /* card-defs.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = "card-defs.h"; sourceTree = "<group>"; };
+		1B30CF432956193700707D91 /* Back.tiff */ = {isa = PBXFileReference; lastKnownFileType = image.tiff; path = Back.tiff; sourceTree = "<group>"; };
+		1B30CF442956193700707D91 /* sQueenClubs.tiff */ = {isa = PBXFileReference; lastKnownFileType = image.tiff; path = sQueenClubs.tiff; sourceTree = "<group>"; };
+		1B30CF452956193700707D91 /* sKingClubs.tiff */ = {isa = PBXFileReference; lastKnownFileType = image.tiff; path = sKingClubs.tiff; sourceTree = "<group>"; };
+		1B30CF462956193700707D91 /* SmallCard.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = SmallCard.h; sourceTree = "<group>"; };
+		1B30CF472956193700707D91 /* Card.tiff */ = {isa = PBXFileReference; lastKnownFileType = image.tiff; path = Card.tiff; sourceTree = "<group>"; };
+		1B30CF492956193700707D91 /* Change.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = Change.m; sourceTree = "<group>"; };
+		1B30CF4A2956193700707D91 /* ChangeManager.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ChangeManager.h; sourceTree = "<group>"; };
+		1B30CF4B2956193700707D91 /* MultipleChange.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = MultipleChange.h; sourceTree = "<group>"; };
+		1B30CF4C2956193700707D91 /* Change.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = Change.h; sourceTree = "<group>"; };
+		1B30CF4D2956193700707D91 /* ChangeManager.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = ChangeManager.m; sourceTree = "<group>"; };
+		1B30CF4E2956193700707D91 /* MultipleChange.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = MultipleChange.m; sourceTree = "<group>"; };
+		1B30CF4F2956193700707D91 /* LocalizableStringsForUndo.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = LocalizableStringsForUndo.h; sourceTree = "<group>"; };
+		1B30CF502956193700707D91 /* undochange.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = undochange.h; sourceTree = "<group>"; };
+		1B30CF8C2956197A00707D91 /* PPObjCUtilities.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = PPObjCUtilities.m; sourceTree = "<group>"; };
+		1B30CF8D2956197A00707D91 /* PPSRGBUtilities.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = PPSRGBUtilities.h; sourceTree = "<group>"; };
+		1B30CF8E2956197A00707D91 /* NSObject_PPUtilities_MethodSwizzling.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = NSObject_PPUtilities_MethodSwizzling.m; sourceTree = "<group>"; };
+		1B30CF8F2956197A00707D91 /* PPAppBootUtilities.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = PPAppBootUtilities.m; sourceTree = "<group>"; };
+		1B30CF902956197A00707D91 /* NSObject_PPUtilities.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = NSObject_PPUtilities.m; sourceTree = "<group>"; };
+		1B30CF912956197A00707D91 /* PPObjCUtilities.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = PPObjCUtilities.h; sourceTree = "<group>"; };
+		1B30CF922956197A00707D91 /* PPSRGBUtilities.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = PPSRGBUtilities.m; sourceTree = "<group>"; };
+		1B30CF932956197A00707D91 /* NSObject_PPUtilities.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = NSObject_PPUtilities.h; sourceTree = "<group>"; };
+		1B30CF942956197A00707D91 /* PPAppBootUtilities.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = PPAppBootUtilities.h; sourceTree = "<group>"; };
+		1B30CF962956197A00707D91 /* RDECocoaGlue_NXGeometry.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = RDECocoaGlue_NXGeometry.h; sourceTree = "<group>"; };
+		1B30CF972956197A00707D91 /* RDECocoaGlue_NXAlertPanel.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = RDECocoaGlue_NXAlertPanel.h; sourceTree = "<group>"; };
+		1B30CF982956197A00707D91 /* RDECocoaGlue_Text.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = RDECocoaGlue_Text.h; sourceTree = "<group>"; };
+		1B30CF992956197A00707D91 /* RDECocoaGlue_Form.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = RDECocoaGlue_Form.h; sourceTree = "<group>"; };
+		1B30CF9A2956197A00707D91 /* RDECocoaGlue_Menu.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = RDECocoaGlue_Menu.m; sourceTree = "<group>"; };
+		1B30CF9B2956197A00707D91 /* RDECocoaGlue_Storage.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = RDECocoaGlue_Storage.h; sourceTree = "<group>"; };
+		1B30CF9C2956197A00707D91 /* RDECocoaGlue_NXStream.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = RDECocoaGlue_NXStream.m; sourceTree = "<group>"; };
+		1B30CF9D2956197A00707D91 /* RDECocoaGlue_NXGraphics.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = RDECocoaGlue_NXGraphics.h; sourceTree = "<group>"; };
+		1B30CF9E2956197A00707D91 /* RDECocoaGlue_List.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = RDECocoaGlue_List.m; sourceTree = "<group>"; };
+		1B30CF9F2956197A00707D91 /* RDECocoaGlue_Sound.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = RDECocoaGlue_Sound.m; sourceTree = "<group>"; };
+		1B30CFA02956197A00707D91 /* RDECocoaGlue_Matrix.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = RDECocoaGlue_Matrix.h; sourceTree = "<group>"; };
+		1B30CFA12956197A00707D91 /* RDECocoaGlue_NXDefaults.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = RDECocoaGlue_NXDefaults.h; sourceTree = "<group>"; };
+		1B30CFA22956197A00707D91 /* RDECocoaGlue_DisplayPostScript.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = RDECocoaGlue_DisplayPostScript.m; sourceTree = "<group>"; };
+		1B30CFA32956197A00707D91 /* RDECocoaGlue_Window.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = RDECocoaGlue_Window.h; sourceTree = "<group>"; };
+		1B30CFA42956197A00707D91 /* RDECocoaGlue_PanelUtilities.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = RDECocoaGlue_PanelUtilities.h; sourceTree = "<group>"; };
+		1B30CFA52956197A00707D91 /* RDECocoaGlue_Classnames.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = RDECocoaGlue_Classnames.h; sourceTree = "<group>"; };
+		1B30CFA62956197A00707D91 /* RDECocoaGlue_PopUpList.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = RDECocoaGlue_PopUpList.m; sourceTree = "<group>"; };
+		1B30CFA72956197A00707D91 /* RDECocoaGlue_OpenPanel.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = RDECocoaGlue_OpenPanel.h; sourceTree = "<group>"; };
+		1B30CFA82956197A00707D91 /* RDECocoaGlue_View.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = RDECocoaGlue_View.h; sourceTree = "<group>"; };
+		1B30CFA92956197A00707D91 /* RDECocoaGlue_ScrollView.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = RDECocoaGlue_ScrollView.h; sourceTree = "<group>"; };
+		1B30CFAA2956197A00707D91 /* RDECocoaGlue_Constants.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = RDECocoaGlue_Constants.h; sourceTree = "<group>"; };
+		1B30CFAB2956197A00707D91 /* RDECocoaGlue_StringUtilities.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = RDECocoaGlue_StringUtilities.m; sourceTree = "<group>"; };
+		1B30CFAC2956197A00707D91 /* RDECocoaGlue_NXImage.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = RDECocoaGlue_NXImage.h; sourceTree = "<group>"; };
+		1B30CFAD2956197A00707D91 /* RDECocoaGlue_Functions.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = RDECocoaGlue_Functions.h; sourceTree = "<group>"; };
+		1B30CFAE2956197A00707D91 /* RDECocoaGlue_Application.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = RDECocoaGlue_Application.m; sourceTree = "<group>"; };
+		1B30CFAF2956197A00707D91 /* RDECocoaGlue_NXBitmapImageRep.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = RDECocoaGlue_NXBitmapImageRep.m; sourceTree = "<group>"; };
+		1B30CFB02956197A00707D91 /* RDECocoaGlue_NXColor.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = RDECocoaGlue_NXColor.m; sourceTree = "<group>"; };
+		1B30CFB12956197A00707D91 /* RDECocoaGlue_Object.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = RDECocoaGlue_Object.m; sourceTree = "<group>"; };
+		1B30CFB22956197A00707D91 /* RDECocoaGlue_Menu.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = RDECocoaGlue_Menu.h; sourceTree = "<group>"; };
+		1B30CFB32956197A00707D91 /* RDECocoaGlue_Form.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = RDECocoaGlue_Form.m; sourceTree = "<group>"; };
+		1B30CFB42956197A00707D91 /* RDECocoaGlue_NXAlertPanel.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = RDECocoaGlue_NXAlertPanel.m; sourceTree = "<group>"; };
+		1B30CFB52956197A00707D91 /* RDECocoaGlue_Text.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = RDECocoaGlue_Text.m; sourceTree = "<group>"; };
+		1B30CFB62956197A00707D91 /* RDECocoaGlue_DisplayPostScript.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = RDECocoaGlue_DisplayPostScript.h; sourceTree = "<group>"; };
+		1B30CFB72956197A00707D91 /* RDECocoaGlue_NXDefaults.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = RDECocoaGlue_NXDefaults.m; sourceTree = "<group>"; };
+		1B30CFB82956197A00707D91 /* RDECocoaGlue_Window.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = RDECocoaGlue_Window.m; sourceTree = "<group>"; };
+		1B30CFB92956197A00707D91 /* RDECocoaGlue_Sound.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = RDECocoaGlue_Sound.h; sourceTree = "<group>"; };
+		1B30CFBA2956197A00707D91 /* RDECocoaGlue_Matrix.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = RDECocoaGlue_Matrix.m; sourceTree = "<group>"; };
+		1B30CFBB2956197A00707D91 /* RDECocoaGlue_List.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = RDECocoaGlue_List.h; sourceTree = "<group>"; };
+		1B30CFBC2956197A00707D91 /* RDECocoaGlue.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = RDECocoaGlue.h; sourceTree = "<group>"; };
+		1B30CFBD2956197A00707D91 /* RDECocoaGlue_NXStream.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = RDECocoaGlue_NXStream.h; sourceTree = "<group>"; };
+		1B30CFBE2956197A00707D91 /* RDECocoaGlue_NXGraphics.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = RDECocoaGlue_NXGraphics.m; sourceTree = "<group>"; };
+		1B30CFBF2956197A00707D91 /* RDECocoaGlue_Storage.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = RDECocoaGlue_Storage.m; sourceTree = "<group>"; };
+		1B30CFC02956197A00707D91 /* RDECocoaGlue_ScrollView.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = RDECocoaGlue_ScrollView.m; sourceTree = "<group>"; };
+		1B30CFC12956197A00707D91 /* RDECocoaGlue_PopUpList.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = RDECocoaGlue_PopUpList.h; sourceTree = "<group>"; };
+		1B30CFC22956197A00707D91 /* RDECocoaGlue_View.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = RDECocoaGlue_View.m; sourceTree = "<group>"; };
+		1B30CFC32956197A00707D91 /* RDECocoaGlue_OpenPanel.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = RDECocoaGlue_OpenPanel.m; sourceTree = "<group>"; };
+		1B30CFC42956197A00707D91 /* RDECocoaGlue_PanelUtilities.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = RDECocoaGlue_PanelUtilities.m; sourceTree = "<group>"; };
+		1B30CFC52956197A00707D91 /* RDECocoaGlue_NXColor.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = RDECocoaGlue_NXColor.h; sourceTree = "<group>"; };
+		1B30CFC62956197A00707D91 /* RDECocoaGlue_Object.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = RDECocoaGlue_Object.h; sourceTree = "<group>"; };
+		1B30CFC72956197A00707D91 /* RDECocoaGlue_NXBitmapImageRep.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = RDECocoaGlue_NXBitmapImageRep.h; sourceTree = "<group>"; };
+		1B30CFC82956197A00707D91 /* RDECocoaGlue_Application.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = RDECocoaGlue_Application.h; sourceTree = "<group>"; };
+		1B30CFC92956197A00707D91 /* RDECocoaGlue_NXImage.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = RDECocoaGlue_NXImage.m; sourceTree = "<group>"; };
+		1B30CFCA2956197A00707D91 /* RDECocoaGlue_StringUtilities.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = RDECocoaGlue_StringUtilities.h; sourceTree = "<group>"; };
+		1B30CFCB2956197A00707D91 /* RDECocoaGlue_Macros.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = RDECocoaGlue_Macros.h; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		1B30CEF2295618E800707D91 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		1B30CEEB295618E800707D91 = {
+			isa = PBXGroup;
+			children = (
+				1B30CF952956197A00707D91 /* RDECocoaGlue */,
+				1B30CF8B2956197A00707D91 /* RDEUtilities */,
+				1B30CF162956193700707D91 /* CardSet.subproj */,
+				1B30CF482956193700707D91 /* undo.subproj */,
+				1B30CEF7295618E800707D91 /* SolitaireKit */,
+				1B30CEF6295618E800707D91 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		1B30CEF6295618E800707D91 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				1B30CEF5295618E800707D91 /* SolitaireKit.framework */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		1B30CEF7295618E800707D91 /* SolitaireKit */ = {
+			isa = PBXGroup;
+			children = (
+				1B30CF062956191A00707D91 /* externs.h */,
+				1B30CF072956191A00707D91 /* GameModule.h */,
+				1B30CF0A2956191A00707D91 /* GameModule.m */,
+				1B30CF012956191900707D91 /* GamePref.h */,
+				1B30CF082956191A00707D91 /* GamePref.m */,
+				1B30CF042956191A00707D91 /* h.template */,
+				1B30CF022956191900707D91 /* Import Log.rtf */,
+				1B30CF032956191900707D91 /* Localizable.strings */,
+				1B30CF092956191A00707D91 /* localstrings.h */,
+				1B30CF052956191A00707D91 /* m.template */,
+				1B30CEF8295618E800707D91 /* SolitaireKit.h */,
+				1B30CEF9295618E800707D91 /* Info.plist */,
+			);
+			path = SolitaireKit;
+			sourceTree = "<group>";
+		};
+		1B30CF162956193700707D91 /* CardSet.subproj */ = {
+			isa = PBXGroup;
+			children = (
+				1B30CF172956193700707D91 /* TradBack.tiff */,
+				1B30CF182956193700707D91 /* sQueenHearts.tiff */,
+				1B30CF192956193700707D91 /* sShip.tiff */,
+				1B30CF1A2956193700707D91 /* sQueenSpades.tiff */,
+				1B30CF1B2956193700707D91 /* CardPileView.h */,
+				1B30CF1C2956193700707D91 /* sQueenDiamonds.tiff */,
+				1B30CF1D2956193700707D91 /* QueenDiamonds.tiff */,
+				1B30CF1E2956193700707D91 /* QueenSpades.tiff */,
+				1B30CF1F2956193700707D91 /* JackHearts.tiff */,
+				1B30CF202956193700707D91 /* QueenHearts.tiff */,
+				1B30CF212956193700707D91 /* JackSpades.tiff */,
+				1B30CF222956193700707D91 /* Card.h */,
+				1B30CF232956193700707D91 /* sBack.tiff */,
+				1B30CF242956193700707D91 /* sJackClubs.tiff */,
+				1B30CF252956193700707D91 /* CardPile.m */,
+				1B30CF262956193700707D91 /* sJackDiamonds.tiff */,
+				1B30CF272956193700707D91 /* ReleaseNotes.rtf */,
+				1B30CF282956193700707D91 /* JackDiamonds.tiff */,
+				1B30CF292956193700707D91 /* sCard.tiff */,
+				1B30CF2A2956193700707D91 /* sKingDiamonds.tiff */,
+				1B30CF2B2956193700707D91 /* KingDiamonds.tiff */,
+				1B30CF2C2956193700707D91 /* sSymbols.tiff */,
+				1B30CF2D2956193700707D91 /* QueenClubs.tiff */,
+				1B30CF2E2956193700707D91 /* SmallCard.m */,
+				1B30CF2F2956193700707D91 /* KingSpades.tiff */,
+				1B30CF302956193700707D91 /* KingHearts.tiff */,
+				1B30CF312956193700707D91 /* JackClubs.tiff */,
+				1B30CF322956193700707D91 /* NSPasteboard-CardSet.h */,
+				1B30CF332956193700707D91 /* sJackSpades.tiff */,
+				1B30CF342956193700707D91 /* CardSet.h */,
+				1B30CF352956193700707D91 /* sTradBack.tiff */,
+				1B30CF362956193700707D91 /* sJackHearts.tiff */,
+				1B30CF372956193700707D91 /* Symbols.tiff */,
+				1B30CF382956193700707D91 /* CardPile.h */,
+				1B30CF392956193700707D91 /* Card.m */,
+				1B30CF3A2956193700707D91 /* KingClubs.tiff */,
+				1B30CF3B2956193700707D91 /* CardPileView.m */,
+				1B30CF3C2956193700707D91 /* Ship.tiff */,
+				1B30CF3D2956193700707D91 /* sKingHearts.tiff */,
+				1B30CF3E2956193700707D91 /* sAceOfSpades.tiff */,
+				1B30CF3F2956193700707D91 /* sKingSpades.tiff */,
+				1B30CF402956193700707D91 /* AceOfSpades.tiff */,
+				1B30CF412956193700707D91 /* NSPasteboard-CardSet.m */,
+				1B30CF422956193700707D91 /* card-defs.h */,
+				1B30CF432956193700707D91 /* Back.tiff */,
+				1B30CF442956193700707D91 /* sQueenClubs.tiff */,
+				1B30CF452956193700707D91 /* sKingClubs.tiff */,
+				1B30CF462956193700707D91 /* SmallCard.h */,
+				1B30CF472956193700707D91 /* Card.tiff */,
+			);
+			name = CardSet.subproj;
+			path = SolitaireKit/CardSet.subproj;
+			sourceTree = "<group>";
+		};
+		1B30CF482956193700707D91 /* undo.subproj */ = {
+			isa = PBXGroup;
+			children = (
+				1B30CF492956193700707D91 /* Change.m */,
+				1B30CF4A2956193700707D91 /* ChangeManager.h */,
+				1B30CF4B2956193700707D91 /* MultipleChange.h */,
+				1B30CF4C2956193700707D91 /* Change.h */,
+				1B30CF4D2956193700707D91 /* ChangeManager.m */,
+				1B30CF4E2956193700707D91 /* MultipleChange.m */,
+				1B30CF4F2956193700707D91 /* LocalizableStringsForUndo.h */,
+				1B30CF502956193700707D91 /* undochange.h */,
+			);
+			name = undo.subproj;
+			path = SolitaireKit/undo.subproj;
+			sourceTree = "<group>";
+		};
+		1B30CF8B2956197A00707D91 /* RDEUtilities */ = {
+			isa = PBXGroup;
+			children = (
+				1B30CF8C2956197A00707D91 /* PPObjCUtilities.m */,
+				1B30CF8D2956197A00707D91 /* PPSRGBUtilities.h */,
+				1B30CF8E2956197A00707D91 /* NSObject_PPUtilities_MethodSwizzling.m */,
+				1B30CF8F2956197A00707D91 /* PPAppBootUtilities.m */,
+				1B30CF902956197A00707D91 /* NSObject_PPUtilities.m */,
+				1B30CF912956197A00707D91 /* PPObjCUtilities.h */,
+				1B30CF922956197A00707D91 /* PPSRGBUtilities.m */,
+				1B30CF932956197A00707D91 /* NSObject_PPUtilities.h */,
+				1B30CF942956197A00707D91 /* PPAppBootUtilities.h */,
+			);
+			name = RDEUtilities;
+			path = ../RDEUtilities;
+			sourceTree = "<group>";
+		};
+		1B30CF952956197A00707D91 /* RDECocoaGlue */ = {
+			isa = PBXGroup;
+			children = (
+				1B30CF962956197A00707D91 /* RDECocoaGlue_NXGeometry.h */,
+				1B30CF972956197A00707D91 /* RDECocoaGlue_NXAlertPanel.h */,
+				1B30CF982956197A00707D91 /* RDECocoaGlue_Text.h */,
+				1B30CF992956197A00707D91 /* RDECocoaGlue_Form.h */,
+				1B30CF9A2956197A00707D91 /* RDECocoaGlue_Menu.m */,
+				1B30CF9B2956197A00707D91 /* RDECocoaGlue_Storage.h */,
+				1B30CF9C2956197A00707D91 /* RDECocoaGlue_NXStream.m */,
+				1B30CF9D2956197A00707D91 /* RDECocoaGlue_NXGraphics.h */,
+				1B30CF9E2956197A00707D91 /* RDECocoaGlue_List.m */,
+				1B30CF9F2956197A00707D91 /* RDECocoaGlue_Sound.m */,
+				1B30CFA02956197A00707D91 /* RDECocoaGlue_Matrix.h */,
+				1B30CFA12956197A00707D91 /* RDECocoaGlue_NXDefaults.h */,
+				1B30CFA22956197A00707D91 /* RDECocoaGlue_DisplayPostScript.m */,
+				1B30CFA32956197A00707D91 /* RDECocoaGlue_Window.h */,
+				1B30CFA42956197A00707D91 /* RDECocoaGlue_PanelUtilities.h */,
+				1B30CFA52956197A00707D91 /* RDECocoaGlue_Classnames.h */,
+				1B30CFA62956197A00707D91 /* RDECocoaGlue_PopUpList.m */,
+				1B30CFA72956197A00707D91 /* RDECocoaGlue_OpenPanel.h */,
+				1B30CFA82956197A00707D91 /* RDECocoaGlue_View.h */,
+				1B30CFA92956197A00707D91 /* RDECocoaGlue_ScrollView.h */,
+				1B30CFAA2956197A00707D91 /* RDECocoaGlue_Constants.h */,
+				1B30CFAB2956197A00707D91 /* RDECocoaGlue_StringUtilities.m */,
+				1B30CFAC2956197A00707D91 /* RDECocoaGlue_NXImage.h */,
+				1B30CFAD2956197A00707D91 /* RDECocoaGlue_Functions.h */,
+				1B30CFAE2956197A00707D91 /* RDECocoaGlue_Application.m */,
+				1B30CFAF2956197A00707D91 /* RDECocoaGlue_NXBitmapImageRep.m */,
+				1B30CFB02956197A00707D91 /* RDECocoaGlue_NXColor.m */,
+				1B30CFB12956197A00707D91 /* RDECocoaGlue_Object.m */,
+				1B30CFB22956197A00707D91 /* RDECocoaGlue_Menu.h */,
+				1B30CFB32956197A00707D91 /* RDECocoaGlue_Form.m */,
+				1B30CFB42956197A00707D91 /* RDECocoaGlue_NXAlertPanel.m */,
+				1B30CFB52956197A00707D91 /* RDECocoaGlue_Text.m */,
+				1B30CFB62956197A00707D91 /* RDECocoaGlue_DisplayPostScript.h */,
+				1B30CFB72956197A00707D91 /* RDECocoaGlue_NXDefaults.m */,
+				1B30CFB82956197A00707D91 /* RDECocoaGlue_Window.m */,
+				1B30CFB92956197A00707D91 /* RDECocoaGlue_Sound.h */,
+				1B30CFBA2956197A00707D91 /* RDECocoaGlue_Matrix.m */,
+				1B30CFBB2956197A00707D91 /* RDECocoaGlue_List.h */,
+				1B30CFBC2956197A00707D91 /* RDECocoaGlue.h */,
+				1B30CFBD2956197A00707D91 /* RDECocoaGlue_NXStream.h */,
+				1B30CFBE2956197A00707D91 /* RDECocoaGlue_NXGraphics.m */,
+				1B30CFBF2956197A00707D91 /* RDECocoaGlue_Storage.m */,
+				1B30CFC02956197A00707D91 /* RDECocoaGlue_ScrollView.m */,
+				1B30CFC12956197A00707D91 /* RDECocoaGlue_PopUpList.h */,
+				1B30CFC22956197A00707D91 /* RDECocoaGlue_View.m */,
+				1B30CFC32956197A00707D91 /* RDECocoaGlue_OpenPanel.m */,
+				1B30CFC42956197A00707D91 /* RDECocoaGlue_PanelUtilities.m */,
+				1B30CFC52956197A00707D91 /* RDECocoaGlue_NXColor.h */,
+				1B30CFC62956197A00707D91 /* RDECocoaGlue_Object.h */,
+				1B30CFC72956197A00707D91 /* RDECocoaGlue_NXBitmapImageRep.h */,
+				1B30CFC82956197A00707D91 /* RDECocoaGlue_Application.h */,
+				1B30CFC92956197A00707D91 /* RDECocoaGlue_NXImage.m */,
+				1B30CFCA2956197A00707D91 /* RDECocoaGlue_StringUtilities.h */,
+				1B30CFCB2956197A00707D91 /* RDECocoaGlue_Macros.h */,
+			);
+			name = RDECocoaGlue;
+			path = ../RDECocoaGlue;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXHeadersBuildPhase section */
+		1B30CEF0295618E800707D91 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1B30CEFA295618E800707D91 /* SolitaireKit.h in Headers */,
+				1B30CF722956193700707D91 /* CardPile.h in Headers */,
+				1B30CF112956191A00707D91 /* GameModule.h in Headers */,
+				1B30D0092956197A00707D91 /* RDECocoaGlue_StringUtilities.h in Headers */,
+				1B30CFEC2956197A00707D91 /* RDECocoaGlue_Functions.h in Headers */,
+				1B30CF7C2956193700707D91 /* card-defs.h in Headers */,
+				1B30CFD52956197A00707D91 /* RDECocoaGlue_NXGeometry.h in Headers */,
+				1B30CF0B2956191A00707D91 /* GamePref.h in Headers */,
+				1B30CF6C2956193700707D91 /* NSPasteboard-CardSet.h in Headers */,
+				1B30CF832956193700707D91 /* ChangeManager.h in Headers */,
+				1B30CF5C2956193700707D91 /* Card.h in Headers */,
+				1B30CF102956191A00707D91 /* externs.h in Headers */,
+				1B30CFE72956197A00707D91 /* RDECocoaGlue_View.h in Headers */,
+				1B30CF6E2956193700707D91 /* CardSet.h in Headers */,
+				1B30CFE42956197A00707D91 /* RDECocoaGlue_Classnames.h in Headers */,
+				1B30CF802956193700707D91 /* SmallCard.h in Headers */,
+				1B30CFF82956197A00707D91 /* RDECocoaGlue_Sound.h in Headers */,
+				1B30CFDC2956197A00707D91 /* RDECocoaGlue_NXGraphics.h in Headers */,
+				1B30D0052956197A00707D91 /* RDECocoaGlue_Object.h in Headers */,
+				1B30CF552956193700707D91 /* CardPileView.h in Headers */,
+				1B30CFDF2956197A00707D91 /* RDECocoaGlue_Matrix.h in Headers */,
+				1B30D00A2956197A00707D91 /* RDECocoaGlue_Macros.h in Headers */,
+				1B30CFE32956197A00707D91 /* RDECocoaGlue_PanelUtilities.h in Headers */,
+				1B30CFF12956197A00707D91 /* RDECocoaGlue_Menu.h in Headers */,
+				1B30CFD32956197A00707D91 /* NSObject_PPUtilities.h in Headers */,
+				1B30CFD72956197A00707D91 /* RDECocoaGlue_Text.h in Headers */,
+				1B30CFD42956197A00707D91 /* PPAppBootUtilities.h in Headers */,
+				1B30CFD82956197A00707D91 /* RDECocoaGlue_Form.h in Headers */,
+				1B30CF132956191A00707D91 /* localstrings.h in Headers */,
+				1B30CFEB2956197A00707D91 /* RDECocoaGlue_NXImage.h in Headers */,
+				1B30CFFC2956197A00707D91 /* RDECocoaGlue_NXStream.h in Headers */,
+				1B30CFCD2956197A00707D91 /* PPSRGBUtilities.h in Headers */,
+				1B30CFFB2956197A00707D91 /* RDECocoaGlue.h in Headers */,
+				1B30CF882956193700707D91 /* LocalizableStringsForUndo.h in Headers */,
+				1B30CFDA2956197A00707D91 /* RDECocoaGlue_Storage.h in Headers */,
+				1B30CFD62956197A00707D91 /* RDECocoaGlue_NXAlertPanel.h in Headers */,
+				1B30CFE62956197A00707D91 /* RDECocoaGlue_OpenPanel.h in Headers */,
+				1B30D0002956197A00707D91 /* RDECocoaGlue_PopUpList.h in Headers */,
+				1B30CFE82956197A00707D91 /* RDECocoaGlue_ScrollView.h in Headers */,
+				1B30CF852956193700707D91 /* Change.h in Headers */,
+				1B30D0042956197A00707D91 /* RDECocoaGlue_NXColor.h in Headers */,
+				1B30CFE22956197A00707D91 /* RDECocoaGlue_Window.h in Headers */,
+				1B30CFFA2956197A00707D91 /* RDECocoaGlue_List.h in Headers */,
+				1B30CFE92956197A00707D91 /* RDECocoaGlue_Constants.h in Headers */,
+				1B30CF842956193700707D91 /* MultipleChange.h in Headers */,
+				1B30CFE02956197A00707D91 /* RDECocoaGlue_NXDefaults.h in Headers */,
+				1B30CF892956193700707D91 /* undochange.h in Headers */,
+				1B30D0072956197A00707D91 /* RDECocoaGlue_Application.h in Headers */,
+				1B30CFF52956197A00707D91 /* RDECocoaGlue_DisplayPostScript.h in Headers */,
+				1B30D0062956197A00707D91 /* RDECocoaGlue_NXBitmapImageRep.h in Headers */,
+				1B30CFD12956197A00707D91 /* PPObjCUtilities.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXHeadersBuildPhase section */
+
+/* Begin PBXNativeTarget section */
+		1B30CEF4295618E800707D91 /* SolitaireKit */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1B30CEFD295618E800707D91 /* Build configuration list for PBXNativeTarget "SolitaireKit" */;
+			buildPhases = (
+				1B30CEF0295618E800707D91 /* Headers */,
+				1B30CEF1295618E800707D91 /* Sources */,
+				1B30CEF2295618E800707D91 /* Frameworks */,
+				1B30CEF3295618E800707D91 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = SolitaireKit;
+			productName = SolitaireKit;
+			productReference = 1B30CEF5295618E800707D91 /* SolitaireKit.framework */;
+			productType = "com.apple.product-type.framework";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		1B30CEEC295618E800707D91 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastUpgradeCheck = 1240;
+				TargetAttributes = {
+					1B30CEF4295618E800707D91 = {
+						CreatedOnToolsVersion = 12.4;
+					};
+				};
+			};
+			buildConfigurationList = 1B30CEEF295618E800707D91 /* Build configuration list for PBXProject "SolitaireKit" */;
+			compatibilityVersion = "Xcode 9.3";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 1B30CEEB295618E800707D91;
+			productRefGroup = 1B30CEF6295618E800707D91 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				1B30CEF4295618E800707D91 /* SolitaireKit */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		1B30CEF3295618E800707D91 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1B30CF522956193700707D91 /* sQueenHearts.tiff in Resources */,
+				1B30CF662956193700707D91 /* sSymbols.tiff in Resources */,
+				1B30CF542956193700707D91 /* sQueenSpades.tiff in Resources */,
+				1B30CF7F2956193700707D91 /* sKingClubs.tiff in Resources */,
+				1B30CF572956193700707D91 /* QueenDiamonds.tiff in Resources */,
+				1B30CF772956193700707D91 /* sKingHearts.tiff in Resources */,
+				1B30CF7A2956193700707D91 /* AceOfSpades.tiff in Resources */,
+				1B30CF0E2956191A00707D91 /* h.template in Resources */,
+				1B30CF6F2956193700707D91 /* sTradBack.tiff in Resources */,
+				1B30CF792956193700707D91 /* sKingSpades.tiff in Resources */,
+				1B30CF652956193700707D91 /* KingDiamonds.tiff in Resources */,
+				1B30CF742956193700707D91 /* KingClubs.tiff in Resources */,
+				1B30CF622956193700707D91 /* JackDiamonds.tiff in Resources */,
+				1B30CF5A2956193700707D91 /* QueenHearts.tiff in Resources */,
+				1B30CF632956193700707D91 /* sCard.tiff in Resources */,
+				1B30CF512956193700707D91 /* TradBack.tiff in Resources */,
+				1B30CF642956193700707D91 /* sKingDiamonds.tiff in Resources */,
+				1B30CF812956193700707D91 /* Card.tiff in Resources */,
+				1B30CF612956193700707D91 /* ReleaseNotes.rtf in Resources */,
+				1B30CF602956193700707D91 /* sJackDiamonds.tiff in Resources */,
+				1B30CF7E2956193700707D91 /* sQueenClubs.tiff in Resources */,
+				1B30CF692956193700707D91 /* KingSpades.tiff in Resources */,
+				1B30CF7D2956193700707D91 /* Back.tiff in Resources */,
+				1B30CF6A2956193700707D91 /* KingHearts.tiff in Resources */,
+				1B30CF672956193700707D91 /* QueenClubs.tiff in Resources */,
+				1B30CF712956193700707D91 /* Symbols.tiff in Resources */,
+				1B30CF0F2956191A00707D91 /* m.template in Resources */,
+				1B30CF762956193700707D91 /* Ship.tiff in Resources */,
+				1B30CF5D2956193700707D91 /* sBack.tiff in Resources */,
+				1B30CF592956193700707D91 /* JackHearts.tiff in Resources */,
+				1B30CF532956193700707D91 /* sShip.tiff in Resources */,
+				1B30CF0C2956191A00707D91 /* Import Log.rtf in Resources */,
+				1B30CF5E2956193700707D91 /* sJackClubs.tiff in Resources */,
+				1B30CF0D2956191A00707D91 /* Localizable.strings in Resources */,
+				1B30CF6B2956193700707D91 /* JackClubs.tiff in Resources */,
+				1B30CF782956193700707D91 /* sAceOfSpades.tiff in Resources */,
+				1B30CF562956193700707D91 /* sQueenDiamonds.tiff in Resources */,
+				1B30CF582956193700707D91 /* QueenSpades.tiff in Resources */,
+				1B30CF5B2956193700707D91 /* JackSpades.tiff in Resources */,
+				1B30CF702956193700707D91 /* sJackHearts.tiff in Resources */,
+				1B30CF6D2956193700707D91 /* sJackSpades.tiff in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		1B30CEF1295618E800707D91 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1B30CFD22956197A00707D91 /* PPSRGBUtilities.m in Sources */,
+				1B30CFD02956197A00707D91 /* NSObject_PPUtilities.m in Sources */,
+				1B30CFED2956197A00707D91 /* RDECocoaGlue_Application.m in Sources */,
+				1B30CF752956193700707D91 /* CardPileView.m in Sources */,
+				1B30CFF32956197A00707D91 /* RDECocoaGlue_NXAlertPanel.m in Sources */,
+				1B30CFE52956197A00707D91 /* RDECocoaGlue_PopUpList.m in Sources */,
+				1B30CFFF2956197A00707D91 /* RDECocoaGlue_ScrollView.m in Sources */,
+				1B30CF862956193700707D91 /* ChangeManager.m in Sources */,
+				1B30CF822956193700707D91 /* Change.m in Sources */,
+				1B30CFFE2956197A00707D91 /* RDECocoaGlue_Storage.m in Sources */,
+				1B30CFCC2956197A00707D91 /* PPObjCUtilities.m in Sources */,
+				1B30CF732956193700707D91 /* Card.m in Sources */,
+				1B30CF122956191A00707D91 /* GamePref.m in Sources */,
+				1B30D0012956197A00707D91 /* RDECocoaGlue_View.m in Sources */,
+				1B30CFE12956197A00707D91 /* RDECocoaGlue_DisplayPostScript.m in Sources */,
+				1B30CFF02956197A00707D91 /* RDECocoaGlue_Object.m in Sources */,
+				1B30CFEF2956197A00707D91 /* RDECocoaGlue_NXColor.m in Sources */,
+				1B30CFDD2956197A00707D91 /* RDECocoaGlue_List.m in Sources */,
+				1B30CFFD2956197A00707D91 /* RDECocoaGlue_NXGraphics.m in Sources */,
+				1B30CFF42956197A00707D91 /* RDECocoaGlue_Text.m in Sources */,
+				1B30CFDE2956197A00707D91 /* RDECocoaGlue_Sound.m in Sources */,
+				1B30CFF92956197A00707D91 /* RDECocoaGlue_Matrix.m in Sources */,
+				1B30CF682956193700707D91 /* SmallCard.m in Sources */,
+				1B30CFF62956197A00707D91 /* RDECocoaGlue_NXDefaults.m in Sources */,
+				1B30CFF72956197A00707D91 /* RDECocoaGlue_Window.m in Sources */,
+				1B30CF5F2956193700707D91 /* CardPile.m in Sources */,
+				1B30CFDB2956197A00707D91 /* RDECocoaGlue_NXStream.m in Sources */,
+				1B30CF142956191A00707D91 /* GameModule.m in Sources */,
+				1B30CFCE2956197A00707D91 /* NSObject_PPUtilities_MethodSwizzling.m in Sources */,
+				1B30CF7B2956193700707D91 /* NSPasteboard-CardSet.m in Sources */,
+				1B30D0032956197A00707D91 /* RDECocoaGlue_PanelUtilities.m in Sources */,
+				1B30CFEE2956197A00707D91 /* RDECocoaGlue_NXBitmapImageRep.m in Sources */,
+				1B30CFEA2956197A00707D91 /* RDECocoaGlue_StringUtilities.m in Sources */,
+				1B30CF872956193700707D91 /* MultipleChange.m in Sources */,
+				1B30CFCF2956197A00707D91 /* PPAppBootUtilities.m in Sources */,
+				1B30CFD92956197A00707D91 /* RDECocoaGlue_Menu.m in Sources */,
+				1B30CFF22956197A00707D91 /* RDECocoaGlue_Form.m in Sources */,
+				1B30D0022956197A00707D91 /* RDECocoaGlue_OpenPanel.m in Sources */,
+				1B30D0082956197A00707D91 /* RDECocoaGlue_NXImage.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		1B30CEFB295618E800707D91 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = "$(ARCHS_STANDARD)";
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = NO;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 10.15;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = NO;
+				SDKROOT = macosx;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		1B30CEFC295618E800707D91 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = "$(ARCHS_STANDARD)";
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = NO;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 10.15;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = NO;
+				SDKROOT = macosx;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		1B30CEFE295618E800707D91 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				DEFINES_MODULE = YES;
+				DEVELOPMENT_TEAM = PMMV672KXP;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				INFOPLIST_FILE = SolitaireKit/Info.plist;
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/Frameworks",
+				);
+				ONLY_ACTIVE_ARCH = NO;
+				PRODUCT_BUNDLE_IDENTIFIER = org.nextstep-solitaire.SolitaireKit;
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SKIP_INSTALL = YES;
+			};
+			name = Debug;
+		};
+		1B30CEFF295618E800707D91 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				DEFINES_MODULE = YES;
+				DEVELOPMENT_TEAM = PMMV672KXP;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				INFOPLIST_FILE = SolitaireKit/Info.plist;
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/Frameworks",
+				);
+				ONLY_ACTIVE_ARCH = NO;
+				PRODUCT_BUNDLE_IDENTIFIER = org.nextstep-solitaire.SolitaireKit;
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SKIP_INSTALL = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		1B30CEEF295618E800707D91 /* Build configuration list for PBXProject "SolitaireKit" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1B30CEFB295618E800707D91 /* Debug */,
+				1B30CEFC295618E800707D91 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		1B30CEFD295618E800707D91 /* Build configuration list for PBXNativeTarget "SolitaireKit" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1B30CEFE295618E800707D91 /* Debug */,
+				1B30CEFF295618E800707D91 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 1B30CEEC295618E800707D91 /* Project object */;
+}

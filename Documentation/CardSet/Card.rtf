@@ -1,0 +1,675 @@
+{\rtf0\ansi\paperw16228 \paperh18648 \margl-907 \margr0 \margt0 \margb0
+{\fonttbl\f0\fswiss Helvetica;\f1\froman Times;\f2\fmodern Courier;\f3\ftech Symbol;}
+{\stylesheet{\s0 \li2116 \fi0 \ri1007 \ql \tx2494 \tx2872 \tx3250   Body;}{\s1 \li2493 \fi0 \ri1007 \ql \tx2872 \tx3250 \tx3642   BodyIndented;}{\s2 \li2493 \fi-376 \ri1007 \ql \tx2494 \tx2872 \tx3250   BulletLong;}{\s3 \li2494 \fi-378 \ri1007 \ql   BulletShort;}{\s4 \li4888 \fi-2771 \ri1007 \ql \tx4888   CategoryOf;}{\s5 \li2116 \fi0 \ri1007 \ql   ClassName;}{\s6 \li2494 \fi0 \ri1007 \ql   CodeExamp;}{\s7 \li2872 \fi0 \ri1007 \ql   CodeExamp2;}{\s8 \li2116 \fi0 \ri1007 \ql   CodeExampNoInd;}{\s9 \li4888 \fi-2771 \ri1007 \ql \tx4888   ConformsTo;}{\s10 \li4888 \fi-2771 \ri1007 \ql   DeclaredIn;}{\s11 \li6148 \fi-4031 \ri1007 \ql \tx6148 \tx9676 \tx10180   FirstVar/TypeLine1;}{\s12 \li0 \fi0 \ri0 \ql \tx-25 \tx8290 \tx9172   Footer;}{\s13 \li1360 \fi0 \ri1007 \ql   Heading;}{\s14 \li4888 \fi-2771 \ri1007 \ql \tx4888   ImplementedBy;}{\s15 \li2116 \fi0 \ri1007 \ql   Important;}{\s16 \li4888 \fi-2771 \ri1007 \ql \tx4888   Incorporates;}{\s17 \li4888 \fi-2771 \ri1007 \ql   InheritsFrom;}{\s18 \li2116 \fi0 \ri1007 \ql \tx2872   InstanceVar;}{\s19 \li2493 \fi-376 \ri1007 \ql   Method;}{\s20 \li3249 \fi-756 \ri1007 \ql   MethodDesc;}{\s21 \li2493 \fi-376 \ri1007 \ql   MethodFirst;}{\s22 \li2116 \fi0 \ri1007 \ql   Note;}{\s23 \li2493 \fi-376 \ri1007 \ql \tx2494 \tx2872 \tx3250   Num1Long;}{\s24 \li2494 \fi-378 \ri1007 \ql   Num1Short;}{\s25 \li2493 \fi-376 \ri1007 \ql   NumLong;}{\s26 \li2494 \fi-378 \ri1007 \ql   NumShort;}{\s27 \li2116 \fi0 \ri1007 \ql   SeeAlso;}{\s28 \li2493 \fi-376 \ri1007 \ql   Step;}{\s29 \li2493 \fi-376 \ri1007 \ql   Step1;}{\s30 \li2116 \fi0 \ri1007 \ql   SubHeading;}{\s31 \li2494 \fi0 \ri1007 \ql \tx6148 \tx10180   TableBody1;}{\s32 \li6148 \fi-3654 \ri1007 \ql \tx6148 \tx10432   TableBody2;}{\s33 \li2493 \fi0 \ri1007 \ql \tx6148 \tx10180   TableHead;}{\s34 \li6652 \fi-503 \ri1007 \ql \tx9676 \tx10180   Var/Type;}{\s35 \li6148 \fi-4031 \ri1007 \ql \tx6148 \tx9676 \tx10180   Var/TypeLine1;}{\s36 \li2116 \fi-2015 \ri1007 \ql \tx806 \tx2116   Warning;}}
+\li0 \fi0 \ri0 \ql \sb0 \f1 \fs24 
+Copyright \f3 \'e3\f1  1998 All Rights Reserved.  \i \i0 \
+
+{\fs16 \
+\
+\
+}\pard \s5 \li2116 \fi0 \ri1007 \ql \f0 \fs56 \b Card\b0 \
+{\fs16 \
+\
+\
+\
+\
+}
+\pard \s17 \li4888 \fi-2771 \ri1007 \ql \tx4888 \f0 \fs28 \b Inherits From:\b0 \f1 \fs28 	NSObject\
+
+\pard \s17 \li4888 \fi-2771 \ri1007 \ql \tx4888 \f0 \fs28 \b Declared In:\b0 \f1 \fs28 	Card.h\
+
+\pard \s13 \li1360 \fi0 \ri1007 \ql \fs16 \
+\
+\
+\
+\f0 \fs36 \b Class Description\b0 \
+{\fs16 \
+}
+\fs36 \pard \s0 \li2116 \fi0 \ri1007 \ql \tx2494 \tx2872 \tx3250 \f1 \fs28 Instances of this class provide low-level functionality for card games.  Cards can have a suit, a value, and an orientation.  These values can be initialized, modified and determined by clients of the class.  Cards also know how to render themselves on screen.\
+\fs16 \
+\fs28 The card images can either be drawn by compositing the partial card images contained in the TIFF files in the CardSet, or the 52 cards in a deck can be pre-drawn and stored in shared NXImage caches (which are private class variables) for reuse.  The shared NXImage caches increase performance, but with the penalty of increased memory usage. \
+
+\pard \s13 \li1360 \fi0 \ri1007 \ql \fs16 \
+\
+\
+\
+\f0 \fs36 \b Instance Variables\b0 \
+{\fs16 \
+}
+\fs36 \pard \s0 \li2116 \fi0 \ri1007 \ql \tx2494 \tx2872 \tx3250 \f1 \fs28 CardSuit \b suit\b0 ;\
+CardValue \b value\b0 ;\
+BOOL \b faceUp\b0 ;\ \
+
+{\fs16 \
+\
+}
+\pard \s11 \li6148 \fi-4031 \ri1007 \ql \tx6148 \f1 \fs28 
+suit	The card's suit.\
+
+{\fs16 \
+}
+\pard \s11 \li6148 \fi-4031 \ri1007 \ql \tx6148 \f1 \fs28 
+value	The card's value.\
+
+{\fs16 \
+}
+\pard \s11 \li6148 \fi-4031 \ri1007 \ql \tx6148 \f1 \fs28 
+faceUp	YES if the card is face up.\
+
+\pard \s13 \li1360 \fi0 \ri1007 \ql \fs16 \
+\
+\
+\
+\f0 \fs36 \b Method Types\b0 \
+{\fs16 \
+}
+\pard \s11 \li6148 \fi-4031 \ri1007 \ql \tx6148 \f1 \fs28 
+Initializing the class\
+	+ initialize\
+
+	+ drawCardImages\
+
+	+ freeCardImages\
+
+	+ setCardBackImage:\
+
+	+ setCardBack:\
+
+	+ stringForCardSuit:\
+
+	+ stringForCardValue:\
+
+	+ stringForCardColor:\
+
+{\fs16 \
+}
+Creating and freeing\
+	{\f3 -} init\
+
+	{\f3 -} initSuit:value:\
+
+	{\f3 -} initSuit:value:faceUp:\
+
+	{\f3 -} copyWithZone:\
+
+{\fs16 \
+}
+Comparing cards\
+	{\f3 -} isEqual:\
+
+	{\f3 -} isOneLargerThan:wrap:\
+
+	{\f3 -} isOneSmallerThan:wrap:\
+
+{\fs16 \
+}
+Our state\
+	{\f3 -} suit\
+
+	{\f3 -} setSuit:\
+
+	{\f3 -} value\
+
+	{\f3 -} setValue:\
+
+	{\f3 -} setFaceUp:\
+
+	{\f3 -} isFaceUp\
+
+	{\f3 -} flip\
+
+	{\f3 -} cardColor\
+
+	{\f3 -} description\
+
+{\fs16 \
+}
+Drawing\
+	{\f3 -} drawCardAt:\
+
+	{\f3 -} drawContentsAt:\
+
+	{\f3 -} drawOutlineAt:\
+
+{\fs16 \
+}
+Archiving\
+	{\f3 -} initWithCoder:\
+
+	{\f3 -} encodeWithCoder:\
+
+\pard \s13 \li1360 \fi0 \ri1007 \ql \fs16 \
+\
+\
+\
+\f0 \fs36 \b Class Methods\b0 \
+{\fs16 \
+}
+\fs36 \pard \s0 \li2116 \fi0 \ri1007 \ql \tx2494 \tx2872 \tx3250 \f1 \fs28 \f0 \fs28 \b drawCardImages\b0 \
+
+\f1 \fs28 {\fs8 \
+}
+\pard \tx3240 \li2100 \fi-760 \li3240\f1 \fs28 
++ (void)\b drawCardImages\b0 \
+{\fs16 \
+}
+\fs36 \pard \s0 \li2116 \fi0 \ri1007 \ql \tx2494 \tx2872 \tx3250 \f1 \fs28 Creates shared NSImage caches of all 52 cards in the deck.  Uses the instance method \b preDrawCards:\b0  to do the actual drawing. \
+
+{\fs16 \
+\
+\
+}
+\fs36 \pard \s0 \li2116 \fi0 \ri1007 \ql \tx2494 \tx2872 \tx3250 \f1 \fs28 \f0 \fs28 \b freeCardImages\b0 \
+
+\f1 \fs28 {\fs8 \
+}
+\pard \tx3240 \li2100 \fi-760 \li3240\f1 \fs28 
++ (void)\b freeCardImages\b0 \
+{\fs16 \
+}
+\fs36 \pard \s0 \li2116 \fi0 \ri1007 \ql \tx2494 \tx2872 \tx3250 \f1 \fs28 Frees the shared NSImage caches of all 52 cards. \
+
+{\fs16 \
+\
+\
+}
+\fs36 \pard \s0 \li2116 \fi0 \ri1007 \ql \tx2494 \tx2872 \tx3250 \f1 \fs28 \f0 \fs28 \b initialize\b0 \
+
+\f1 \fs28 {\fs8 \
+}
+\pard \tx3240 \li2100 \fi-760 \li3240\f1 \fs28 
++ (void)\b initialize\b0 \
+{\fs16 \
+}
+\fs36 \pard \s0 \li2116 \fi0 \ri1007 \ql \tx2494 \tx2872 \tx3250 \f1 \fs28 Initializes the class object.  The partial card images from CardSet TIFFS are loaded here. \
+
+{\fs16 \
+\
+\
+}
+\fs36 \pard \s0 \li2116 \fi0 \ri1007 \ql \tx2494 \tx2872 \tx3250 \f1 \fs28 \f0 \fs28 \b setCardBack:\b0 \
+
+\f1 \fs28 {\fs8 \
+}
+\pard \tx3240 \li2100 \fi-760 \li3240\f1 \fs28 
++ (void)\b setCardBack\b0 \b :\b0 (CardBack)\i aBack\i0 \
+{\fs16 \
+}
+\fs36 \pard \s0 \li2116 \fi0 \ri1007 \ql \tx2494 \tx2872 \tx3250 \f1 \fs28 Sets the card back used to draw the back of the card.\
+\fs16 \
+\fs28 {\pard \s11 \li7648 \fi-5131 \ri1007 \ql \tx7648 \tx10180 \fs16 \
+ \fs28  \b	Constant Image\b0 \ }
+ {\pard \s11 \li7648 \fi-5131 \ri1007 \ql \tx7648 \tx10180 \fs16 \
+ \fs28  CS_DEFAULT	Original image from version 1.0.\ }
+ {\pard \s11 \li7648 \fi-5131 \ri1007 \ql \tx7648 \tx10180 \fs16 \
+ \fs28  CS_TRAD	Traditional pattern.\ }
+ {\pard \s11 \li7648 \fi-5131 \ri1007 \ql \tx7648 \tx10180 \fs16 \
+ \fs28  CS_SHIP	Ship at sea.\ }
+ {\pard \s11 \li7648 \fi-5131 \ri1007 \ql \tx7648 \tx10180 \fs16 \
+ \fs28  CS_CUSTOM	Custom image.\ }
+  \
+
+{\fs16 \
+\
+\
+}
+\fs36 \pard \s0 \li2116 \fi0 \ri1007 \ql \tx2494 \tx2872 \tx3250 \f1 \fs28 \f0 \fs28 \b setCardBackImage:\b0 \
+
+\f1 \fs28 {\fs8 \
+}
+\pard \tx3240 \li2100 \fi-760 \li3240\f1 \fs28 
++ (void)\b setCardBackImage\b0 \b :\b0 (NSImage *)\i theImage\i0 \
+{\fs16 \
+}
+\fs36 \pard \s0 \li2116 \fi0 \ri1007 \ql \tx2494 \tx2872 \tx3250 \f1 \fs28 Sets a custom image used to draw the back of the card. \
+
+{\fs16 \
+\
+\
+}
+\fs36 \pard \s0 \li2116 \fi0 \ri1007 \ql \tx2494 \tx2872 \tx3250 \f1 \fs28 \f0 \fs28 \b stringForCardColor:\b0 \
+
+\f1 \fs28 {\fs8 \
+}
+\pard \tx3240 \li2100 \fi-760 \li3240\f1 \fs28 
++ (NSString *)\b stringForCardColor\b0 \b :\b0 (CardColor)\i aColor\i0 \
+{\fs16 \
+}
+\fs36 \pard \s0 \li2116 \fi0 \ri1007 \ql \tx2494 \tx2872 \tx3250 \f1 \fs28 Returns a string that represents \i aColor\i0 .  It will either return Red or Black. \
+
+{\fs16 \
+\
+\
+}
+\fs36 \pard \s0 \li2116 \fi0 \ri1007 \ql \tx2494 \tx2872 \tx3250 \f1 \fs28 \f0 \fs28 \b stringForCardSuit:\b0 \
+
+\f1 \fs28 {\fs8 \
+}
+\pard \tx3240 \li2100 \fi-760 \li3240\f1 \fs28 
++ (NSString *)\b stringForCardSuit\b0 \b :\b0 (CardSuit)\i aSuit\i0 \
+{\fs16 \
+}
+\fs36 \pard \s0 \li2116 \fi0 \ri1007 \ql \tx2494 \tx2872 \tx3250 \f1 \fs28 Returns a string that represents \i aSuit\i0 .  This will be one of Spades, Clubs, Diamonds or Hearts.  The current way of doing this is not localized. \
+
+{\fs16 \
+\
+\
+}
+\fs36 \pard \s0 \li2116 \fi0 \ri1007 \ql \tx2494 \tx2872 \tx3250 \f1 \fs28 \f0 \fs28 \b stringForCardValue:\b0 \
+
+\f1 \fs28 {\fs8 \
+}
+\pard \tx3240 \li2100 \fi-760 \li3240\f1 \fs28 
++ (NSString *)\b stringForCardValue\b0 \b :\b0 (CardValue)\i aValue\i0 \
+{\fs16 \
+}
+\fs36 \pard \s0 \li2116 \fi0 \ri1007 \ql \tx2494 \tx2872 \tx3250 \f1 \fs28 Returns a string that represents \i aValue\i0 .  This will be one of Ace, Jack, Queen, King, or 1 through 10.  This current implementation does not lend itself to localization. \
+
+\pard \s13 \li1360 \fi0 \ri1007 \ql \fs16 \
+\
+\
+\
+\f0 \fs36 \b Instance Methods\b0 \
+{\fs16 \
+}
+\fs36 \pard \s0 \li2116 \fi0 \ri1007 \ql \tx2494 \tx2872 \tx3250 \f1 \fs28 \f0 \fs28 \b cardColor\b0 \
+
+\f1 \fs28 {\fs8 \
+}
+\pard \tx3240 \li2100 \fi-760 \li3240\f1 \fs28 
+{\f3 -} (CardColor)\b cardColor\b0 \
+{\fs16 \
+}
+\fs36 \pard \s0 \li2116 \fi0 \ri1007 \ql \tx2494 \tx2872 \tx3250 \f1 \fs28 Returns the receiver's color.  The returned value is equal to one of these constants:\
+\fs16 \
+\fs28 {\pard \s11 \li7648 \fi-5131 \ri1007 \ql \tx7648 \tx10180 \fs16 \
+ \fs28  \b	Constant Color\b0 \ }
+ {\pard \s11 \li7648 \fi-5131 \ri1007 \ql \tx7648 \tx10180 \fs16 \
+ \fs28  CS_BLACK	Card's suit is either spades or clubs.\ }
+ {\pard \s11 \li7648 \fi-5131 \ri1007 \ql \tx7648 \tx10180 \fs16 \
+ \fs28  CS_RED	Card's suit is either hearts or diamonds.\ }
+  \
+
+{\fs16 \
+\
+\
+}
+\fs36 \pard \s0 \li2116 \fi0 \ri1007 \ql \tx2494 \tx2872 \tx3250 \f1 \fs28 \f0 \fs28 \b copyWithZone:\b0 \
+
+\f1 \fs28 {\fs8 \
+}
+\pard \tx3240 \li2100 \fi-760 \li3240\f1 \fs28 
+{\f3 -} \b copyWithZone\b0 \b :\b0 (NSZone *)\i zone\i0 \
+{\fs16 \
+}
+\fs36 \pard \s0 \li2116 \fi0 \ri1007 \ql \tx2494 \tx2872 \tx3250 \f1 \fs28 Returns a new Card object, allocated from the specified \i zone\i0 , which is an exact duplicate of the sender. \
+
+{\fs16 \
+\
+\
+}
+\fs36 \pard \s0 \li2116 \fi0 \ri1007 \ql \tx2494 \tx2872 \tx3250 \f1 \fs28 \f0 \fs28 \b description\b0 \
+
+\f1 \fs28 {\fs8 \
+}
+\pard \tx3240 \li2100 \fi-760 \li3240\f1 \fs28 
+{\f3 -} (NSString*)\b description\b0 \
+{\fs16 \
+}
+\fs36 \pard \s0 \li2116 \fi0 \ri1007 \ql \tx2494 \tx2872 \tx3250 \f1 \fs28 No method description. \
+
+{\fs16 \
+\
+\
+}
+\fs36 \pard \s0 \li2116 \fi0 \ri1007 \ql \tx2494 \tx2872 \tx3250 \f1 \fs28 \f0 \fs28 \b drawCardAt:\b0 \
+
+\f1 \fs28 {\fs8 \
+}
+\pard \tx3240 \li2100 \fi-760 \li3240\f1 \fs28 
+{\f3 -} (void)\b drawCardAt\b0 \b :\b0 (NSPoint)\i thePoint\i0 \
+{\fs16 \
+}
+\fs36 \pard \s0 \li2116 \fi0 \ri1007 \ql \tx2494 \tx2872 \tx3250 \f1 \fs28 Draws the card, both outline and contents, at \i thePoint\i0 , by calling \b drawOutlineAt:\b0  and \b drawContentsAt:\b0 .  If the 52 cards of the deck have been pre-drawn, the shared NSImage cache is used.  Otherwise, the card is drawn by compositing the partial images. \
+
+{\fs16 \
+\
+\
+}
+\fs36 \pard \s0 \li2116 \fi0 \ri1007 \ql \tx2494 \tx2872 \tx3250 \f1 \fs28 \f0 \fs28 \b drawContentsAt:\b0 \
+
+\f1 \fs28 {\fs8 \
+}
+\pard \tx3240 \li2100 \fi-760 \li3240\f1 \fs28 
+{\f3 -} (void)\b drawContentsAt\b0 \b :\b0 (NSPoint)\i thePoint\i0 \
+{\fs16 \
+}
+\fs36 \pard \s0 \li2116 \fi0 \ri1007 \ql \tx2494 \tx2872 \tx3250 \f1 \fs28 Draws the contents of the card (but not the border) at \i thePoint\i0 . \
+
+{\fs16 \
+\
+\
+}
+\fs36 \pard \s0 \li2116 \fi0 \ri1007 \ql \tx2494 \tx2872 \tx3250 \f1 \fs28 \f0 \fs28 \b drawOutlineAt:\b0 \
+
+\f1 \fs28 {\fs8 \
+}
+\pard \tx3240 \li2100 \fi-760 \li3240\f1 \fs28 
+{\f3 -} (void)\b drawOutlineAt\b0 \b :\b0 (NSPoint)\i thePoint\i0 \
+{\fs16 \
+}
+\fs36 \pard \s0 \li2116 \fi0 \ri1007 \ql \tx2494 \tx2872 \tx3250 \f1 \fs28 Draws the card's border at \i thePoint\i0 . \
+
+{\fs16 \
+\
+\
+}
+\fs36 \pard \s0 \li2116 \fi0 \ri1007 \ql \tx2494 \tx2872 \tx3250 \f1 \fs28 \f0 \fs28 \b encodeWithCoder:\b0 \
+
+\f1 \fs28 {\fs8 \
+}
+\pard \tx3240 \li2100 \fi-760 \li3240\f1 \fs28 
+{\f3 -} (void)\b encodeWithCoder\b0 \b :\b0 (NSCoder *)\i aCoder\i0 \
+{\fs16 \
+}
+\fs36 \pard \s0 \li2116 \fi0 \ri1007 \ql \tx2494 \tx2872 \tx3250 \f1 \fs28 Writes the Card object to \i aCoder\i0 .  This message is sent is response to archiving; you never send this message directly. \
+
+{\fs16 \
+\
+\
+}
+\fs36 \pard \s0 \li2116 \fi0 \ri1007 \ql \tx2494 \tx2872 \tx3250 \f1 \fs28 \f0 \fs28 \b flip\b0 \
+
+\f1 \fs28 {\fs8 \
+}
+\pard \tx3240 \li2100 \fi-760 \li3240\f1 \fs28 
+{\f3 -} (void)\b flip\b0 \
+{\fs16 \
+}
+\fs36 \pard \s0 \li2116 \fi0 \ri1007 \ql \tx2494 \tx2872 \tx3250 \f1 \fs28 Turns the card over. \
+
+{\fs16 \
+\
+\
+}
+\fs36 \pard \s0 \li2116 \fi0 \ri1007 \ql \tx2494 \tx2872 \tx3250 \f1 \fs28 \f0 \fs28 \b init\b0 \
+
+\f1 \fs28 {\fs8 \
+}
+\pard \tx3240 \li2100 \fi-760 \li3240\f1 \fs28 
+{\f3 -} \b init\b0 \
+{\fs16 \
+}
+\fs36 \pard \s0 \li2116 \fi0 \ri1007 \ql \tx2494 \tx2872 \tx3250 \f1 \fs28 Initialize a new Card object.  This method invokes the \b initSuit:value:faceUp:\b0  method.  The suit is set to CS_CLUBS, the value is set to CS_ACE, and the card is face down.  Returns \b self\b0 . \
+
+{\fs16 \
+\
+\
+}
+\fs36 \pard \s0 \li2116 \fi0 \ri1007 \ql \tx2494 \tx2872 \tx3250 \f1 \fs28 \f0 \fs28 \b initSuit:value:\b0 \
+
+\f1 \fs28 {\fs8 \
+}
+\pard \tx3240 \li2100 \fi-760 \li3240\f1 \fs28 
+{\f3 -} \b initSuit\b0 \b :\b0 (CardSuit)\i aSuit\i0  \b  value\b0 \b :\b0 (CardValue)\i aValue\i0 \
+{\fs16 \
+}
+\fs36 \pard \s0 \li2116 \fi0 \ri1007 \ql \tx2494 \tx2872 \tx3250 \f1 \fs28 Initializes a card with suit \i aSuit\i0  and value \i aValue\i0 , face down, by calling \b initSuit:value:faceUp:\b0 .  Returns \b self\b0 . \
+
+{\fs16 \
+\
+\
+}
+\fs36 \pard \s0 \li2116 \fi0 \ri1007 \ql \tx2494 \tx2872 \tx3250 \f1 \fs28 \f0 \fs28 \b initSuit:value:faceUp:\b0 \
+
+\f1 \fs28 {\fs8 \
+}
+\pard \tx3240 \li2100 \fi-760 \li3240\f1 \fs28 
+{\f3 -} \b initSuit\b0 \b :\b0 (CardSuit)\i aSuit\i0 \
+	\b  value\b0 \b :\b0 (CardValue)\i aValue\i0 \
+	\b  faceUp\b0 \b :\b0 (BOOL)\i anOrientation\i0 \
+{\fs16 \
+}
+\fs36 \pard \s0 \li2116 \fi0 \ri1007 \ql \tx2494 \tx2872 \tx3250 \f1 \fs28 Initializes a card with suit \i aSuit\i0 , value \i aValue\i0 , and orientation \i anOrientation\i0 .  This is the designated initializer for Card object instances.  Returns \b self\b0 . \
+
+{\fs16 \
+\
+\
+}
+\fs36 \pard \s0 \li2116 \fi0 \ri1007 \ql \tx2494 \tx2872 \tx3250 \f1 \fs28 \f0 \fs28 \b initWithCoder:\b0 \
+
+\f1 \fs28 {\fs8 \
+}
+\pard \tx3240 \li2100 \fi-760 \li3240\f1 \fs28 
+{\f3 -} (id)\b initWithCoder\b0 \b :\b0 (NSCoder *)\i aDecoder\i0 \
+{\fs16 \
+}
+\fs36 \pard \s0 \li2116 \fi0 \ri1007 \ql \tx2494 \tx2872 \tx3250 \f1 \fs28 Unarchives an instance of Card.  Returns \b self\b0 . \
+
+{\fs16 \
+\
+\
+}
+\fs36 \pard \s0 \li2116 \fi0 \ri1007 \ql \tx2494 \tx2872 \tx3250 \f1 \fs28 \f0 \fs28 \b isEqual:\b0 \
+
+\f1 \fs28 {\fs8 \
+}
+\pard \tx3240 \li2100 \fi-760 \li3240\f1 \fs28 
+{\f3 -} (BOOL)\b isEqual\b0 \b :\b0 (Card*)\i aCard\i0 \
+{\fs16 \
+}
+\fs36 \pard \s0 \li2116 \fi0 \ri1007 \ql \tx2494 \tx2872 \tx3250 \f1 \fs28 Returns YES if the receiver and \i aCard\i0  have the same suit and value. \
+
+{\fs16 \
+\
+\
+}
+\fs36 \pard \s0 \li2116 \fi0 \ri1007 \ql \tx2494 \tx2872 \tx3250 \f1 \fs28 \f0 \fs28 \b isFaceUp\b0 \
+
+\f1 \fs28 {\fs8 \
+}
+\pard \tx3240 \li2100 \fi-760 \li3240\f1 \fs28 
+{\f3 -} (BOOL)\b isFaceUp\b0 \
+{\fs16 \
+}
+\fs36 \pard \s0 \li2116 \fi0 \ri1007 \ql \tx2494 \tx2872 \tx3250 \f1 \fs28 Returns YES if receiver is face up, otherwise returns NO. \
+
+{\fs16 \
+\
+\
+}
+\fs36 \pard \s0 \li2116 \fi0 \ri1007 \ql \tx2494 \tx2872 \tx3250 \f1 \fs28 \f0 \fs28 \b isOneLargerThan:wrap:\b0 \
+
+\f1 \fs28 {\fs8 \
+}
+\pard \tx3240 \li2100 \fi-760 \li3240\f1 \fs28 
+{\f3 -} (BOOL)\b isOneLargerThan\b0 \b :\b0 (Card*)\i aCard\i0  \b  wrap\b0 \b :\b0 (BOOL)\i flag\i0 \
+{\fs16 \
+}
+\fs36 \pard \s0 \li2116 \fi0 \ri1007 \ql \tx2494 \tx2872 \tx3250 \f1 \fs28 Returns YES if the receiver's value is exactly one larger than \i aCard\i0 .  The cards can either be in the same suit or different ones.  If \i flag\i0  is YES then the case of the receiver being an ace and \i aCard\i0  being a king would return YES. \
+
+{\fs16 \
+\
+\
+}
+\fs36 \pard \s0 \li2116 \fi0 \ri1007 \ql \tx2494 \tx2872 \tx3250 \f1 \fs28 \f0 \fs28 \b isOneSmallerThan:wrap:\b0 \
+
+\f1 \fs28 {\fs8 \
+}
+\pard \tx3240 \li2100 \fi-760 \li3240\f1 \fs28 
+{\f3 -} (BOOL)\b isOneSmallerThan\b0 \b :\b0 (Card*)\i aCard\i0  \b  wrap\b0 \b :\b0 (BOOL)\i flag\i0 \
+{\fs16 \
+}
+\fs36 \pard \s0 \li2116 \fi0 \ri1007 \ql \tx2494 \tx2872 \tx3250 \f1 \fs28 Returns YES if the receiver's value is exactly one smaller than \i aCard\i0 .  The cards can either be in the same suit or different ones.  If \i flag\i0  is YES then the case of the receiver being a king and \i aCard\i0  being an ace would return YES. \
+
+{\fs16 \
+\
+\
+}
+\fs36 \pard \s0 \li2116 \fi0 \ri1007 \ql \tx2494 \tx2872 \tx3250 \f1 \fs28 \f0 \fs28 \b setFaceUp:\b0 \
+
+\f1 \fs28 {\fs8 \
+}
+\pard \tx3240 \li2100 \fi-760 \li3240\f1 \fs28 
+{\f3 -} (void)\b setFaceUp\b0 \b :\b0 (BOOL)\i aSide\i0 \
+{\fs16 \
+}
+\fs36 \pard \s0 \li2116 \fi0 \ri1007 \ql \tx2494 \tx2872 \tx3250 \f1 \fs28 Sets the card's orientation to anOrientation. \
+
+{\fs16 \
+\
+\
+}
+\fs36 \pard \s0 \li2116 \fi0 \ri1007 \ql \tx2494 \tx2872 \tx3250 \f1 \fs28 \f0 \fs28 \b setSuit:\b0 \
+
+\f1 \fs28 {\fs8 \
+}
+\pard \tx3240 \li2100 \fi-760 \li3240\f1 \fs28 
+{\f3 -} (void)\b setSuit\b0 \b :\b0 (CardSuit)\i aSuit\i0 \
+{\fs16 \
+}
+\fs36 \pard \s0 \li2116 \fi0 \ri1007 \ql \tx2494 \tx2872 \tx3250 \f1 \fs28 Sets the card's suit to \i aSuit\i0 .  Valid suit values are:\
+\fs16 \
+\fs28 {\pard \s11 \li7648 \fi-5131 \ri1007 \ql \tx7648 \tx10180 \fs16 \
+ \fs28  \b	Constant Suit\b0 \ }
+ {\pard \s11 \li7648 \fi-5131 \ri1007 \ql \tx7648 \tx10180 \fs16 \
+ \fs28  CS_LOWSUIT	Clubs\ }
+ {\pard \s11 \li7648 \fi-5131 \ri1007 \ql \tx7648 \tx10180 \fs16 \
+ \fs28  CS_CLUBS	Clubs\ }
+ {\pard \s11 \li7648 \fi-5131 \ri1007 \ql \tx7648 \tx10180 \fs16 \
+ \fs28  CS_SPADES	Spades\ }
+ {\pard \s11 \li7648 \fi-5131 \ri1007 \ql \tx7648 \tx10180 \fs16 \
+ \fs28  CS_DIAMONDS	Diamonds\ }
+ {\pard \s11 \li7648 \fi-5131 \ri1007 \ql \tx7648 \tx10180 \fs16 \
+ \fs28  CS_HEARTS	Hearts\ }
+ {\pard \s11 \li7648 \fi-5131 \ri1007 \ql \tx7648 \tx10180 \fs16 \
+ \fs28  CS_HIGHSUIT	Hearts\ }
+  \
+
+{\fs16 \
+\
+\
+}
+\fs36 \pard \s0 \li2116 \fi0 \ri1007 \ql \tx2494 \tx2872 \tx3250 \f1 \fs28 \f0 \fs28 \b setValue:\b0 \
+
+\f1 \fs28 {\fs8 \
+}
+\pard \tx3240 \li2100 \fi-760 \li3240\f1 \fs28 
+{\f3 -} (void)\b setValue\b0 \b :\b0 (CardValue)\i aValue\i0 \
+{\fs16 \
+}
+\fs36 \pard \s0 \li2116 \fi0 \ri1007 \ql \tx2494 \tx2872 \tx3250 \f1 \fs28 Sets the card's value to \i aValue\i0 .  Valid card values are:\
+\fs16 \
+\fs28 {\pard \s11 \li7648 \fi-5131 \ri1007 \ql \tx7648 \tx10180 \fs16 \
+ \fs28  \b	Constant Card Value\b0 \ }
+ {\pard \s11 \li7648 \fi-5131 \ri1007 \ql \tx7648 \tx10180 \fs16 \
+ \fs28  CS_LOWVALUE	Ace\ }
+ {\pard \s11 \li7648 \fi-5131 \ri1007 \ql \tx7648 \tx10180 \fs16 \
+ \fs28  CS_ACE	Ace\ }
+ {\pard \s11 \li7648 \fi-5131 \ri1007 \ql \tx7648 \tx10180 \fs16 \
+ \fs28  CS_TWO	Two\ }
+ {\pard \s11 \li7648 \fi-5131 \ri1007 \ql \tx7648 \tx10180 \fs16 \
+ \fs28  CS_THREE	Three\ }
+ {\pard \s11 \li7648 \fi-5131 \ri1007 \ql \tx7648 \tx10180 \fs16 \
+ \fs28  CS_FOUR	Four\ }
+ {\pard \s11 \li7648 \fi-5131 \ri1007 \ql \tx7648 \tx10180 \fs16 \
+ \fs28  CS_FIVE	Five\ }
+ {\pard \s11 \li7648 \fi-5131 \ri1007 \ql \tx7648 \tx10180 \fs16 \
+ \fs28  CS_SIX	Six\ }
+ {\pard \s11 \li7648 \fi-5131 \ri1007 \ql \tx7648 \tx10180 \fs16 \
+ \fs28  CS_SEVEN	Seven\ }
+ {\pard \s11 \li7648 \fi-5131 \ri1007 \ql \tx7648 \tx10180 \fs16 \
+ \fs28  CS_EIGHT	Eight\ }
+ {\pard \s11 \li7648 \fi-5131 \ri1007 \ql \tx7648 \tx10180 \fs16 \
+ \fs28  CS_NINE	Nine\ }
+ {\pard \s11 \li7648 \fi-5131 \ri1007 \ql \tx7648 \tx10180 \fs16 \
+ \fs28  CS_TEN	Ten\ }
+ {\pard \s11 \li7648 \fi-5131 \ri1007 \ql \tx7648 \tx10180 \fs16 \
+ \fs28  CS_JACK	Jack\ }
+ {\pard \s11 \li7648 \fi-5131 \ri1007 \ql \tx7648 \tx10180 \fs16 \
+ \fs28  CS_QUEEN	Queen\ }
+ {\pard \s11 \li7648 \fi-5131 \ri1007 \ql \tx7648 \tx10180 \fs16 \
+ \fs28  CS_KING	King\ }
+ {\pard \s11 \li7648 \fi-5131 \ri1007 \ql \tx7648 \tx10180 \fs16 \
+ \fs28  CS_HIGHVALUE	King\ }
+  \
+
+{\fs16 \
+\
+\
+}
+\fs36 \pard \s0 \li2116 \fi0 \ri1007 \ql \tx2494 \tx2872 \tx3250 \f1 \fs28 \f0 \fs28 \b suit\b0 \
+
+\f1 \fs28 {\fs8 \
+}
+\pard \tx3240 \li2100 \fi-760 \li3240\f1 \fs28 
+{\f3 -} (CardSuit)\b suit\b0 \
+{\fs16 \
+}
+\fs36 \pard \s0 \li2116 \fi0 \ri1007 \ql \tx2494 \tx2872 \tx3250 \f1 \fs28 Returns the receiver's suit.  The returned value will be one of:\
+\fs16 \
+\fs28 {\pard \s11 \li7648 \fi-5131 \ri1007 \ql \tx7648 \tx10180 \fs16 \
+ \fs28  \b	Constant Suit\b0 \ }
+ {\pard \s11 \li7648 \fi-5131 \ri1007 \ql \tx7648 \tx10180 \fs16 \
+ \fs28  CS_LOWSUIT	Clubs\ }
+ {\pard \s11 \li7648 \fi-5131 \ri1007 \ql \tx7648 \tx10180 \fs16 \
+ \fs28  CS_CLUBS	Clubs\ }
+ {\pard \s11 \li7648 \fi-5131 \ri1007 \ql \tx7648 \tx10180 \fs16 \
+ \fs28  CS_SPADES	Spades\ }
+ {\pard \s11 \li7648 \fi-5131 \ri1007 \ql \tx7648 \tx10180 \fs16 \
+ \fs28  CS_DIAMONDS	Diamonds\ }
+ {\pard \s11 \li7648 \fi-5131 \ri1007 \ql \tx7648 \tx10180 \fs16 \
+ \fs28  CS_HEARTS	Hearts\ }
+ {\pard \s11 \li7648 \fi-5131 \ri1007 \ql \tx7648 \tx10180 \fs16 \
+ \fs28  CS_HIGHSUIT	Hearts\ }
+  \
+
+{\fs16 \
+\
+\
+}
+\fs36 \pard \s0 \li2116 \fi0 \ri1007 \ql \tx2494 \tx2872 \tx3250 \f1 \fs28 \f0 \fs28 \b value\b0 \
+
+\f1 \fs28 {\fs8 \
+}
+\pard \tx3240 \li2100 \fi-760 \li3240\f1 \fs28 
+{\f3 -} (CardValue)\b value\b0 \
+{\fs16 \
+}
+\fs36 \pard \s0 \li2116 \fi0 \ri1007 \ql \tx2494 \tx2872 \tx3250 \f1 \fs28 Returns the receiver's value.  The returned value will be one of:\
+\fs16 \
+\fs28 {\pard \s11 \li7648 \fi-5131 \ri1007 \ql \tx7648 \tx10180 \fs16 \
+ \fs28  \b	Constant Card Value\b0 \ }
+ {\pard \s11 \li7648 \fi-5131 \ri1007 \ql \tx7648 \tx10180 \fs16 \
+ \fs28  CS_LOWVALUE	Ace\ }
+ {\pard \s11 \li7648 \fi-5131 \ri1007 \ql \tx7648 \tx10180 \fs16 \
+ \fs28  CS_ACE	Ace\ }
+ {\pard \s11 \li7648 \fi-5131 \ri1007 \ql \tx7648 \tx10180 \fs16 \
+ \fs28  CS_TWO	Two\ }
+ {\pard \s11 \li7648 \fi-5131 \ri1007 \ql \tx7648 \tx10180 \fs16 \
+ \fs28  CS_THREE	Three\ }
+ {\pard \s11 \li7648 \fi-5131 \ri1007 \ql \tx7648 \tx10180 \fs16 \
+ \fs28  CS_FOUR	Four\ }
+ {\pard \s11 \li7648 \fi-5131 \ri1007 \ql \tx7648 \tx10180 \fs16 \
+ \fs28  CS_FIVE	Five\ }
+ {\pard \s11 \li7648 \fi-5131 \ri1007 \ql \tx7648 \tx10180 \fs16 \
+ \fs28  CS_SIX	Six\ }
+ {\pard \s11 \li7648 \fi-5131 \ri1007 \ql \tx7648 \tx10180 \fs16 \
+ \fs28  CS_SEVEN	Seven\ }
+ {\pard \s11 \li7648 \fi-5131 \ri1007 \ql \tx7648 \tx10180 \fs16 \
+ \fs28  CS_EIGHT	Eight\ }
+ {\pard \s11 \li7648 \fi-5131 \ri1007 \ql \tx7648 \tx10180 \fs16 \
+ \fs28  CS_NINE	Nine\ }
+ {\pard \s11 \li7648 \fi-5131 \ri1007 \ql \tx7648 \tx10180 \fs16 \
+ \fs28  CS_TEN	Ten\ }
+ {\pard \s11 \li7648 \fi-5131 \ri1007 \ql \tx7648 \tx10180 \fs16 \
+ \fs28  CS_JACK	Jack\ }
+ {\pard \s11 \li7648 \fi-5131 \ri1007 \ql \tx7648 \tx10180 \fs16 \
+ \fs28  CS_QUEEN	Queen\ }
+ {\pard \s11 \li7648 \fi-5131 \ri1007 \ql \tx7648 \tx10180 \fs16 \
+ \fs28  CS_KING	King\ }
+ {\pard \s11 \li7648 \fi-5131 \ri1007 \ql \tx7648 \tx10180 \fs16 \
+ \fs28  CS_HIGHVALUE	King\ }
+  \
+
+}

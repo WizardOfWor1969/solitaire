@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.Cocoa.XIB" version="3.0" toolsVersion="17701" targetRuntime="MacOSX.Cocoa" propertyAccessControl="none" useAutolayout="YES">
+    <dependencies>
+        <deployment version="1070" identifier="macosx"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.CocoaPlugin" version="17701"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <customObject id="-2" userLabel="File's Owner" customClass="Spider">
+            <connections>
+                <outlet property="drawPileDelegate" destination="8" id="15"/>
+                <outlet property="gamePileDelegate" destination="5" id="16"/>
+                <outlet property="inspector" destination="9" id="12"/>
+                <outlet property="prefs" destination="3" id="13"/>
+                <outlet property="suitPileDelegate" destination="4" id="17"/>
+            </connections>
+        </customObject>
+        <customObject id="-1" userLabel="First Responder" customClass="FirstResponder"/>
+        <customObject id="-3" userLabel="Application"/>
+        <customObject id="3" userLabel="SpiderPrefs" customClass="SpiderPrefs"/>
+        <customObject id="4" userLabel="SpiderSuitDelegate" customClass="SpiderSuitDelegate"/>
+        <customObject id="5" userLabel="SpiderGameDelegate" customClass="SpiderGameDelegate"/>
+        <window title="Window" allowsToolTipsWhenApplicationIsInactive="NO" autorecalculatesKeyViewLoop="NO" releasedWhenClosed="NO" visibleAtLaunch="NO" animationBehavior="default" id="7" userLabel="Inspector">
+            <windowStyleMask key="styleMask" titled="YES"/>
+            <windowPositionMask key="initialPositionMask" leftStrut="YES" rightStrut="YES" topStrut="YES" bottomStrut="YES"/>
+            <rect key="contentRect" x="934" y="862" width="385" height="174"/>
+            <rect key="screenRect" x="0.0" y="0.0" width="2560" height="1417"/>
+            <view key="contentView" id="10">
+                <rect key="frame" x="0.0" y="0.0" width="385" height="174"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <box fixedFrame="YES" title="Box" titlePosition="noTitle" translatesAutoresizingMaskIntoConstraints="NO" id="9">
+                        <rect key="frame" x="8" y="18" width="370" height="147"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                        <view key="contentView" id="6Iv-F5-VVZ">
+                            <rect key="frame" x="3" y="3" width="364" height="141"/>
+                            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                            <subviews>
+                                <imageView fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="19">
+                                    <rect key="frame" x="7" y="6" width="353" height="128"/>
+                                    <autoresizingMask key="autoresizingMask"/>
+                                    <imageCell key="cell" refusesFirstResponder="YES" alignment="left" imageScaling="proportionallyDown" image="NewSpider" id="22"/>
+                                </imageView>
+                                <button verticalHuggingPriority="750" fixedFrame="YES" imageHugsTitle="YES" translatesAutoresizingMaskIntoConstraints="NO" id="11">
+                                    <rect key="frame" x="303" y="7" width="56" height="24"/>
+                                    <autoresizingMask key="autoresizingMask"/>
+                                    <buttonCell key="cell" type="push" title="Rules..." bezelStyle="rounded" alignment="center" borderStyle="border" inset="2" id="21">
+                                        <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                        <font key="font" size="12" name="Helvetica"/>
+                                    </buttonCell>
+                                    <connections>
+                                        <action selector="showRules:" target="-2" id="14"/>
+                                    </connections>
+                                </button>
+                            </subviews>
+                        </view>
+                        <font key="titleFont" size="12" name="Helvetica"/>
+                    </box>
+                </subviews>
+            </view>
+            <point key="canvasLocation" x="-181" y="122"/>
+        </window>
+        <customObject id="8" userLabel="SpiderDrawDelegate" customClass="SpiderDrawDelegate"/>
+    </objects>
+    <resources>
+        <image name="NewSpider" width="128" height="128"/>
+    </resources>
+</document>
