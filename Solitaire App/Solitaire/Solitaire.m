@@ -39,10 +39,33 @@
 |			
 \---------------------------------------------------------------------------*/
 
+#ifdef GNUSTEP
+/* GNUstep's vertical NeXT-style menus draw a separator as an empty row
+   rather than a line, so drop them there. */
+static void removeSeparators(NSMenu* menu)
+{
+    NSInteger i;
+
+    for (i = [menu numberOfItems] - 1; i >= 0; i--)
+    {
+        NSMenuItem* item = [menu itemAtIndex:i];
+
+        if ([item isSeparatorItem])
+            [menu removeItemAtIndex:i];
+        else if ([item hasSubmenu])
+            removeSeparators([item submenu]);
+    }
+}
+#endif
+
 - (void) applicationDidFinishLaunching:(NSNotification *)notification
 {
     NSString *autoLaunch;
     NSNotificationCenter* notificationCenter;
+
+#ifdef GNUSTEP
+    removeSeparators([NSApp mainMenu]);
+#endif
 
 //    setSolEngine(self);
     
