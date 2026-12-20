@@ -23,10 +23,13 @@ GAMES            = FortyThieves FreezeL Klondike Pyramid Spider Tenpile
 Solitaire_OBJC_FILES = $(wildcard $(SRC)/*.m)
 
 Solitaire_MAIN_MODEL_FILE = Solitaire
+# The Mac icon; this GNUstep gui reads .icns through libicns.
+Solitaire_APPLICATION_ICON = Solitaire.icns
 Solitaire_RESOURCE_FILES = \
 	$(SRC)/English.lproj \
 	$(wildcard $(SRC)/*.tiff) \
 	$(SRC)/Help.rtf \
+	$(SRC)/Solitaire.icns \
 	$(SRC)/Trumpet.snd \
 	$(SRC)/Localizable.strings \
 	$(foreach g,$(GAMES),$(GAMES_DIR)/$(g)/$(g).bundle)
