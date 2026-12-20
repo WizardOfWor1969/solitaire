@@ -15,3 +15,6 @@
 
 # Per-user Xcode state
 xcuserdata/
+
+# Xcode build products
+/SolitaireKit/Build/
