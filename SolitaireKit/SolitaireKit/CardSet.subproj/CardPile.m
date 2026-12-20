@@ -216,7 +216,7 @@
 "*/
 {
     if (aCard != nil) {
-        int i = [cards indexOfObjectIdenticalTo:aCard];
+        NSUInteger i = [cards indexOfObjectIdenticalTo:aCard];
         if (i != NSNotFound)
             [cards removeObjectAtIndex:i];
     }
@@ -353,13 +353,15 @@
 }
 
 
-- (int) indexOfCard:(Card*)aCard
+- (NSInteger) indexOfCard:(Card*)aCard
 /*"
    Returns the index of aCard if it is in our pile. If not then NSNotFound is
    returned.
 "*/
 {
-    return (int)[cards indexOfObjectIdenticalTo:aCard];
+    // NSInteger, not int: NSNotFound doesn't fit in an int on 64-bit, so
+    // callers comparing the result with NSNotFound never matched.
+    return [cards indexOfObjectIdenticalTo:aCard];
 }
 
 

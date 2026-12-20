@@ -948,7 +948,7 @@ static NSString* CardPilePBoardType;
 	in our CardPile then the returned NSRect will be all zeros.
 "*/
 {
-    int 	cardIndex = [cardPile indexOfCard:aCard];
+    NSInteger 	cardIndex = [cardPile indexOfCard:aCard];
     int		cardCount = [[self cardPile] cardCount];
     NSRect 	cardRect;
 

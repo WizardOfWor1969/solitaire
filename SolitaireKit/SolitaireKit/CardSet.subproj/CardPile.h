@@ -47,7 +47,7 @@
 - (void) insertPile:(CardPile*)aCardPile at:(int)aPosition;
 - (void) removeCard:(Card*)aCard;
 - (Card*) cardAtIndex:(int)aPosition;
-- (int) indexOfCard:(Card*)aCard;
+- (NSInteger) indexOfCard:(Card*)aCard;
 - (Card*) topCard;
 - (Card*) bottomCard;
 - (Card*) dealTopCard;
