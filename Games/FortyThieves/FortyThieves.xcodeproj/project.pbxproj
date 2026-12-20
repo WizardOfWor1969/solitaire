@@ -7,6 +7,7 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		A19DBB3933224C99AC56EADD /* FortyThieves.tiff in Resources */ = {isa = PBXBuildFile; fileRef = AD9E9EF384D240D7A40B5C30 /* FortyThieves.tiff */; };
 		15967B5BBF5D2F511DC8BB20 /* FTAlertPanel.m in Sources */ = {isa = PBXBuildFile; fileRef = C4E940A176F2D5AF7745C8F4 /* FTAlertPanel.m */; };
 		A5EC3A7C469F60310DC14F06 /* FTDiscardPileDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = E3623FA5C3F83301F3F44FD3 /* FTDiscardPileDelegate.m */; };
 		38541BB2007EC776B4586228 /* FTDrawDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = AA6FAA7C371CD8572580E241 /* FTDrawDelegate.m */; };
@@ -23,6 +24,7 @@
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
+		AD9E9EF384D240D7A40B5C30 /* FortyThieves.tiff */ = {isa = PBXFileReference; lastKnownFileType = image.tiff; path = FortyThieves.tiff; sourceTree = "<group>"; };
 		1C3E5D41B94009F841F25F37 /* FortyThieves.bundle */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = FortyThieves.bundle; sourceTree = BUILT_PRODUCTS_DIR; };
 		1B18E53A1DE7079B81D76C17 /* Engine.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; path = Engine.xib; sourceTree = "<group>"; };
 		22DA6DE44270A686975715E6 /* FTAlertPanel.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = FTAlertPanel.h; sourceTree = "<group>"; };
@@ -99,6 +101,7 @@
 				9C4F30E21FC3E6902DC5EB3B /* LargeGame.xib */,
 				0404FD30D6BA22479BC01DF4 /* Localizable.strings */,
 				D6171D851A1F679FE7871F1E /* Rules.xib */,
+				AD9E9EF384D240D7A40B5C30 /* FortyThieves.tiff */,
 				19E3ACC46AFA17B91AA07466 /* SmallGame.xib */,
 				C9ADE41E838D5B53778E272F /* localstrings.h */,
 			);
@@ -160,6 +163,7 @@
 				00B527A5374C180B8BB5FFD2 /* LargeGame.xib in Resources */,
 				4BE80DA064DE132948CAC665 /* Localizable.strings in Resources */,
 				63F35C3F5D9A2088F515FBE9 /* Rules.xib in Resources */,
+				A19DBB3933224C99AC56EADD /* FortyThieves.tiff in Resources */,
 				0FB8701DFADDBE203DD99DF0 /* SmallGame.xib in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;

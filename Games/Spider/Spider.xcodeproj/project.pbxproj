@@ -7,6 +7,7 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		3E862D96C0E91BF43A61B84C /* NewSpider.tiff in Resources */ = {isa = PBXBuildFile; fileRef = 53C825D3CDF06D6E85969AE2 /* NewSpider.tiff */; };
 		26106C57BC744FB234755B53 /* Spider.m in Sources */ = {isa = PBXBuildFile; fileRef = 624542A1D4D47A694CF8CE79 /* Spider.m */; };
 		F28F5DB5F36B4A9474250F22 /* SpiderDrawDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = 7439C4E025DF95C381C6659C /* SpiderDrawDelegate.m */; };
 		8A5DCD10B0A8F11DB16B3488 /* SpiderGameDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = 31DD6EBA3F99D6B26B86F152 /* SpiderGameDelegate.m */; };
@@ -21,6 +22,7 @@
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
+		53C825D3CDF06D6E85969AE2 /* NewSpider.tiff */ = {isa = PBXFileReference; lastKnownFileType = image.tiff; path = NewSpider.tiff; sourceTree = "<group>"; };
 		439D3F6B9E55574737BF3089 /* Spider.bundle */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = Spider.bundle; sourceTree = BUILT_PRODUCTS_DIR; };
 		7F695563638C4F8D1857D196 /* Engine.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; path = Engine.xib; sourceTree = "<group>"; };
 		820197DFF46512AD8EA3E4B0 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
@@ -79,6 +81,7 @@
 				E30B5D3945DC7A1DBE0A0A97 /* LargeGame.xib */,
 				5A3FA6EAB9EC7CA5D498BCAB /* Localizable.strings */,
 				28EE85DF7BE85443B6F9911C /* Rules.xib */,
+				53C825D3CDF06D6E85969AE2 /* NewSpider.tiff */,
 				263A678A778647342807CB56 /* SmallGame.xib */,
 				44B5D304824C1F6E93AB9E8C /* Spider.h */,
 				624542A1D4D47A694CF8CE79 /* Spider.m */,
@@ -150,6 +153,7 @@
 				60D09D82EC75764DB801FDA8 /* LargeGame.xib in Resources */,
 				4A1739E0367C876B29E5A368 /* Localizable.strings in Resources */,
 				514680AF87CB8AE75E449C31 /* Rules.xib in Resources */,
+				3E862D96C0E91BF43A61B84C /* NewSpider.tiff in Resources */,
 				0B607039194EF24E6030BCA3 /* SmallGame.xib in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;

@@ -7,6 +7,7 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		A13E296526D570840D565948 /* TenPile.tiff in Resources */ = {isa = PBXBuildFile; fileRef = FAACED2AD71B6B19A5B26056 /* TenPile.tiff */; };
 		F3C3632EE8FCDA0927DFE132 /* Tenpile.m in Sources */ = {isa = PBXBuildFile; fileRef = 23D49506C49C8B14DB7C8602 /* Tenpile.m */; };
 		4B036FDFEBA99F78B901FBE8 /* TenpileGameDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = 3B9607F9229030B170CAE97D /* TenpileGameDelegate.m */; };
 		92C4F855FCEDA678391BD06E /* TenpilePrefs.m in Sources */ = {isa = PBXBuildFile; fileRef = 46B680AFE2E9044FC9C53B03 /* TenpilePrefs.m */; };
@@ -21,6 +22,7 @@
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
+		FAACED2AD71B6B19A5B26056 /* TenPile.tiff */ = {isa = PBXFileReference; lastKnownFileType = image.tiff; path = TenPile.tiff; sourceTree = "<group>"; };
 		5A1A19A96EA0408A73272A17 /* Tenpile.bundle */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = Tenpile.bundle; sourceTree = BUILT_PRODUCTS_DIR; };
 		AD7042363ADD4A702989932A /* Engine.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; path = Engine.xib; sourceTree = "<group>"; };
 		7EAE8761E9A9FB683AFB0D30 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
@@ -79,6 +81,7 @@
 				CA6C5D71A0DD32FECA64ACAB /* LargeGame.xib */,
 				E293D0B0E69CF40366FB90BC /* Localizable.strings */,
 				C39D2795D067CB4BCFF1EE8D /* Rules.xib */,
+				FAACED2AD71B6B19A5B26056 /* TenPile.tiff */,
 				B31EDE71349271360E8802F8 /* SmallGame.xib */,
 				E6958F8538BC9FB008BDB966 /* Tenpile.h */,
 				23D49506C49C8B14DB7C8602 /* Tenpile.m */,
@@ -150,6 +153,7 @@
 				1FFBEDF101A8CFA5A28D004C /* LargeGame.xib in Resources */,
 				06A09A188C4C9EDBA91CF2FD /* Localizable.strings in Resources */,
 				7BED69186C444C3EA2A63E48 /* Rules.xib in Resources */,
+				A13E296526D570840D565948 /* TenPile.tiff in Resources */,
 				EACA6CA6B8DBB13C1C2FE6D0 /* SmallGame.xib in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;

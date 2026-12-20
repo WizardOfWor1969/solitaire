@@ -7,6 +7,7 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		930CD8E39AAC16AD70E7EF05 /* Klondike.tiff in Resources */ = {isa = PBXBuildFile; fileRef = D7613D1168E2D5FC07BBED2E /* Klondike.tiff */; };
 		1B5EA3A62956491C000D980E /* KlondikePrefs.m in Sources */ = {isa = PBXBuildFile; fileRef = 1B5EA3932956491C000D980E /* KlondikePrefs.m */; };
 		1B5EA3A72956491C000D980E /* GamePileDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = 1B5EA3952956491C000D980E /* GamePileDelegate.m */; };
 		1B5EA3A82956491C000D980E /* Klondike.m in Sources */ = {isa = PBXBuildFile; fileRef = 1B5EA3962956491C000D980E /* Klondike.m */; };
@@ -22,6 +23,7 @@
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
+		D7613D1168E2D5FC07BBED2E /* Klondike.tiff */ = {isa = PBXFileReference; lastKnownFileType = image.tiff; path = Klondike.tiff; sourceTree = "<group>"; };
 		1B5EA38829564870000D980E /* Klondike.bundle */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = Klondike.bundle; sourceTree = BUILT_PRODUCTS_DIR; };
 		1B5EA38B29564870000D980E /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		1B5EA3932956491C000D980E /* KlondikePrefs.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = KlondikePrefs.m; sourceTree = "<group>"; };
@@ -92,6 +94,7 @@
 				1B5EA39F2956491C000D980E /* Localizable.strings */,
 				1B5EA39C2956491C000D980E /* localstrings.h */,
 				1B5EA39A2956491C000D980E /* Rules.xib */,
+				D7613D1168E2D5FC07BBED2E /* Klondike.tiff */,
 				1B5EA3A52956491C000D980E /* SmallGame.xib */,
 				1B5EA3A02956491C000D980E /* SuitPileDelegate.h */,
 				1B5EA3A12956491C000D980E /* SuitPileDelegate.m */,
@@ -157,6 +160,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				1B5EA3A92956491C000D980E /* Rules.xib in Resources */,
+				930CD8E39AAC16AD70E7EF05 /* Klondike.tiff in Resources */,
 				1B5EA3AE2956491C000D980E /* Engine.xib in Resources */,
 				1B5EA3B12956491C000D980E /* SmallGame.xib in Resources */,
 				1B5EA3AC2956491C000D980E /* Localizable.strings in Resources */,

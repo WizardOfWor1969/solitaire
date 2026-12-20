@@ -7,6 +7,7 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		5127683C201735037334A622 /* NewPyramid.tiff in Resources */ = {isa = PBXBuildFile; fileRef = 0240C6B5CB54169897CFE69B /* NewPyramid.tiff */; };
 		CCC07C36293F237697187FFF /* AlertPanel.m in Sources */ = {isa = PBXBuildFile; fileRef = 8A58BA2572F6A639F5595EAA /* AlertPanel.m */; };
 		F4AE0B2A09E9E43A5513A01B /* DiscardCardPileDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = 8B0B10BE48A5F537705285B0 /* DiscardCardPileDelegate.m */; };
 		936F3F9CE5A9D5E4E5CBFCB2 /* GameCardPileDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = E58EA4FC45160924134F2B70 /* GameCardPileDelegate.m */; };
@@ -23,6 +24,7 @@
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
+		0240C6B5CB54169897CFE69B /* NewPyramid.tiff */ = {isa = PBXFileReference; lastKnownFileType = image.tiff; path = NewPyramid.tiff; sourceTree = "<group>"; };
 		0D59EC676A530B0E7C4F8062 /* Pyramid.bundle */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = Pyramid.bundle; sourceTree = BUILT_PRODUCTS_DIR; };
 		7BE496F1CAC381C88AD040DF /* AlertPanel.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = AlertPanel.h; sourceTree = "<group>"; };
 		8A58BA2572F6A639F5595EAA /* AlertPanel.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = AlertPanel.m; sourceTree = "<group>"; };
@@ -95,6 +97,7 @@
 				AB3E2B6F95C89E2DD14036E7 /* PyramidPrefs.h */,
 				16DAC3170ABBD2BC2BAF0A7F /* PyramidPrefs.m */,
 				257CC5BCCC170FC655B8F486 /* Rules.xib */,
+				0240C6B5CB54169897CFE69B /* NewPyramid.tiff */,
 				3A147E89D0D5A9FADB082058 /* SmallGame.xib */,
 				6F40F9A6159F630D437C3E40 /* StockCardPileDelegate.h */,
 				D4C6AB0FC37FDCDF467ECBA8 /* StockCardPileDelegate.m */,
@@ -160,6 +163,7 @@
 				33A732D2EBE5BBA48A807FDC /* LargeGame.xib in Resources */,
 				11D631C1DA27D7BC141919B2 /* Localizable.strings in Resources */,
 				F29AE69E328DF4591B72D521 /* Rules.xib in Resources */,
+				5127683C201735037334A622 /* NewPyramid.tiff in Resources */,
 				93880B5589CF901761CFF084 /* SmallGame.xib in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
