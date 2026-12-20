@@ -101,8 +101,10 @@ single file that runs on Linux systems without GNUstep installed. It carries
 the GNUstep libraries, display backend and resources, and its launcher points
 GNUstep only at those, so a GNUstep on the host is not used. The first run
 downloads `linuxdeploy` and `appimagetool` into `build/tools`. The AppImage
-runs on systems with the same or a newer C library as the one it was built on
-(glibc 2.36 for Debian 12); build on an older system to reach older ones.
+needs a C library at least as new as the bundled libraries were built for:
+built on Debian 12 that is glibc 2.35, so it runs on Ubuntu 22.04, Debian 12
+and newer, but not on Ubuntu 20.04. Build on an older system to reach older
+ones.
 
 If you have more than one GNUstep installed, make sure the environment
 (`GNUSTEP_MAKEFILES`, `PATH`, `LD_LIBRARY_PATH`) points at only the one you

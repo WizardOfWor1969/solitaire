@@ -36,10 +36,13 @@ CONF="$CONF_DIR/GNUstep.conf"
 } > "$CONF"
 
 export GNUSTEP_CONFIG_FILE="$CONF"
-export LD_LIBRARY_PATH="$HERE/usr/lib:$APP/Frameworks/SolitaireKit.framework/Versions/Current${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH}"
 export PATH="$HERE/usr/bin:$PATH"
 
-"$APP/Solitaire" "$@"
+# The bundled libraries are for the app (and the servers it starts) only;
+# set them for it alone so host tools run below, such as pkill, don't
+# load them.
+LD_LIBRARY_PATH="$HERE/usr/lib:$APP/Frameworks/SolitaireKit.framework/Versions/Current${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH}" \
+    "$APP/Solitaire" "$@"
 status=$?
 
 # gpbs and gdnc, if this run started them, run from inside the AppImage,
