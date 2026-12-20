@@ -9,3 +9,6 @@
 
 # AppImage staging, downloaded tools and output (see GNUstep/make-appimage.sh)
 /build/
+
+# Subversion working-copy metadata from the pre-git history
+.svn/
