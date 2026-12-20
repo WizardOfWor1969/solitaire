@@ -143,7 +143,11 @@
                 <menuItem title="Help" id="m-help">
                     <menu key="submenu" title="Help" systemMenu="help" id="m-help-menu">
                         <items>
-                            <menuItem title="Solitaire Help" keyEquivalent="?" id="40"/>
+                            <menuItem title="Solitaire Help" keyEquivalent="?" id="40">
+                                <connections>
+                                    <action selector="showSolitaireHelp:" target="20" id="help-action"/>
+                                </connections>
+                            </menuItem>
                         </items>
                     </menu>
                 </menuItem>

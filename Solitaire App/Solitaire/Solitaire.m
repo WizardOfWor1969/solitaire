@@ -545,6 +545,62 @@
 
 /*----------------------------------------------------------------------------
 |
+|    - showSolitaireHelp:sender
+|
+|-----------------------------------------------------------------------------
+|
+|    Show the help window (Help.rtf in the app's resources).
+|			
+\----------------------------------------------------------------------------*/
+
+- (void) showSolitaireHelp:sender
+{
+    static NSPanel *helpPanel = nil;
+
+    if (!helpPanel)
+    {
+        NSString     *path = [[NSBundle mainBundle] pathForResource:@"Help" ofType:@"rtf"];
+        NSRect        frame = NSMakeRect(0, 0, 520, 560);
+        NSScrollView *scrollView;
+        NSTextView   *textView;
+
+        helpPanel = [[NSPanel alloc] initWithContentRect:frame
+            styleMask:(NSWindowStyleMaskTitled | NSWindowStyleMaskClosable |
+                       NSWindowStyleMaskResizable | NSWindowStyleMaskUtilityWindow)
+            backing:NSBackingStoreBuffered defer:YES];
+        [helpPanel setTitle:@"Solitaire Help"];
+        [helpPanel setReleasedWhenClosed:NO];
+        [helpPanel setHidesOnDeactivate:YES];
+        [helpPanel setMinSize:NSMakeSize(300, 200)];
+
+        scrollView = [[[NSScrollView alloc] initWithFrame:frame] autorelease];
+        [scrollView setHasVerticalScroller:YES];
+        [scrollView setAutoresizingMask:NSViewWidthSizable | NSViewHeightSizable];
+
+        textView = [[[NSTextView alloc] initWithFrame:
+            NSMakeRect(0, 0, [scrollView contentSize].width, [scrollView contentSize].height)] autorelease];
+        [textView setAutoresizingMask:NSViewWidthSizable];
+        [textView setVerticallyResizable:YES];
+        [[textView textContainer] setWidthTracksTextView:YES];
+        [textView setTextContainerInset:NSMakeSize(12, 12)];
+        [textView setEditable:NO];
+        [textView setSelectable:YES];
+        if (path)
+            [textView readRTFDFromFile:path];
+        else
+            [textView setString:@"The help file is missing from the application."];
+
+        [scrollView setDocumentView:textView];
+        [helpPanel setContentView:scrollView];
+        [helpPanel center];
+        [helpPanel setFrameAutosaveName:@"HelpPanel"];
+    }
+    [helpPanel makeKeyAndOrderFront:nil];
+}
+
+
+/*----------------------------------------------------------------------------
+|
 |    - showInfoPanel:
 |
 |-----------------------------------------------------------------------------

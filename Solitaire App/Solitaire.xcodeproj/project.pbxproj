@@ -28,6 +28,7 @@
 		1B5A9458295500270040A426 /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = 1B5A943A295500270040A426 /* Localizable.strings */; };
 		1B5A9459295500270040A426 /* h.template in Resources */ = {isa = PBXBuildFile; fileRef = 1B5A943C295500270040A426 /* h.template */; };
 		1B5A945A295500270040A426 /* Settings.tiff in Resources */ = {isa = PBXBuildFile; fileRef = 1B5A943D295500270040A426 /* Settings.tiff */; };
+		1BAC00000000000000000005 /* Help.rtf in Resources */ = {isa = PBXBuildFile; fileRef = 1BAC00000000000000000004 /* Help.rtf */; };
 		1BAC00000000000000000002 /* Solitaire.icns in Resources */ = {isa = PBXBuildFile; fileRef = 1BAC00000000000000000001 /* Solitaire.icns */; };
 		1B6EECB6295F5E5800EACAEB /* Klondike.bundle in Resources */ = {isa = PBXBuildFile; fileRef = 1B6EECB5295F5E5800EACAEB /* Klondike.bundle */; };
 		1B6EECBC295F5F3000EACAEB /* SolitaireKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 1B6EECBB295F5F3000EACAEB /* SolitaireKit.framework */; };
@@ -81,6 +82,7 @@
 		1B5A943B295500270040A426 /* Solitaire.entitlements */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.entitlements; path = Solitaire.entitlements; sourceTree = "<group>"; };
 		1B5A943C295500270040A426 /* h.template */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = h.template; sourceTree = "<group>"; };
 		1B5A943D295500270040A426 /* Settings.tiff */ = {isa = PBXFileReference; lastKnownFileType = image.tiff; path = Settings.tiff; sourceTree = "<group>"; };
+		1BAC00000000000000000004 /* Help.rtf */ = {isa = PBXFileReference; lastKnownFileType = text.rtf; path = Help.rtf; sourceTree = "<group>"; };
 		1BAC00000000000000000001 /* Solitaire.icns */ = {isa = PBXFileReference; lastKnownFileType = image.icns; path = Solitaire.icns; sourceTree = "<group>"; };
 		1B5A9444295500270040A426 /* GameModuleAdditions.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = GameModuleAdditions.h; sourceTree = "<group>"; };
 		1B6EECB5295F5E5800EACAEB /* Klondike.bundle */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; path = Klondike.bundle; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -170,6 +172,7 @@
 				1B5A9436295500260040A426 /* Preferences.h */,
 				1B5A942A295500260040A426 /* Preferences.m */,
 				1B5A943D295500270040A426 /* Settings.tiff */,
+				1BAC00000000000000000004 /* Help.rtf */,
 				1BAC00000000000000000001 /* Solitaire.icns */,
 				1B5A942C295500260040A426 /* Solitaire_main.m */,
 				1B5A943B295500270040A426 /* Solitaire.entitlements */,
@@ -254,6 +257,7 @@
 				1B5A9458295500270040A426 /* Localizable.strings in Resources */,
 				1B5A944B295500270040A426 /* Preferences.xib in Resources */,
 				1B5A945A295500270040A426 /* Settings.tiff in Resources */,
+				1BAC00000000000000000005 /* Help.rtf in Resources */,
 				1BAC00000000000000000002 /* Solitaire.icns in Resources */,
 				1B5A9454295500270040A426 /* Solitaire.iconheader in Resources */,
 				1B5A9459295500270040A426 /* h.template in Resources */,

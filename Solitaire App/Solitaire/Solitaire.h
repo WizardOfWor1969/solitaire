@@ -97,6 +97,7 @@
 - (void) showSelectedGameRules:sender;
 
 - (void) showInfoPanel:sender;
+- (void) showSolitaireHelp:sender;
 - (BOOL) windowShouldClose:(id)sender;
 
 - (void) showSettingsPanel:sender;

@@ -1,0 +1,93 @@
+# Solitaire 4.0
+
+A collection of solitaire card games for macOS, descended from the classic
+NeXTSTEP / OpenStep Solitaire. Each game is a plug-in "game module" bundle
+that the Solitaire app loads at launch.
+
+Games included: **Forty Thieves**, **FreezeL** (FreeCell), **Klondike**,
+**Pyramid**, **Spider** and **Tenpile**.
+
+For how to play, see **Help ▸ Solitaire Help** in the app and each game's
+rules (**Game ▸ Game Rules…**).
+
+## What's new in 4.0
+
+4.0 brings Solitaire to current macOS:
+
+- Builds with Xcode 14 as a universal app (Intel and Apple Silicon), with the
+  card framework and all six games bundled inside the app.
+- Game selection: picking a game in the Game Selection window shows its
+  options; nothing is dealt until you click **New Deal**. The window also has a
+  **Rules…** button for the selected game.
+- A modern menu bar with Quit, Preferences and the Game menu, and a Help window.
+- Fixes for dragging cards (the dragged cards, and the pile they came from,
+  used to vanish during a drag), for 64-bit issues in the card framework, and
+  for the old 4-bit NeXT images, which newer macOS versions showed with
+  inverted colours.
+- Restored the app icon, the game pictures in Game Selection and the hidden
+  picture in the About window.
+- Version 4.0 with a build number that goes up on every build.
+
+## History
+
+The first release of Solitaire was written by Blake Stone around 1991 for
+NeXTSTEP. Gary Ritchie added the game bundle concept and the Forty Thieves,
+Pyramid, Spider and Tenpile games. When OpenStep arrived, Todd Thomas and
+Bill Chin each converted it separately and then merged their work. Doug
+Dickinson wrote FreezeL for release 3.2, and Erik Kay, Matt Ash, Erik Kraft
+and David Fedchenko contributed fixes and enhancements. Version 3.2 was
+released in September 1998.
+
+Adam Hall carried it forward through later macOS versions and to 4.0.
+
+The original 3.2 README, including its OpenStep build instructions, is kept
+unchanged in [Documentation/Solitaire.3.2.README](Documentation/Solitaire.3.2.README).
+
+## Building
+
+Built and tested with Xcode 14.2 on macOS 12.
+
+1. Open `Solitaire.xcworkspace`.
+2. Choose the **Solitaire All** scheme. It builds the SolitaireKit framework,
+   then the games, then the app.
+3. Build (⌘B) or Run (⌘R).
+
+From the command line:
+
+```sh
+xcodebuild -workspace Solitaire.xcworkspace -scheme "Solitaire All" \
+    -configuration Release build
+```
+
+The app is signed for local use only ("Sign to Run Locally"). On another Mac,
+open it the first time with right-click ▸ Open, or on macOS 15 and later with
+**Open Anyway** in System Settings ▸ Privacy & Security.
+
+### Build numbers
+
+Every build of the app increments the number in
+`Solitaire App/BuildNumber.txt` and stamps it into the app's Info.plist as
+`CFBundleVersion`. The About window shows it as "Version 4.0 (build N)".
+Commit the file whenever you want to keep the count.
+
+## Project layout
+
+| Path | What it is |
+|---|---|
+| `Solitaire App/` | The application: game selection, preferences, About and Help windows |
+| `SolitaireKit/` | Framework shared by the app and the games: cards, piles, `GameModule` |
+| `Games/<Name>/` | One project per game, each building `<Name>.bundle` |
+| `Games/Template/` | A starting point for writing a new game (not bundled in the app) |
+| `Documentation/` | The 1998 developer documentation and the original README |
+
+## Writing a game
+
+A game is a bundle whose principal class (named after the bundle) subclasses
+`GameModule`. It provides `Engine.nib` (the options shown in Game Selection),
+`Rules.nib`, and `SmallGame.nib` / `LargeGame.nib` for the two card sizes.
+Start from `Games/Template`, and see `Documentation/WritingSolitaireGames.rtfd`
+and `Documentation/GameModule.rtf`.
+
+The app looks for game bundles in its own Resources folder,
+`~/Library/Solitaire`, `/LocalLibrary/Solitaire`, and any folders listed in
+the `SolitaireBundlePaths` default.
