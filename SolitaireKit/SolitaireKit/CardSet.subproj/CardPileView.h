@@ -17,8 +17,8 @@
 \------------------------------------------------------------------------- */
 
 #import <AppKit/AppKit.h>
-#import <card-defs.h>
-#import <CardPile.h>
+#import <SolitaireKit/card-defs.h>
+#import <SolitaireKit/CardPile.h>
 
 
 /*---------------------------------------------------------------------------

@@ -16,3 +16,10 @@ FOUNDATION_EXPORT const unsigned char SolitaireKitVersionString[];
 // In this header, you should import all the public headers of your framework using statements like #import <SolitaireKit/PublicHeader.h>
 
 
+
+#import <SolitaireKit/externs.h>
+#import <SolitaireKit/card-defs.h>
+#import <SolitaireKit/CardSet.h>
+#import <SolitaireKit/ChangeManager.h>
+#import <SolitaireKit/GameModule.h>
+#import <SolitaireKit/GamePref.h>

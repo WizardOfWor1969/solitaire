@@ -12,7 +12,7 @@
 \---------------------------------------------------------------------------*/
 
 #import <AppKit/AppKit.h>
-#import <Card.h>
+#import <SolitaireKit/Card.h>
 
 
 @interface SmallCard : Card

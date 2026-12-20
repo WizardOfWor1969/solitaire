@@ -14,7 +14,7 @@
 \---------------------------------------------------------------------------*/
 
 #import <AppKit/AppKit.h>
-#import <card-defs.h>
+#import <SolitaireKit/card-defs.h>
 
 @interface Card : NSObject
 {

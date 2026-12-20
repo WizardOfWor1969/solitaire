@@ -2,9 +2,11 @@
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <plist version="1.0">
 <dict>
-    <key>com.apple.security.app-sandbox</key>
-    <true/>
-    <key>com.apple.security.files.user-selected.read-only</key>
-    <true/>
+	<!-- Game modules are third-party .bundle plug-ins loaded at runtime from
+	     ~/Library/Solitaire, the app's Resources, and SolitaireBundlePaths.
+	     They are not signed by our team, so library validation must be off,
+	     and the App Sandbox (which hides ~/Library/Solitaire) is not used. -->
+	<key>com.apple.security.cs.disable-library-validation</key>
+	<true/>
 </dict>
 </plist>

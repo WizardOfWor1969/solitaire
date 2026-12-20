@@ -14,7 +14,7 @@
 \---------------------------------------------------------------------------*/
 
 #import <AppKit/AppKit.h>
-#import <card-defs.h>
+#import <SolitaireKit/card-defs.h>
 
 #define    CS_BOTTOM        0
 #define    CS_TOP           9999

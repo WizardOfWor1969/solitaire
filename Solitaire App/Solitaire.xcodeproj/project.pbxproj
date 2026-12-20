@@ -30,6 +30,7 @@
 		1B5A945A295500270040A426 /* Settings.tiff in Resources */ = {isa = PBXBuildFile; fileRef = 1B5A943D295500270040A426 /* Settings.tiff */; };
 		1B6EECB6295F5E5800EACAEB /* Klondike.bundle in Resources */ = {isa = PBXBuildFile; fileRef = 1B6EECB5295F5E5800EACAEB /* Klondike.bundle */; };
 		1B6EECBC295F5F3000EACAEB /* SolitaireKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 1B6EECBB295F5F3000EACAEB /* SolitaireKit.framework */; };
+		1B6EECBD295F5F3000EACAEB /* SolitaireKit.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 1B6EECBB295F5F3000EACAEB /* SolitaireKit.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
 /* End PBXBuildFile section */
 
 /* Begin PBXCopyFilesBuildPhase section */
@@ -39,6 +40,7 @@
 			dstPath = "";
 			dstSubfolderSpec = 10;
 			files = (
+				1B6EECBD295F5F3000EACAEB /* SolitaireKit.framework in Embed Frameworks */,
 			);
 			name = "Embed Frameworks";
 			runOnlyForDeploymentPostprocessing = 0;
@@ -74,8 +76,8 @@
 		1B5A943C295500270040A426 /* h.template */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = h.template; sourceTree = "<group>"; };
 		1B5A943D295500270040A426 /* Settings.tiff */ = {isa = PBXFileReference; lastKnownFileType = image.tiff; path = Settings.tiff; sourceTree = "<group>"; };
 		1B5A9444295500270040A426 /* GameModuleAdditions.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = GameModuleAdditions.h; sourceTree = "<group>"; };
-		1B6EECB5295F5E5800EACAEB /* Klondike.bundle */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.plug-in"; name = Klondike.bundle; path = ../Games/Klondike/Build/Products/Release/Klondike.bundle; sourceTree = "<group>"; };
-		1B6EECBB295F5F3000EACAEB /* SolitaireKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; path = SolitaireKit.framework; sourceTree = "<group>"; };
+		1B6EECB5295F5E5800EACAEB /* Klondike.bundle */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; path = Klondike.bundle; sourceTree = BUILT_PRODUCTS_DIR; };
+		1B6EECBB295F5F3000EACAEB /* SolitaireKit.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; path = SolitaireKit.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		1BC8A98A294BC39C003E5C63 /* Solitaire.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Solitaire.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		1BC8A995294BC3A4003E5C63 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		1BC8A998294BC3A4003E5C63 /* Solitaire.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Solitaire.entitlements; sourceTree = "<group>"; };
@@ -422,13 +424,13 @@
 				CODE_SIGN_ENTITLEMENTS = Solitaire/Solitaire.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				COMBINE_HIDPI_IMAGES = YES;
-				DEVELOPMENT_TEAM = PMMV672KXP;
+				CODE_SIGN_IDENTITY = "-";
+				DEVELOPMENT_TEAM = "";
 				ENABLE_HARDENED_RUNTIME = YES;
 				FRAMEWORK_SEARCH_PATHS = (
 					"$(inherited)",
 					"$(PROJECT_DIR)",
 				);
-				"FRAMEWORK_SEARCH_PATHS[arch=*]" = /Users/adamchall/Development/Solitaire/SolitaireKit/Build/Products/Debug;
 				INFOPLIST_FILE = Solitaire/Info.plist;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
@@ -447,7 +449,8 @@
 				CODE_SIGN_ENTITLEMENTS = Solitaire/Solitaire.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				COMBINE_HIDPI_IMAGES = YES;
-				DEVELOPMENT_TEAM = PMMV672KXP;
+				CODE_SIGN_IDENTITY = "-";
+				DEVELOPMENT_TEAM = "";
 				ENABLE_HARDENED_RUNTIME = YES;
 				FRAMEWORK_SEARCH_PATHS = (
 					"$(inherited)",

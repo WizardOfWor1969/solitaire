@@ -42,7 +42,7 @@
 		1B5EA3A22956491C000D980E /* Engine.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; path = Engine.xib; sourceTree = "<group>"; };
 		1B5EA3A42956491C000D980E /* DrawPileDelegate.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = DrawPileDelegate.m; sourceTree = "<group>"; };
 		1B5EA3A52956491C000D980E /* SmallGame.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; path = SmallGame.xib; sourceTree = "<group>"; };
-		1B711543295F57DB00F82B15 /* SolitaireKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SolitaireKit.framework; path = ../../SolitaireKit/Build/Products/Release/SolitaireKit.framework; sourceTree = "<group>"; };
+		1B711543295F57DB00F82B15 /* SolitaireKit.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; path = SolitaireKit.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -300,11 +300,11 @@
 			buildSettings = {
 				CODE_SIGN_STYLE = Automatic;
 				COMBINE_HIDPI_IMAGES = YES;
-				DEVELOPMENT_TEAM = PMMV672KXP;
+				CODE_SIGN_IDENTITY = "-";
+				DEVELOPMENT_TEAM = "";
 				FRAMEWORK_SEARCH_PATHS = (
 					"$(inherited)",
 					"$(PROJECT_DIR)",
-					"/Users/adamchall/Development/Solitaire/SolitaireKit/Build/Products/Release/**",
 				);
 				INFOPLIST_FILE = Klondike/Info.plist;
 				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Bundles";
@@ -320,11 +320,11 @@
 			buildSettings = {
 				CODE_SIGN_STYLE = Automatic;
 				COMBINE_HIDPI_IMAGES = YES;
-				DEVELOPMENT_TEAM = PMMV672KXP;
+				CODE_SIGN_IDENTITY = "-";
+				DEVELOPMENT_TEAM = "";
 				FRAMEWORK_SEARCH_PATHS = (
 					"$(inherited)",
 					"$(PROJECT_DIR)",
-					"/Users/adamchall/Development/Solitaire/SolitaireKit/Build/Products/Release/**",
 				);
 				INFOPLIST_FILE = Klondike/Info.plist;
 				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Bundles";
