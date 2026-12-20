@@ -73,10 +73,20 @@ static NSImage* cardBackFromImage(NSImage* source, NSSize size)
     fromRect.origin.y = (sourceSize.height - fromRect.size.height) / 2.0;
 
 #ifdef GNUSTEP
-    [back lockFocus];
-    [[NSGraphicsContext currentContext] setImageInterpolation:NSImageInterpolationHigh];
-    [source drawInRect:toRect fromRect:fromRect operation:NSCompositeCopy fraction:1.0];
-    [back unlockFocus];
+    {
+        // An image drawn with lockFocus keeps its pixels in a cached rep,
+        // which GNUstep drops when the image is copied (as Card does with
+        // its back), leaving the cards blank. Keep a plain bitmap instead.
+        NSImage*		canvas = [[[NSImage alloc] initWithSize:size] autorelease];
+        NSBitmapImageRep*	rep;
+
+        [canvas lockFocus];
+        [[NSGraphicsContext currentContext] setImageInterpolation:NSImageInterpolationHigh];
+        [source drawInRect:toRect fromRect:fromRect operation:NSCompositeCopy fraction:1.0];
+        rep = [[[NSBitmapImageRep alloc] initWithFocusedViewRect:toRect] autorelease];
+        [canvas unlockFocus];
+        [back addRepresentation:rep];
+    }
 #else
     {
         // Twice the pixels, so the back stays sharp on Retina screens.
