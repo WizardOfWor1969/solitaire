@@ -146,3 +146,29 @@ and `Documentation/GameModule.rtf`.
 The app looks for game bundles in its own Resources folder,
 `~/Library/Solitaire`, `/LocalLibrary/Solitaire`, and any folders listed in
 the `SolitaireBundlePaths` default.
+
+## License
+
+Solitaire 4.0 is distributed under the GNU Affero General Public License,
+version 3 or later; see [LICENSE](LICENSE). This is required by the
+`RDECocoaGlue` and `RDEUtilities` code, Copyright 2013–2019 Josh Freeman
+(from ReDoomEd and PikoPixel), which is licensed under the AGPLv3.
+
+The original Solitaire and its CardSet were placed in the public domain by
+their authors. The legal note from the Solitaire 2.1 credits reads:
+
+> This program and source code have been placed in the public domain to
+> encourage the creation of new card games for NEXTSTEP. Please give credit
+> where credit is due when reusing portions of this code. Do not sell this
+> application under any circumstances, however, you may create new games for
+> resale using the CardSet. If you reuse the CardSet, please place the
+> following note somewhere in your application:
+>
+> "This software is based in part on the public domain CardSet for NEXTSTEP."
+
+In keeping with that request, this software is based in part on the public
+domain CardSet for NEXTSTEP, and it is not to be sold.
+
+The `AlertPanel` sources in Forty Thieves and Pyramid come from a NeXT
+example, which states: "You may freely copy, distribute, and reuse the code
+in this example."
