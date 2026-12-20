@@ -109,6 +109,7 @@
 - (NSImage*) imageForSize:(CardSize)aSize;
 
 - (void) win;
+- (void) winPanelDone:sender;
 
 @end
 

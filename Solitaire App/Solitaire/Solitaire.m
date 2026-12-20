@@ -797,9 +797,38 @@
         [NSBundle loadNibNamed:@"Winner.nib" owner:self];
     }
     [winPanel makeKeyAndOrderFront:self];
-#if !defined (WIN32)    
-  //ADAM  [[Sound findSoundFor:@"Trumpet.snd"] play];
-#endif
+
+    // The trumpet fanfare. SoundKit is long gone, but NSSound plays the
+    // original NeXT .snd file. Keep it around so it isn't freed mid-play.
+    {
+        static NSSound *trumpet = nil;
+        if (!trumpet)
+        {
+            NSString *path = [[NSBundle mainBundle] pathForResource:@"Trumpet" ofType:@"snd"];
+            if (path)
+                trumpet = [[NSSound alloc] initWithContentsOfFile:path byReference:YES];
+        }
+        [trumpet stop];
+        [trumpet play];
+    }
+}
+
+
+/*----------------------------------------------------------------------------
+|
+|    - winPanelDone:sender
+|
+|-----------------------------------------------------------------------------
+|
+|    "Oh Joy, Oh Bliss..." in the win panel: close it and deal a new game
+|    of the game just won.
+|			
+\----------------------------------------------------------------------------*/
+
+- (void) winPanelDone:sender
+{
+    [winPanel performClose:self];
+    [self newGame:self];
 }
 
 @end

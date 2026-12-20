@@ -60,7 +60,7 @@ DQ
 </string>
                         </buttonCell>
                         <connections>
-                            <action selector="performClose:" target="5" id="12"/>
+                            <action selector="winPanelDone:" target="-2" id="12"/>
                         </connections>
                     </button>
                     <imageView autoresizesSubviews="NO" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="16">
