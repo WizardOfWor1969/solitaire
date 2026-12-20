@@ -40,17 +40,6 @@
                                     <autoresizingMask key="autoresizingMask"/>
                                     <imageCell key="cell" refusesFirstResponder="YES" alignment="left" imageScaling="proportionallyDown" image="TenPile" id="32"/>
                                 </imageView>
-                                <button verticalHuggingPriority="750" fixedFrame="YES" imageHugsTitle="YES" translatesAutoresizingMaskIntoConstraints="NO" id="12">
-                                    <rect key="frame" x="301" y="5" width="56" height="24"/>
-                                    <autoresizingMask key="autoresizingMask"/>
-                                    <buttonCell key="cell" type="push" title="Rules..." bezelStyle="rounded" alignment="center" borderStyle="border" inset="2" id="31">
-                                        <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
-                                        <font key="font" size="12" name="Helvetica"/>
-                                    </buttonCell>
-                                    <connections>
-                                        <action selector="showRules:" target="-2" id="22"/>
-                                    </connections>
-                                </button>
                                 <box fixedFrame="YES" title="Number of invisible cards" translatesAutoresizingMaskIntoConstraints="NO" id="8">
                                     <rect key="frame" x="180" y="34" width="178" height="108"/>
                                     <autoresizingMask key="autoresizingMask"/>

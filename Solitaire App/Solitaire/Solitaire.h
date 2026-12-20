@@ -63,7 +63,8 @@
     
     ModuleList*				moduleList;				// list of available games
 
-    int						realGameIndex;			// index of current game in browser
+    int						realGameIndex;			// index of game selected in browser
+    int						activeGameIndex;		// index of game being played, -1 if none
 
     BOOL					browserValid;           // are browser contents valid?
     BOOL					windowHasBeenDisplayed; // has the settings panel been shown?
@@ -80,6 +81,8 @@
 - (void) setGameIndex;
 - (void) installInspector:(NSView*)newInspector ownedBy:(GameModule*)myController;
 - (GameModule*) gameController;
+- (GameModule*) selectedGameController;
+- (GameModule*) controllerAtGameIndex:(int)index;
 
 - (void) browser:(NSBrowser *)sender createRowsForColumn:(int)column 
 	inMatrix:(NSMatrix*)matrix;
@@ -90,6 +93,8 @@
 - (void) newGame:sender;
 - (void) restartGame:sender;
 - (void) showRules:sender;
+- (void) dealSelectedGame:sender;
+- (void) showSelectedGameRules:sender;
 
 - (void) showInfoPanel:sender;
 - (BOOL) windowShouldClose:(id)sender;

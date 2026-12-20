@@ -40,17 +40,6 @@
                                     <autoresizingMask key="autoresizingMask"/>
                                     <imageCell key="cell" refusesFirstResponder="YES" alignment="left" imageScaling="proportionallyDown" image="NewPyramid" id="48"/>
                                 </imageView>
-                                <button verticalHuggingPriority="750" fixedFrame="YES" imageHugsTitle="YES" translatesAutoresizingMaskIntoConstraints="NO" id="21">
-                                    <rect key="frame" x="300" y="13" width="56" height="24"/>
-                                    <autoresizingMask key="autoresizingMask"/>
-                                    <buttonCell key="cell" type="push" title="Rules..." bezelStyle="rounded" alignment="center" borderStyle="border" inset="2" id="47">
-                                        <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
-                                        <font key="font" size="12" name="Helvetica"/>
-                                    </buttonCell>
-                                    <connections>
-                                        <action selector="showRules:" target="-2" id="27"/>
-                                    </connections>
-                                </button>
                                 <form verticalHuggingPriority="750" fixedFrame="YES" mode="track" allowsEmptySelection="NO" autosizesCells="NO" translatesAutoresizingMaskIntoConstraints="NO" id="5">
                                     <rect key="frame" x="251" y="109" width="104" height="21"/>
                                     <autoresizingMask key="autoresizingMask"/>

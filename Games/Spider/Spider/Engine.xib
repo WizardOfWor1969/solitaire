@@ -41,17 +41,6 @@
                                     <autoresizingMask key="autoresizingMask"/>
                                     <imageCell key="cell" refusesFirstResponder="YES" alignment="left" imageScaling="proportionallyDown" image="NewSpider" id="22"/>
                                 </imageView>
-                                <button verticalHuggingPriority="750" fixedFrame="YES" imageHugsTitle="YES" translatesAutoresizingMaskIntoConstraints="NO" id="11">
-                                    <rect key="frame" x="303" y="7" width="56" height="24"/>
-                                    <autoresizingMask key="autoresizingMask"/>
-                                    <buttonCell key="cell" type="push" title="Rules..." bezelStyle="rounded" alignment="center" borderStyle="border" inset="2" id="21">
-                                        <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
-                                        <font key="font" size="12" name="Helvetica"/>
-                                    </buttonCell>
-                                    <connections>
-                                        <action selector="showRules:" target="-2" id="14"/>
-                                    </connections>
-                                </button>
                             </subviews>
                         </view>
                         <font key="titleFont" size="12" name="Helvetica"/>

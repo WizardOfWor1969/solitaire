@@ -92,15 +92,15 @@
         <window title="Game Selection" allowsToolTipsWhenApplicationIsInactive="NO" autorecalculatesKeyViewLoop="NO" releasedWhenClosed="NO" visibleAtLaunch="NO" animationBehavior="default" id="20" userLabel="SettingsPanel" customClass="NSPanel">
             <windowStyleMask key="styleMask" titled="YES" closable="YES"/>
             <windowPositionMask key="initialPositionMask" leftStrut="YES" rightStrut="YES" topStrut="YES" bottomStrut="YES"/>
-            <rect key="contentRect" x="372" y="431" width="386" height="264"/>
+            <rect key="contentRect" x="372" y="395" width="386" height="300"/>
             <rect key="screenRect" x="0.0" y="0.0" width="2560" height="1417"/>
             <value key="minSize" type="size" width="21" height="2"/>
             <view key="contentView" id="10">
-                <rect key="frame" x="0.0" y="0.0" width="386" height="264"/>
+                <rect key="frame" x="0.0" y="0.0" width="386" height="300"/>
                 <autoresizingMask key="autoresizingMask"/>
                 <subviews>
                     <box fixedFrame="YES" borderType="none" title="Box" titlePosition="noTitle" translatesAutoresizingMaskIntoConstraints="NO" id="15">
-                        <rect key="frame" x="8" y="7" width="370" height="147"/>
+                        <rect key="frame" x="8" y="43" width="370" height="147"/>
                         <autoresizingMask key="autoresizingMask"/>
                         <view key="contentView" id="Ne8-bR-jI0">
                             <rect key="frame" x="0.0" y="0.0" width="370" height="147"/>
@@ -109,7 +109,7 @@
                         <font key="titleFont" size="12" name="Helvetica"/>
                     </box>
                     <browser verticalHuggingPriority="750" fixedFrame="YES" allowsExpansionToolTips="YES" enabled="YES" defaultColumnWidth="100" minColumnWidth="1" maxVisibleColumns="1" allowsTypeSelect="YES" columnResizingType="auto" translatesAutoresizingMaskIntoConstraints="NO" id="13">
-                        <rect key="frame" x="8" y="162" width="180" height="97"/>
+                        <rect key="frame" x="8" y="198" width="180" height="97"/>
                         <autoresizingMask key="autoresizingMask"/>
                         <connections>
                             <action selector="selectGameIndex:" target="-2" id="36"/>
@@ -117,10 +117,35 @@
                         </connections>
                     </browser>
                     <imageView fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="7">
-                        <rect key="frame" x="252" y="156" width="77" height="101"/>
+                        <rect key="frame" x="252" y="192" width="77" height="101"/>
                         <autoresizingMask key="autoresizingMask"/>
                         <imageCell key="cell" refusesFirstResponder="YES" alignment="left" imageScaling="proportionallyDown" image="Settings" id="42"/>
                     </imageView>
+                    <button verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="gs-newdeal">
+                        <rect key="frame" x="8" y="4" width="104" height="32"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                        <buttonCell key="cell" type="push" title="New Deal" bezelStyle="rounded" alignment="center" borderStyle="border" imageScaling="proportionallyDown" inset="2" id="gs-newdeal-cell">
+                            <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                            <font key="font" metaFont="system"/>
+                            <string key="keyEquivalent" base64-UTF8="YES">
+DQ
+</string>
+                        </buttonCell>
+                        <connections>
+                            <action selector="dealSelectedGame:" target="-2" id="gs-newdeal-action"/>
+                        </connections>
+                    </button>
+                    <button verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="gs-rules">
+                        <rect key="frame" x="274" y="4" width="104" height="32"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                        <buttonCell key="cell" type="push" title="Rules…" bezelStyle="rounded" alignment="center" borderStyle="border" imageScaling="proportionallyDown" inset="2" id="gs-rules-cell">
+                            <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                            <font key="font" metaFont="system"/>
+                        </buttonCell>
+                        <connections>
+                            <action selector="showSelectedGameRules:" target="-2" id="gs-rules-action"/>
+                        </connections>
+                    </button>
                 </subviews>
             </view>
             <connections>

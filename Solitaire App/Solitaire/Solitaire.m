@@ -44,6 +44,9 @@
     inspectorFrame = [commonInspector frame];
     currentInspector = nil;
 
+    // nothing is dealt until the user presses New Deal
+    activeGameIndex = -1;
+
     // make arrow keys work in game selection browser
     [gameSelectionBrowser setAcceptsArrowKeys:YES], 
 	[gameSelectionBrowser setSendsActionOnArrowKeys:YES];
@@ -184,9 +187,8 @@
     /* nothing to do if already selected */
     if (index == realGameIndex) return;
 
-    /* kill the active game */
-    [[self gameController] endGame:self];
-    
+    /* Selecting a game only shows its options; the game in progress (if
+       any) keeps going until the user presses New Deal. */
     realGameIndex = index;
     [self setGameIndex]; 
 }
@@ -212,20 +214,19 @@
 	setObject:[moduleList realNameAtIndex:realGameIndex] forKey:@"gameType"]; 
 
     // get the game controller (dynamically loads first time)
-    if (!(myController = [self gameController]))
+    if (!(myController = [self selectedGameController]))
     {
         [self installInspector:nullInspector ownedBy:nil];
         return;
     }
-   
+
     // now plug in the inspector
     newInspector = [myController inspector:self];
     if (!newInspector) newInspector = commonInspector;
-    
+
     [self installInspector:newInspector ownedBy:myController];
-    
-    // start a new game
-    [myController startGame:self]; 
+
+    // The game isn't dealt here: see -dealSelectedGame:.
 }
 
 
@@ -277,16 +278,53 @@
 
 - (GameModule*) gameController
 {
+    if (activeGameIndex < 0)
+        return nil;
+    return [self controllerAtGameIndex:activeGameIndex];
+}
+
+
+/*---------------------------------------------------------------------------
+|
+|    - selectedGameController
+|
+|    returns:  (GameModule*) controller for the game selected in the browser
+|
+\---------------------------------------------------------------------------*/
+
+- (GameModule*) selectedGameController
+{
+    return [self controllerAtGameIndex:realGameIndex];
+}
+
+
+/*---------------------------------------------------------------------------
+|
+|    - controllerAtGameIndex:(int)index
+|
+|    returns:  (GameModule*) controller for the game at index in the list
+|
+|----------------------------------------------------------------------------
+|
+|    Dynamically load the game module if necessary.
+|
+\---------------------------------------------------------------------------*/
+
+- (GameModule*) controllerAtGameIndex:(int)index
+{
     GameModule* theController;
-    
-    if (![moduleList controllerAtIndex:realGameIndex])
+
+    if (index < 0 || index >= (int)[moduleList count])
+        return nil;
+
+    if (![moduleList controllerAtIndex:index])
     {
         NSBundle *bundle;
         NSString *name;
         ModuleInfo *mp;
         NSZone *theZone;
-	
-        mp = [moduleList objectAtIndex:realGameIndex];
+
+        mp = [moduleList objectAtIndex:index];
 	
 	// don't try to load if it failed on a previous attempt
 	if ([mp failed])
@@ -315,7 +353,7 @@
 	[mp setController:theController];
     }
 
-    return [moduleList controllerAtIndex:realGameIndex];
+    return [moduleList controllerAtIndex:index];
 }
 
 
@@ -415,7 +453,39 @@
 
 - (void) newGame:sender
 {
-    [[self gameController] startGame:self]; 
+    // Game > New Deal re-deals the game being played; if nothing has been
+    // dealt yet, it deals the game selected in the Game Selection panel.
+    if (activeGameIndex < 0)
+        [self dealSelectedGame:sender];
+    else
+        [[self gameController] startGame:self]; 
+}
+
+
+/*----------------------------------------------------------------------------
+|
+|    - dealSelectedGame:sender
+|
+|-----------------------------------------------------------------------------
+|
+|    Target of the Game Selection panel's New Deal button.  Ends the game
+|    being played if a different game is selected, then deals the selected
+|    game.  Selecting a game in the browser never deals by itself.
+|			
+\----------------------------------------------------------------------------*/
+
+- (void) dealSelectedGame:sender
+{
+    GameModule* selected = [self selectedGameController];
+
+    if (!selected)
+        return;     // the module failed to load
+
+    if (activeGameIndex >= 0 && activeGameIndex != realGameIndex)
+        [[self gameController] endGame:self];
+
+    activeGameIndex = realGameIndex;
+    [selected startGame:self];
 }
 
 
@@ -447,7 +517,29 @@
 
 - (void) showRules:sender
 {
-    [[self gameController] showRules:self]; 
+    // Game > Game Rules shows the rules of the game being played, or of the
+    // selected game if nothing has been dealt yet.
+    GameModule* controller = [self gameController];
+
+    if (!controller)
+        controller = [self selectedGameController];
+    [controller showRules:self]; 
+}
+
+
+/*----------------------------------------------------------------------------
+|
+|    - showSelectedGameRules:sender
+|
+|-----------------------------------------------------------------------------
+|
+|    Target of the Game Selection panel's Rules button.
+|			
+\----------------------------------------------------------------------------*/
+
+- (void) showSelectedGameRules:sender
+{
+    [[self selectedGameController] showRules:self]; 
 }
 
 

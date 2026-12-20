@@ -35,17 +35,6 @@
                             <rect key="frame" x="3" y="3" width="364" height="141"/>
                             <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                             <subviews>
-                                <button verticalHuggingPriority="750" fixedFrame="YES" imageHugsTitle="YES" translatesAutoresizingMaskIntoConstraints="NO" id="12">
-                                    <rect key="frame" x="304" y="5" width="56" height="24"/>
-                                    <autoresizingMask key="autoresizingMask"/>
-                                    <buttonCell key="cell" type="push" title="Rules..." bezelStyle="rounded" alignment="center" borderStyle="border" inset="2" id="83">
-                                        <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
-                                        <font key="font" size="12" name="Helvetica"/>
-                                    </buttonCell>
-                                    <connections>
-                                        <action selector="showRules:" target="-2" id="22"/>
-                                    </connections>
-                                </button>
                                 <box fixedFrame="YES" title="Lifetime" translatesAutoresizingMaskIntoConstraints="NO" id="39">
                                     <rect key="frame" x="10" y="78" width="121" height="58"/>
                                     <autoresizingMask key="autoresizingMask"/>

@@ -88,17 +88,6 @@
                                     </view>
                                     <font key="titleFont" size="12" name="Helvetica-Bold"/>
                                 </box>
-                                <button verticalHuggingPriority="750" fixedFrame="YES" imageHugsTitle="YES" translatesAutoresizingMaskIntoConstraints="NO" id="16">
-                                    <rect key="frame" x="304" y="18" width="56" height="24"/>
-                                    <autoresizingMask key="autoresizingMask"/>
-                                    <buttonCell key="cell" type="push" title="Rules..." bezelStyle="rounded" alignment="center" borderStyle="border" inset="2" id="35">
-                                        <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
-                                        <font key="font" size="12" name="Helvetica"/>
-                                    </buttonCell>
-                                    <connections>
-                                        <action selector="showRules:" target="-2" id="31"/>
-                                    </connections>
-                                </button>
                             </subviews>
                         </view>
                         <font key="titleFont" size="12" name="Helvetica"/>
