@@ -70,6 +70,50 @@ Every build of the app increments the number in
 `CFBundleVersion`. The About window shows it as "Version 4.0 (build N)".
 Commit the file whenever you want to keep the count.
 
+### Linux with GNUstep
+
+Solitaire also builds with GNUstep, from GNUmakefiles that sit beside the
+Xcode projects (Xcode ignores them). Tested on Debian 12 with gcc,
+gnustep-make 2.9, gnustep-base 1.30 and gnustep-gui 0.31.
+
+Install the GNUstep development packages:
+
+```sh
+sudo apt install gnustep-make libgnustep-base-dev libgnustep-gui-dev
+```
+
+Then, from the top of the project:
+
+```sh
+. /usr/share/GNUstep/Makefiles/GNUstep.sh
+make
+openapp "Solitaire App/Solitaire.app"
+```
+
+`make` builds SolitaireKit.framework, the six game bundles and then
+`Solitaire.app`, with the framework and the games copied inside the app as
+on macOS. `make install` installs the app into GNUstep's Applications folder;
+`make clean` removes the build products. The version and build number come
+from the same `BuildNumber.txt`, but a GNUstep build does not increment it.
+
+If you have more than one GNUstep installed, make sure the environment
+(`GNUSTEP_MAKEFILES`, `PATH`, `LD_LIBRARY_PATH`) points at only the one you
+are building with.
+
+Differences on GNUstep:
+
+- Game windows are loaded from the `.xib` files themselves, as GNUstep has
+  no compiled `.nib`s.
+- The rules for Forty Thieves, Klondike, Pyramid, Spider and Tenpile lack the
+  small picture in their text: those xibs are in the older format, whose
+  embedded pictures GNUstep cannot read, so the build leaves them out of its
+  copy (`GNUstep/strip-text-attachments.awk`).
+- A Klondike hint is cleared by the hint overlay itself catching the click,
+  as GNUstep has no event monitors.
+
+Code that differs between the platforms is marked `#ifdef GNUSTEP`; newer
+AppKit names missing from GNUstep are supplied by `GNUstep/GNUstepCompat.h`.
+
 ## Project layout
 
 | Path | What it is |
@@ -79,6 +123,7 @@ Commit the file whenever you want to keep the count.
 | `Games/<Name>/` | One project per game, each building `<Name>.bundle` |
 | `Games/Template/` | A starting point for writing a new game (not bundled in the app) |
 | `Documentation/` | The 1998 developer documentation and the original README |
+| `GNUstep/` | Shared pieces of the GNUstep build: compiler flags, compatibility header |
 
 ## Writing a game
 

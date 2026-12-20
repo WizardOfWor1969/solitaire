@@ -1,0 +1,44 @@
+#
+# Shared GNUstep rules for a Solitaire game bundle. Each game's GNUmakefile
+# sets GAME to its name and includes this file. The Xcode projects are used
+# on macOS; this file is only read by gnustep-make.
+#
+
+ifeq ($(GNUSTEP_MAKEFILES),)
+  GNUSTEP_MAKEFILES := $(shell gnustep-config --variable=GNUSTEP_MAKEFILES 2>/dev/null)
+endif
+ifeq ($(GNUSTEP_MAKEFILES),)
+  $(error GNUSTEP_MAKEFILES is not set; source GNUstep.sh first)
+endif
+
+include $(GNUSTEP_MAKEFILES)/common.make
+
+SOLITAIREKIT_DIR = $(abspath ../../SolitaireKit)
+
+BUNDLE_NAME = $(GAME)
+# The app only loads files ending in .bundle (see SolitaireMore.m).
+BUNDLE_EXTENSION = .bundle
+
+$(GAME)_OBJC_FILES     = $(wildcard $(GAME)/*.m)
+$(GAME)_C_FILES        = $(wildcard $(GAME)/*.c)
+$(GAME)_RESOURCE_FILES = \
+	$(wildcard $(GAME)/*.xib) \
+	$(wildcard $(GAME)/*.tiff) \
+	$(GAME)/Localizable.strings
+
+ADDITIONAL_INCLUDE_DIRS += -I$(SOLITAIREKIT_DIR)/obj/include -I$(GAME)
+include ../../GNUstep/flags.make
+ADDITIONAL_LIB_DIRS     += -L$(SOLITAIREKIT_DIR)/SolitaireKit.framework
+$(GAME)_BUNDLE_LIBS     += -lSolitaireKit
+
+include $(GNUSTEP_MAKEFILES)/bundle.make
+
+# The rules text in the older xibs embeds a picture GNUstep cannot decode;
+# put a copy without it in the bundle (see strip-text-attachments.awk).
+BUNDLE_RULES_XIB = $(GNUSTEP_BUILD_DIR)/$(GAME)$(BUNDLE_EXTENSION)/Resources/Rules.xib
+
+after-all::
+	@if grep -q 'class="NSTextAttachment"' $(GAME)/Rules.xib; then \
+	    awk -f ../../GNUstep/strip-text-attachments.awk $(GAME)/Rules.xib \
+	        > $(BUNDLE_RULES_XIB); \
+	fi

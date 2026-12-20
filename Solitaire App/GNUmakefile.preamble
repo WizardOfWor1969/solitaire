@@ -1,0 +1,9 @@
+ADDITIONAL_INCLUDE_DIRS += -I$(SOLITAIREKIT_DIR)/obj/include -I$(SRC)
+include ../GNUstep/flags.make
+ADDITIONAL_LIB_DIRS     += -L$(SOLITAIREKIT_DIR)/SolitaireKit.framework
+ADDITIONAL_GUI_LIBS     += -lSolitaireKit
+
+# SolitaireKit.framework is copied into the app, the way Xcode embeds it,
+# so the app runs from the build tree or wherever it is installed.
+EMBEDDED_KIT_LIB_DIR = Frameworks/SolitaireKit.framework/Versions/Current
+ADDITIONAL_LDFLAGS += -Wl,-rpath,'$$ORIGIN/$(EMBEDDED_KIT_LIB_DIR)'

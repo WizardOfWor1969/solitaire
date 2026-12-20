@@ -1,0 +1,8 @@
+# GNUstep build products (see GNUmakefile)
+/SolitaireKit/obj/
+/SolitaireKit/SolitaireKit.framework/
+/SolitaireKit/derived_src/
+/Games/*/obj/
+/Games/*/*.bundle/
+/Solitaire App/obj/
+/Solitaire App/Solitaire.app/

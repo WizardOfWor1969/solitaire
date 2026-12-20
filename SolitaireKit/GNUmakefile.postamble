@@ -1,0 +1,13 @@
+# Each flat header is copied from whichever source directory holds it.
+vpath %.h $(SRC) $(CARDSET) $(UNDO) $(RDEGLUE) $(RDEUTILS)
+
+$(SOLITAIREKIT_HEADER_DIR)/%.h: %.h
+	@mkdir -p $(dir $@)
+	@cp -p $< $@
+
+# The framework's own sources import <SolitaireKit/...>, so the flat
+# headers must exist before anything is compiled.
+before-all:: $(addprefix $(SOLITAIREKIT_HEADER_DIR)/,$(notdir $(PUBLIC_HEADERS)))
+
+after-clean::
+	rm -rf $(SOLITAIREKIT_INCLUDE_DIR)

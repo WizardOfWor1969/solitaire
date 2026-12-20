@@ -1,0 +1,20 @@
+#
+# The sources import <SolitaireKit/Foo.h>, but the headers are spread over
+# several directories. Copy them into one flat SolitaireKit/ directory that
+# this framework, the games and the app all put on their include path.
+#
+
+SOLITAIREKIT_INCLUDE_DIR = $(abspath $(GNUSTEP_BUILD_DIR))/obj/include
+SOLITAIREKIT_HEADER_DIR  = $(SOLITAIREKIT_INCLUDE_DIR)/SolitaireKit
+
+ADDITIONAL_INCLUDE_DIRS += -I$(SOLITAIREKIT_INCLUDE_DIR) \
+	-I$(SRC) -I$(CARDSET) -I$(UNDO) -I$(RDEGLUE) -I$(RDEUTILS)
+
+include ../GNUstep/flags.make
+
+SolitaireKit_HEADER_FILES = $(notdir $(PUBLIC_HEADERS))
+SolitaireKit_HEADER_FILES_DIR = $(SOLITAIREKIT_HEADER_DIR)
+
+# On macOS, Cocoa pulls in IOKit, which defines the NX_*MASK event constants;
+# on GNUstep they come only from the glue's own constants header.
+$(RDEGLUE)/RDECocoaGlue_Window.m_FILE_FLAGS = -include RDECocoaGlue_Constants.h

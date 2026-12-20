@@ -1,0 +1,10 @@
+APP_WRAPPER  = $(GNUSTEP_BUILD_DIR)/$(APP_NAME).$(APP_EXTENSION)
+VERSION_PLIST = $(GNUSTEP_OBJ_DIR)/Version.plist
+
+after-all::
+	@rm -rf $(APP_WRAPPER)/Frameworks
+	@mkdir -p $(APP_WRAPPER)/Frameworks
+	@cp -a $(SOLITAIREKIT_DIR)/SolitaireKit.framework $(APP_WRAPPER)/Frameworks/
+	@# Same version and build number that Xcode puts in the Mac app.
+	@echo '{ CFBundleShortVersionString = "4.0"; CFBundleVersion = "$(strip $(shell cat BuildNumber.txt))"; }' > $(VERSION_PLIST)
+	@plmerge $(APP_WRAPPER)/Resources/Info-gnustep.plist $(VERSION_PLIST)
