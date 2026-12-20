@@ -191,6 +191,7 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = 1BC8A99B294BC3A4003E5C63 /* Build configuration list for PBXNativeTarget "Solitaire" */;
 			buildPhases = (
+				1BAC00000000000000000003 /* Increment Build Number */,
 				1BC8A986294BC39C003E5C63 /* Sources */,
 				1BC8A987294BC39C003E5C63 /* Frameworks */,
 				1BC8A988294BC39C003E5C63 /* Resources */,
@@ -267,6 +268,30 @@
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		1BAC00000000000000000003 /* Increment Build Number */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+			);
+			name = "Increment Build Number";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/BuildNumber.h",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "# Bump the build number on every build. Info.plist is preprocessed with\n# the header written here, so CFBundleVersion = BUILD_NUMBER picks it up.\n# The counter lives in BuildNumber.txt next to the project; commit it.\nset -e\nCOUNTER=\"${SRCROOT}/BuildNumber.txt\"\nN=$(( $(cat \"${COUNTER}\" 2>/dev/null || echo 0) + 1 ))\necho \"${N}\" > \"${COUNTER}\"\nmkdir -p \"${DERIVED_FILE_DIR}\"\necho \"#define BUILD_NUMBER ${N}\" > \"${DERIVED_FILE_DIR}/BuildNumber.h\"\necho \"Build number ${N}\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
 		1BC8A986294BC39C003E5C63 /* Sources */ = {
@@ -456,6 +481,8 @@
 					"$(PROJECT_DIR)",
 				);
 				INFOPLIST_FILE = Solitaire/Info.plist;
+				INFOPLIST_PREFIX_HEADER = "$(DERIVED_FILE_DIR)/BuildNumber.h";
+				INFOPLIST_PREPROCESS = YES;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/../Frameworks",
@@ -481,6 +508,8 @@
 					"$(PROJECT_DIR)",
 				);
 				INFOPLIST_FILE = Solitaire/Info.plist;
+				INFOPLIST_PREFIX_HEADER = "$(DERIVED_FILE_DIR)/BuildNumber.h";
+				INFOPLIST_PREPROCESS = YES;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/../Frameworks",

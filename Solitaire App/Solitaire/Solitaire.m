@@ -564,6 +564,19 @@
         [NSBundle loadNibNamed:@"Info.nib" owner:self];
 
 	[infoPanel setFrameAutosaveName:@"InfoPanel"];
+
+        // Fill in "Version x (build n)" from Info.plist, so the panel always
+        // matches CFBundleShortVersionString and the per-build CFBundleVersion.
+        NSDictionary *info = [[NSBundle mainBundle] infoDictionary];
+        NSString *version = [NSString stringWithFormat:@"Version %@ (build %@)",
+            [info objectForKey:@"CFBundleShortVersionString"],
+            [info objectForKey:@"CFBundleVersion"]];
+        for (NSView *view in [[infoPanel contentView] subviews])
+        {
+            if ([view isKindOfClass:[NSTextField class]] &&
+                [[(NSTextField *)view stringValue] hasPrefix:@"Version"])
+                [(NSTextField *)view setStringValue:version];
+        }
     }
     [infoPanel makeKeyAndOrderFront:nil]; 
 }
