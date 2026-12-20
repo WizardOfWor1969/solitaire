@@ -147,7 +147,8 @@ static NSColor * convertStringToColor(NSString *aString)
     NSArray* values;
     NSArray* keys;
 
-    values = [NSArray arrayWithObjects:@"0.0 0.2 0.1333", @"0", @"0", @"1", @"", nil];
+    // Large cards by default: small ones are too small on modern high-resolution displays.
+    values = [NSArray arrayWithObjects:@"0.0 0.2 0.1333", [NSString stringWithFormat:@"%d", CS_LARGE], @"0", @"1", @"", nil];
     keys = [NSArray arrayWithObjects:@"backgroundColor", @"cardSize", @"cardBack", @"preDrawCards", @"imageFileName", nil];
     defaultsDictionary = [NSDictionary dictionaryWithObjects:values forKeys:keys];
 
@@ -201,7 +202,7 @@ static NSColor * convertStringToColor(NSString *aString)
 {
     [backgroundColorWell setColor:[NSColor colorWithCalibratedRed:0.0
        	green:51.0/255.0 blue:34.0/255.0 alpha:1.0]];
-    [cardSizeMatrix selectCellWithTag:CS_SMALL];
+    [cardSizeMatrix selectCellWithTag:CS_LARGE];
     [cardBackMatrix selectCellWithTag:CS_DEFAULT];
     [self saveColor:self];
     [self saveCardSize:self];
