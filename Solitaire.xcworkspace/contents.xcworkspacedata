@@ -8,6 +8,24 @@
       location = "group:Games/Klondike/Klondike.xcodeproj">
    </FileRef>
    <FileRef
+      location = "group:Games/FortyThieves/FortyThieves.xcodeproj">
+   </FileRef>
+   <FileRef
+      location = "group:Games/FreezeL/FreezeL.xcodeproj">
+   </FileRef>
+   <FileRef
+      location = "group:Games/Pyramid/Pyramid.xcodeproj">
+   </FileRef>
+   <FileRef
+      location = "group:Games/Spider/Spider.xcodeproj">
+   </FileRef>
+   <FileRef
+      location = "group:Games/Tenpile/Tenpile.xcodeproj">
+   </FileRef>
+   <FileRef
+      location = "group:Games/Template/Template.xcodeproj">
+   </FileRef>
+   <FileRef
       location = "group:Solitaire App/Solitaire.xcodeproj">
    </FileRef>
 </Workspace>

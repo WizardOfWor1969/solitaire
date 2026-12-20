@@ -1,0 +1,246 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 50;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		AE9F492ED687E0970AD6CE65 /* Template.m in Sources */ = {isa = PBXBuildFile; fileRef = 271614350BA85A18152251B6 /* Template.m */; };
+		93AD42D54C774965B79BC913 /* TemplatePrefs.m in Sources */ = {isa = PBXBuildFile; fileRef = ED6EFE89A58E1DE36DC4BBBD /* TemplatePrefs.m */; };
+		4618AF3E042700E2DB51005B /* Engine.xib in Resources */ = {isa = PBXBuildFile; fileRef = FDBCD4CBB41FA43B1E157EEC /* Engine.xib */; };
+		5DA5520155BB8D82CD9A7536 /* LargeGame.xib in Resources */ = {isa = PBXBuildFile; fileRef = 25F424E53F6920757DDE31EC /* LargeGame.xib */; };
+		5E06ECE086F32E8BE0C6BD14 /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = 592FEE80B2281257527F51A5 /* Localizable.strings */; };
+		CB18AFEC73E849FE1D9CB532 /* Rules.xib in Resources */ = {isa = PBXBuildFile; fileRef = 08E670DB74308E7AD3FA57D0 /* Rules.xib */; };
+		1349E383F3139C84546BDBAE /* SmallGame.xib in Resources */ = {isa = PBXBuildFile; fileRef = 27339162B82700C6171BA054 /* SmallGame.xib */; };
+		3A4149CF6BFD1F62A50690C5 /* SolitaireKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 7AE17D5B4840295783F6B59C /* SolitaireKit.framework */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		6A5EDE6EACA7E8C8AFBE7E37 /* Template.bundle */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = Template.bundle; sourceTree = BUILT_PRODUCTS_DIR; };
+		FDBCD4CBB41FA43B1E157EEC /* Engine.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; path = Engine.xib; sourceTree = "<group>"; };
+		AE0400C98F68E3C0F7D8609A /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		25F424E53F6920757DDE31EC /* LargeGame.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; path = LargeGame.xib; sourceTree = "<group>"; };
+		592FEE80B2281257527F51A5 /* Localizable.strings */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.strings; path = Localizable.strings; sourceTree = "<group>"; };
+		08E670DB74308E7AD3FA57D0 /* Rules.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; path = Rules.xib; sourceTree = "<group>"; };
+		27339162B82700C6171BA054 /* SmallGame.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; path = SmallGame.xib; sourceTree = "<group>"; };
+		BB0690AD64EE17771B38F258 /* Template.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = Template.h; sourceTree = "<group>"; };
+		271614350BA85A18152251B6 /* Template.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = Template.m; sourceTree = "<group>"; };
+		C7D6742994357C326514CCEA /* TemplatePrefs.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = TemplatePrefs.h; sourceTree = "<group>"; };
+		ED6EFE89A58E1DE36DC4BBBD /* TemplatePrefs.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = TemplatePrefs.m; sourceTree = "<group>"; };
+		FE7E6379EFC726AEC430D21B /* localstrings.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = localstrings.h; sourceTree = "<group>"; };
+		7AE17D5B4840295783F6B59C /* SolitaireKit.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; path = SolitaireKit.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		30A1A9B2C172D7503D957A57 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3A4149CF6BFD1F62A50690C5 /* SolitaireKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		F5402B06B80B2E6C0115D660 = {
+			isa = PBXGroup;
+			children = (
+				7AE17D5B4840295783F6B59C /* SolitaireKit.framework */,
+				83339CE4195FA0A29BBC183A /* Template */,
+				412DF519AA0BB33C3778DE03 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		412DF519AA0BB33C3778DE03 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				6A5EDE6EACA7E8C8AFBE7E37 /* Template.bundle */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		83339CE4195FA0A29BBC183A /* Template */ = {
+			isa = PBXGroup;
+			children = (
+				FDBCD4CBB41FA43B1E157EEC /* Engine.xib */,
+				AE0400C98F68E3C0F7D8609A /* Info.plist */,
+				25F424E53F6920757DDE31EC /* LargeGame.xib */,
+				592FEE80B2281257527F51A5 /* Localizable.strings */,
+				08E670DB74308E7AD3FA57D0 /* Rules.xib */,
+				27339162B82700C6171BA054 /* SmallGame.xib */,
+				BB0690AD64EE17771B38F258 /* Template.h */,
+				271614350BA85A18152251B6 /* Template.m */,
+				C7D6742994357C326514CCEA /* TemplatePrefs.h */,
+				ED6EFE89A58E1DE36DC4BBBD /* TemplatePrefs.m */,
+				FE7E6379EFC726AEC430D21B /* localstrings.h */,
+			);
+			path = Template;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		25AEC646099878CD965FFCE0 /* Template */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 9288EC52D8CFD271D0F5E289 /* Build configuration list for PBXNativeTarget "Template" */;
+			buildPhases = (
+				DC78464C9A1FAD11FA536A7C /* Sources */,
+				30A1A9B2C172D7503D957A57 /* Frameworks */,
+				074693C0755D2E1AAAC17D5A /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Template;
+			productName = Template;
+			productReference = 6A5EDE6EACA7E8C8AFBE7E37 /* Template.bundle */;
+			productType = "com.apple.product-type.bundle";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		8BD89619AA2249CC2E32B26B /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastUpgradeCheck = 1420;
+			};
+			buildConfigurationList = 11DBC00A4F67E868AD17CF7B /* Build configuration list for PBXProject "Template" */;
+			compatibilityVersion = "Xcode 9.3";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = F5402B06B80B2E6C0115D660;
+			productRefGroup = 412DF519AA0BB33C3778DE03 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				25AEC646099878CD965FFCE0 /* Template */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		074693C0755D2E1AAAC17D5A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4618AF3E042700E2DB51005B /* Engine.xib in Resources */,
+				5DA5520155BB8D82CD9A7536 /* LargeGame.xib in Resources */,
+				5E06ECE086F32E8BE0C6BD14 /* Localizable.strings in Resources */,
+				CB18AFEC73E849FE1D9CB532 /* Rules.xib in Resources */,
+				1349E383F3139C84546BDBAE /* SmallGame.xib in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		DC78464C9A1FAD11FA536A7C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AE9F492ED687E0970AD6CE65 /* Template.m in Sources */,
+				93AD42D54C774965B79BC913 /* TemplatePrefs.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		4A409DE3976CC30273D29A70 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				MACOSX_DEPLOYMENT_TARGET = 10.15;
+				SDKROOT = macosx;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				ONLY_ACTIVE_ARCH = YES;
+			};
+			name = Debug;
+		};
+		3BCA6E641FCCFB826F9BE22B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				MACOSX_DEPLOYMENT_TARGET = 10.15;
+				SDKROOT = macosx;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+			};
+			name = Release;
+		};
+		BB3BA653A0AD118EAFCCBE59 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				DEVELOPMENT_TEAM = "";
+				INFOPLIST_FILE = Template/Info.plist;
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Bundles";
+				PRODUCT_BUNDLE_IDENTIFIER = org.nextstep-solitaire.Template;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				WRAPPER_EXTENSION = bundle;
+			};
+			name = Debug;
+		};
+		7CB9117E687F2236F51956F4 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				DEVELOPMENT_TEAM = "";
+				INFOPLIST_FILE = Template/Info.plist;
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Bundles";
+				PRODUCT_BUNDLE_IDENTIFIER = org.nextstep-solitaire.Template;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				WRAPPER_EXTENSION = bundle;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		11DBC00A4F67E868AD17CF7B /* Build configuration list for PBXProject "Template" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4A409DE3976CC30273D29A70 /* Debug */,
+				3BCA6E641FCCFB826F9BE22B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		9288EC52D8CFD271D0F5E289 /* Build configuration list for PBXNativeTarget "Template" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BB3BA653A0AD118EAFCCBE59 /* Debug */,
+				7CB9117E687F2236F51956F4 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 8BD89619AA2249CC2E32B26B /* Project object */;
+}

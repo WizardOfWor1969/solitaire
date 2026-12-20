@@ -1,0 +1,264 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 50;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		26106C57BC744FB234755B53 /* Spider.m in Sources */ = {isa = PBXBuildFile; fileRef = 624542A1D4D47A694CF8CE79 /* Spider.m */; };
+		F28F5DB5F36B4A9474250F22 /* SpiderDrawDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = 7439C4E025DF95C381C6659C /* SpiderDrawDelegate.m */; };
+		8A5DCD10B0A8F11DB16B3488 /* SpiderGameDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = 31DD6EBA3F99D6B26B86F152 /* SpiderGameDelegate.m */; };
+		A8457E99095C0C53397C944A /* SpiderPrefs.m in Sources */ = {isa = PBXBuildFile; fileRef = 2B280002B7CC3179395DE007 /* SpiderPrefs.m */; };
+		10096A49D81DB4A7C74DCB87 /* SpiderSuitDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = 70D46408989BF672EDA1B291 /* SpiderSuitDelegate.m */; };
+		D5C38B3A38941BF90CC2AAD7 /* Engine.xib in Resources */ = {isa = PBXBuildFile; fileRef = 7F695563638C4F8D1857D196 /* Engine.xib */; };
+		60D09D82EC75764DB801FDA8 /* LargeGame.xib in Resources */ = {isa = PBXBuildFile; fileRef = E30B5D3945DC7A1DBE0A0A97 /* LargeGame.xib */; };
+		4A1739E0367C876B29E5A368 /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = 5A3FA6EAB9EC7CA5D498BCAB /* Localizable.strings */; };
+		514680AF87CB8AE75E449C31 /* Rules.xib in Resources */ = {isa = PBXBuildFile; fileRef = 28EE85DF7BE85443B6F9911C /* Rules.xib */; };
+		0B607039194EF24E6030BCA3 /* SmallGame.xib in Resources */ = {isa = PBXBuildFile; fileRef = 263A678A778647342807CB56 /* SmallGame.xib */; };
+		EA50F890A35568A44DDCCD34 /* SolitaireKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 79738EE852A2687FC84634FE /* SolitaireKit.framework */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		439D3F6B9E55574737BF3089 /* Spider.bundle */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = Spider.bundle; sourceTree = BUILT_PRODUCTS_DIR; };
+		7F695563638C4F8D1857D196 /* Engine.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; path = Engine.xib; sourceTree = "<group>"; };
+		820197DFF46512AD8EA3E4B0 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		E30B5D3945DC7A1DBE0A0A97 /* LargeGame.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; path = LargeGame.xib; sourceTree = "<group>"; };
+		5A3FA6EAB9EC7CA5D498BCAB /* Localizable.strings */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.strings; path = Localizable.strings; sourceTree = "<group>"; };
+		28EE85DF7BE85443B6F9911C /* Rules.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; path = Rules.xib; sourceTree = "<group>"; };
+		263A678A778647342807CB56 /* SmallGame.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; path = SmallGame.xib; sourceTree = "<group>"; };
+		44B5D304824C1F6E93AB9E8C /* Spider.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = Spider.h; sourceTree = "<group>"; };
+		624542A1D4D47A694CF8CE79 /* Spider.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = Spider.m; sourceTree = "<group>"; };
+		304F9127883523C2D4518268 /* SpiderDrawDelegate.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = SpiderDrawDelegate.h; sourceTree = "<group>"; };
+		7439C4E025DF95C381C6659C /* SpiderDrawDelegate.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = SpiderDrawDelegate.m; sourceTree = "<group>"; };
+		15438597A89DFE07D012D651 /* SpiderGameDelegate.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = SpiderGameDelegate.h; sourceTree = "<group>"; };
+		31DD6EBA3F99D6B26B86F152 /* SpiderGameDelegate.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = SpiderGameDelegate.m; sourceTree = "<group>"; };
+		EB663C7DC44ACB6CBB7B3573 /* SpiderPrefs.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = SpiderPrefs.h; sourceTree = "<group>"; };
+		2B280002B7CC3179395DE007 /* SpiderPrefs.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = SpiderPrefs.m; sourceTree = "<group>"; };
+		7207D490B2A98C1D5C234B26 /* SpiderSuitDelegate.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = SpiderSuitDelegate.h; sourceTree = "<group>"; };
+		70D46408989BF672EDA1B291 /* SpiderSuitDelegate.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = SpiderSuitDelegate.m; sourceTree = "<group>"; };
+		9BE901A9BBA0EC889AF7832E /* localstrings.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = localstrings.h; sourceTree = "<group>"; };
+		79738EE852A2687FC84634FE /* SolitaireKit.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; path = SolitaireKit.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A49C9229F3860DB3E482CE87 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				EA50F890A35568A44DDCCD34 /* SolitaireKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		071B534B3C6E49036EDBAF56 = {
+			isa = PBXGroup;
+			children = (
+				79738EE852A2687FC84634FE /* SolitaireKit.framework */,
+				8F09BEF5A0C6F180EE1F741A /* Spider */,
+				CB49B02F4E3071B94317445D /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		CB49B02F4E3071B94317445D /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				439D3F6B9E55574737BF3089 /* Spider.bundle */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		8F09BEF5A0C6F180EE1F741A /* Spider */ = {
+			isa = PBXGroup;
+			children = (
+				7F695563638C4F8D1857D196 /* Engine.xib */,
+				820197DFF46512AD8EA3E4B0 /* Info.plist */,
+				E30B5D3945DC7A1DBE0A0A97 /* LargeGame.xib */,
+				5A3FA6EAB9EC7CA5D498BCAB /* Localizable.strings */,
+				28EE85DF7BE85443B6F9911C /* Rules.xib */,
+				263A678A778647342807CB56 /* SmallGame.xib */,
+				44B5D304824C1F6E93AB9E8C /* Spider.h */,
+				624542A1D4D47A694CF8CE79 /* Spider.m */,
+				304F9127883523C2D4518268 /* SpiderDrawDelegate.h */,
+				7439C4E025DF95C381C6659C /* SpiderDrawDelegate.m */,
+				15438597A89DFE07D012D651 /* SpiderGameDelegate.h */,
+				31DD6EBA3F99D6B26B86F152 /* SpiderGameDelegate.m */,
+				EB663C7DC44ACB6CBB7B3573 /* SpiderPrefs.h */,
+				2B280002B7CC3179395DE007 /* SpiderPrefs.m */,
+				7207D490B2A98C1D5C234B26 /* SpiderSuitDelegate.h */,
+				70D46408989BF672EDA1B291 /* SpiderSuitDelegate.m */,
+				9BE901A9BBA0EC889AF7832E /* localstrings.h */,
+			);
+			path = Spider;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		1C5DF00FF15DE5C09352BED6 /* Spider */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D8D771CA4001F81DBA88B8ED /* Build configuration list for PBXNativeTarget "Spider" */;
+			buildPhases = (
+				B20895C755E653FC5C1C138D /* Sources */,
+				A49C9229F3860DB3E482CE87 /* Frameworks */,
+				02652DC5D2FCE4D492C8358B /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Spider;
+			productName = Spider;
+			productReference = 439D3F6B9E55574737BF3089 /* Spider.bundle */;
+			productType = "com.apple.product-type.bundle";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A2D2B39B4106C7EE6BA0E3D8 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastUpgradeCheck = 1420;
+			};
+			buildConfigurationList = C84C56DC9C2D777BD6FB568C /* Build configuration list for PBXProject "Spider" */;
+			compatibilityVersion = "Xcode 9.3";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 071B534B3C6E49036EDBAF56;
+			productRefGroup = CB49B02F4E3071B94317445D /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				1C5DF00FF15DE5C09352BED6 /* Spider */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		02652DC5D2FCE4D492C8358B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D5C38B3A38941BF90CC2AAD7 /* Engine.xib in Resources */,
+				60D09D82EC75764DB801FDA8 /* LargeGame.xib in Resources */,
+				4A1739E0367C876B29E5A368 /* Localizable.strings in Resources */,
+				514680AF87CB8AE75E449C31 /* Rules.xib in Resources */,
+				0B607039194EF24E6030BCA3 /* SmallGame.xib in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		B20895C755E653FC5C1C138D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				26106C57BC744FB234755B53 /* Spider.m in Sources */,
+				F28F5DB5F36B4A9474250F22 /* SpiderDrawDelegate.m in Sources */,
+				8A5DCD10B0A8F11DB16B3488 /* SpiderGameDelegate.m in Sources */,
+				A8457E99095C0C53397C944A /* SpiderPrefs.m in Sources */,
+				10096A49D81DB4A7C74DCB87 /* SpiderSuitDelegate.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		8FA236AAD15A2BFD212142A3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				MACOSX_DEPLOYMENT_TARGET = 10.15;
+				SDKROOT = macosx;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				ONLY_ACTIVE_ARCH = YES;
+			};
+			name = Debug;
+		};
+		B33D398291489311245ED279 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				MACOSX_DEPLOYMENT_TARGET = 10.15;
+				SDKROOT = macosx;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+			};
+			name = Release;
+		};
+		AC727DEBF27DA83C57EEB79F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				DEVELOPMENT_TEAM = "";
+				INFOPLIST_FILE = Spider/Info.plist;
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Bundles";
+				PRODUCT_BUNDLE_IDENTIFIER = org.nextstep-solitaire.Spider;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				WRAPPER_EXTENSION = bundle;
+			};
+			name = Debug;
+		};
+		F4711CB0A8D79689A70EC2AE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				DEVELOPMENT_TEAM = "";
+				INFOPLIST_FILE = Spider/Info.plist;
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Bundles";
+				PRODUCT_BUNDLE_IDENTIFIER = org.nextstep-solitaire.Spider;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				WRAPPER_EXTENSION = bundle;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		C84C56DC9C2D777BD6FB568C /* Build configuration list for PBXProject "Spider" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8FA236AAD15A2BFD212142A3 /* Debug */,
+				B33D398291489311245ED279 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D8D771CA4001F81DBA88B8ED /* Build configuration list for PBXNativeTarget "Spider" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AC727DEBF27DA83C57EEB79F /* Debug */,
+				F4711CB0A8D79689A70EC2AE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = A2D2B39B4106C7EE6BA0E3D8 /* Project object */;
+}

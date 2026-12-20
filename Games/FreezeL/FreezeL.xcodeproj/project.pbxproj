@@ -1,0 +1,268 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 50;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		CFADDC510A80A14AB3E022AB /* FreezeL.m in Sources */ = {isa = PBXBuildFile; fileRef = 0B64A3298BB461EA8606C4AD /* FreezeL.m */; };
+		436F7C7D59343FAC64276254 /* FreezeLGameDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = 798A43F14843CF390C140CF2 /* FreezeLGameDelegate.m */; };
+		CD29CDCFA5B16AA4CB657825 /* FreezeLPrefs.m in Sources */ = {isa = PBXBuildFile; fileRef = 34BE374327C41ED581C3BAA4 /* FreezeLPrefs.m */; };
+		5948BE5F77FA41BD7AF3C6DF /* FreezeLSuitDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = 9304ACCE0E5AC469AC003DE0 /* FreezeLSuitDelegate.m */; };
+		C757A4E5DD5547FC37E78014 /* FreezeLTempDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = 53ACCAB3292F096CDAD2E84E /* FreezeLTempDelegate.m */; };
+		6B59A13A058931C19E61B41A /* Engine.xib in Resources */ = {isa = PBXBuildFile; fileRef = 7DFDD1656D739398643FD962 /* Engine.xib */; };
+		F72F4670D107199115F6E976 /* LargeGame.xib in Resources */ = {isa = PBXBuildFile; fileRef = 847806A2E4F3BA575971A2EA /* LargeGame.xib */; };
+		C9FF99AB477A2B317FAB33FD /* Layout.tiff in Resources */ = {isa = PBXBuildFile; fileRef = 88C612CAD49F5368193251D9 /* Layout.tiff */; };
+		21CF2900ED300AC63658E26F /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = 1E47E72C76DF2BF4E2B99606 /* Localizable.strings */; };
+		1A2077CF340DC330B4046DAA /* Rules.xib in Resources */ = {isa = PBXBuildFile; fileRef = E38BB593B7850B8C47BB68EB /* Rules.xib */; };
+		B5FB2750E9E4B2514737F6A4 /* SmallGame.xib in Resources */ = {isa = PBXBuildFile; fileRef = 5A5A0B21B634C8DC3DD8D270 /* SmallGame.xib */; };
+		14748E524577AB70B385D66F /* SolitaireKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = F38228F029CEAD80B7CC948E /* SolitaireKit.framework */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		8456AA1BB7E91C3EBD4F53C5 /* FreezeL.bundle */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = FreezeL.bundle; sourceTree = BUILT_PRODUCTS_DIR; };
+		7DFDD1656D739398643FD962 /* Engine.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; path = Engine.xib; sourceTree = "<group>"; };
+		6C7DA7283CC8501B45769D62 /* FreezeL.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = FreezeL.h; sourceTree = "<group>"; };
+		0B64A3298BB461EA8606C4AD /* FreezeL.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = FreezeL.m; sourceTree = "<group>"; };
+		CC0DDCCFCE021C5FB18867F9 /* FreezeLGameDelegate.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = FreezeLGameDelegate.h; sourceTree = "<group>"; };
+		798A43F14843CF390C140CF2 /* FreezeLGameDelegate.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = FreezeLGameDelegate.m; sourceTree = "<group>"; };
+		9DFF444B0E599D134A0DE5F4 /* FreezeLPrefs.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = FreezeLPrefs.h; sourceTree = "<group>"; };
+		34BE374327C41ED581C3BAA4 /* FreezeLPrefs.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = FreezeLPrefs.m; sourceTree = "<group>"; };
+		AEB0386BA7AA8692975AE38F /* FreezeLSuitDelegate.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = FreezeLSuitDelegate.h; sourceTree = "<group>"; };
+		9304ACCE0E5AC469AC003DE0 /* FreezeLSuitDelegate.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = FreezeLSuitDelegate.m; sourceTree = "<group>"; };
+		8FDD240877575D4E126EF712 /* FreezeLTempDelegate.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = FreezeLTempDelegate.h; sourceTree = "<group>"; };
+		53ACCAB3292F096CDAD2E84E /* FreezeLTempDelegate.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = FreezeLTempDelegate.m; sourceTree = "<group>"; };
+		79CDDCBA59B6A24D91DAC7D7 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		847806A2E4F3BA575971A2EA /* LargeGame.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; path = LargeGame.xib; sourceTree = "<group>"; };
+		88C612CAD49F5368193251D9 /* Layout.tiff */ = {isa = PBXFileReference; lastKnownFileType = image.tiff; path = Layout.tiff; sourceTree = "<group>"; };
+		1E47E72C76DF2BF4E2B99606 /* Localizable.strings */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.strings; path = Localizable.strings; sourceTree = "<group>"; };
+		E38BB593B7850B8C47BB68EB /* Rules.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; path = Rules.xib; sourceTree = "<group>"; };
+		5A5A0B21B634C8DC3DD8D270 /* SmallGame.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; path = SmallGame.xib; sourceTree = "<group>"; };
+		7363E43E16874A38B7429970 /* localstrings.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = localstrings.h; sourceTree = "<group>"; };
+		F38228F029CEAD80B7CC948E /* SolitaireKit.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; path = SolitaireKit.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		77407DE9E89E73865114D195 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				14748E524577AB70B385D66F /* SolitaireKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		04BC68C5ED1CE0B48570F012 = {
+			isa = PBXGroup;
+			children = (
+				F38228F029CEAD80B7CC948E /* SolitaireKit.framework */,
+				7CDC3384520CBD76C89AC1FC /* FreezeL */,
+				7FD347DF530876B399C3832A /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		7FD347DF530876B399C3832A /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				8456AA1BB7E91C3EBD4F53C5 /* FreezeL.bundle */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		7CDC3384520CBD76C89AC1FC /* FreezeL */ = {
+			isa = PBXGroup;
+			children = (
+				7DFDD1656D739398643FD962 /* Engine.xib */,
+				6C7DA7283CC8501B45769D62 /* FreezeL.h */,
+				0B64A3298BB461EA8606C4AD /* FreezeL.m */,
+				CC0DDCCFCE021C5FB18867F9 /* FreezeLGameDelegate.h */,
+				798A43F14843CF390C140CF2 /* FreezeLGameDelegate.m */,
+				9DFF444B0E599D134A0DE5F4 /* FreezeLPrefs.h */,
+				34BE374327C41ED581C3BAA4 /* FreezeLPrefs.m */,
+				AEB0386BA7AA8692975AE38F /* FreezeLSuitDelegate.h */,
+				9304ACCE0E5AC469AC003DE0 /* FreezeLSuitDelegate.m */,
+				8FDD240877575D4E126EF712 /* FreezeLTempDelegate.h */,
+				53ACCAB3292F096CDAD2E84E /* FreezeLTempDelegate.m */,
+				79CDDCBA59B6A24D91DAC7D7 /* Info.plist */,
+				847806A2E4F3BA575971A2EA /* LargeGame.xib */,
+				88C612CAD49F5368193251D9 /* Layout.tiff */,
+				1E47E72C76DF2BF4E2B99606 /* Localizable.strings */,
+				E38BB593B7850B8C47BB68EB /* Rules.xib */,
+				5A5A0B21B634C8DC3DD8D270 /* SmallGame.xib */,
+				7363E43E16874A38B7429970 /* localstrings.h */,
+			);
+			path = FreezeL;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		7FBE6B3B67B5E422CD7D8D5A /* FreezeL */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 9B6380615E55FDCF5C1CCE11 /* Build configuration list for PBXNativeTarget "FreezeL" */;
+			buildPhases = (
+				6B410DAFECEA8A0C07728719 /* Sources */,
+				77407DE9E89E73865114D195 /* Frameworks */,
+				718AA3AB06B955AEB8B36DB6 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = FreezeL;
+			productName = FreezeL;
+			productReference = 8456AA1BB7E91C3EBD4F53C5 /* FreezeL.bundle */;
+			productType = "com.apple.product-type.bundle";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		B43E74E371EA2F7358D98360 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastUpgradeCheck = 1420;
+			};
+			buildConfigurationList = A0C5648BD62AB26D8C6EFE6C /* Build configuration list for PBXProject "FreezeL" */;
+			compatibilityVersion = "Xcode 9.3";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 04BC68C5ED1CE0B48570F012;
+			productRefGroup = 7FD347DF530876B399C3832A /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				7FBE6B3B67B5E422CD7D8D5A /* FreezeL */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		718AA3AB06B955AEB8B36DB6 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6B59A13A058931C19E61B41A /* Engine.xib in Resources */,
+				F72F4670D107199115F6E976 /* LargeGame.xib in Resources */,
+				C9FF99AB477A2B317FAB33FD /* Layout.tiff in Resources */,
+				21CF2900ED300AC63658E26F /* Localizable.strings in Resources */,
+				1A2077CF340DC330B4046DAA /* Rules.xib in Resources */,
+				B5FB2750E9E4B2514737F6A4 /* SmallGame.xib in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		6B410DAFECEA8A0C07728719 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CFADDC510A80A14AB3E022AB /* FreezeL.m in Sources */,
+				436F7C7D59343FAC64276254 /* FreezeLGameDelegate.m in Sources */,
+				CD29CDCFA5B16AA4CB657825 /* FreezeLPrefs.m in Sources */,
+				5948BE5F77FA41BD7AF3C6DF /* FreezeLSuitDelegate.m in Sources */,
+				C757A4E5DD5547FC37E78014 /* FreezeLTempDelegate.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		E6B279E47E28214C6F3368B6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				MACOSX_DEPLOYMENT_TARGET = 10.15;
+				SDKROOT = macosx;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				ONLY_ACTIVE_ARCH = YES;
+			};
+			name = Debug;
+		};
+		1518F592B9C68167C9D6E67B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				MACOSX_DEPLOYMENT_TARGET = 10.15;
+				SDKROOT = macosx;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+			};
+			name = Release;
+		};
+		934DBFE37F19BD5E95BF398F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				DEVELOPMENT_TEAM = "";
+				INFOPLIST_FILE = FreezeL/Info.plist;
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Bundles";
+				PRODUCT_BUNDLE_IDENTIFIER = org.nextstep-solitaire.FreezeL;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				WRAPPER_EXTENSION = bundle;
+			};
+			name = Debug;
+		};
+		EE8873DCCC0DA2B033EF789A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				DEVELOPMENT_TEAM = "";
+				INFOPLIST_FILE = FreezeL/Info.plist;
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Bundles";
+				PRODUCT_BUNDLE_IDENTIFIER = org.nextstep-solitaire.FreezeL;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				WRAPPER_EXTENSION = bundle;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A0C5648BD62AB26D8C6EFE6C /* Build configuration list for PBXProject "FreezeL" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E6B279E47E28214C6F3368B6 /* Debug */,
+				1518F592B9C68167C9D6E67B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		9B6380615E55FDCF5C1CCE11 /* Build configuration list for PBXNativeTarget "FreezeL" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				934DBFE37F19BD5E95BF398F /* Debug */,
+				EE8873DCCC0DA2B033EF789A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = B43E74E371EA2F7358D98360 /* Project object */;
+}

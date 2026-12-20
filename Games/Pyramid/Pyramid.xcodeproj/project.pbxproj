@@ -1,0 +1,276 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 50;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		CCC07C36293F237697187FFF /* AlertPanel.m in Sources */ = {isa = PBXBuildFile; fileRef = 8A58BA2572F6A639F5595EAA /* AlertPanel.m */; };
+		F4AE0B2A09E9E43A5513A01B /* DiscardCardPileDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = 8B0B10BE48A5F537705285B0 /* DiscardCardPileDelegate.m */; };
+		936F3F9CE5A9D5E4E5CBFCB2 /* GameCardPileDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = E58EA4FC45160924134F2B70 /* GameCardPileDelegate.m */; };
+		BA7B31693FB305605332838D /* Pyramid.m in Sources */ = {isa = PBXBuildFile; fileRef = 4C07173EA20784C74FAF1A92 /* Pyramid.m */; };
+		A17267065B4F31C10C9CD4F7 /* PyramidPrefs.m in Sources */ = {isa = PBXBuildFile; fileRef = 16DAC3170ABBD2BC2BAF0A7F /* PyramidPrefs.m */; };
+		969F6918DAB99B8EE4325080 /* StockCardPileDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = D4C6AB0FC37FDCDF467ECBA8 /* StockCardPileDelegate.m */; };
+		6EDD986A4C6CA577323BA290 /* WasteCardPileDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = 0D3AFFD788B72DC082C6F9AA /* WasteCardPileDelegate.m */; };
+		A0448CC824935644EAAC210D /* Engine.xib in Resources */ = {isa = PBXBuildFile; fileRef = 8D4E596B4974A7CF97B04C11 /* Engine.xib */; };
+		33A732D2EBE5BBA48A807FDC /* LargeGame.xib in Resources */ = {isa = PBXBuildFile; fileRef = FB8A3B3EF1F00F97008FE471 /* LargeGame.xib */; };
+		11D631C1DA27D7BC141919B2 /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = 47F00C7CA4F5AA47AABED1C2 /* Localizable.strings */; };
+		F29AE69E328DF4591B72D521 /* Rules.xib in Resources */ = {isa = PBXBuildFile; fileRef = 257CC5BCCC170FC655B8F486 /* Rules.xib */; };
+		93880B5589CF901761CFF084 /* SmallGame.xib in Resources */ = {isa = PBXBuildFile; fileRef = 3A147E89D0D5A9FADB082058 /* SmallGame.xib */; };
+		E8F2C51F73840D4EAD69C006 /* SolitaireKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 80DAD32D1836C894A1340305 /* SolitaireKit.framework */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		0D59EC676A530B0E7C4F8062 /* Pyramid.bundle */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = Pyramid.bundle; sourceTree = BUILT_PRODUCTS_DIR; };
+		7BE496F1CAC381C88AD040DF /* AlertPanel.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = AlertPanel.h; sourceTree = "<group>"; };
+		8A58BA2572F6A639F5595EAA /* AlertPanel.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = AlertPanel.m; sourceTree = "<group>"; };
+		D1B0AC53F990AE931C3490A2 /* DiscardCardPileDelegate.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = DiscardCardPileDelegate.h; sourceTree = "<group>"; };
+		8B0B10BE48A5F537705285B0 /* DiscardCardPileDelegate.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = DiscardCardPileDelegate.m; sourceTree = "<group>"; };
+		8D4E596B4974A7CF97B04C11 /* Engine.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; path = Engine.xib; sourceTree = "<group>"; };
+		A19751011E0C926A3E412FDE /* GameCardPileDelegate.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = GameCardPileDelegate.h; sourceTree = "<group>"; };
+		E58EA4FC45160924134F2B70 /* GameCardPileDelegate.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = GameCardPileDelegate.m; sourceTree = "<group>"; };
+		C5715DA63E9B282AE955380F /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		FB8A3B3EF1F00F97008FE471 /* LargeGame.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; path = LargeGame.xib; sourceTree = "<group>"; };
+		47F00C7CA4F5AA47AABED1C2 /* Localizable.strings */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.strings; path = Localizable.strings; sourceTree = "<group>"; };
+		5803097B7DF0B99B0D0829F5 /* Pyramid.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = Pyramid.h; sourceTree = "<group>"; };
+		4C07173EA20784C74FAF1A92 /* Pyramid.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = Pyramid.m; sourceTree = "<group>"; };
+		AB3E2B6F95C89E2DD14036E7 /* PyramidPrefs.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = PyramidPrefs.h; sourceTree = "<group>"; };
+		16DAC3170ABBD2BC2BAF0A7F /* PyramidPrefs.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = PyramidPrefs.m; sourceTree = "<group>"; };
+		257CC5BCCC170FC655B8F486 /* Rules.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; path = Rules.xib; sourceTree = "<group>"; };
+		3A147E89D0D5A9FADB082058 /* SmallGame.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; path = SmallGame.xib; sourceTree = "<group>"; };
+		6F40F9A6159F630D437C3E40 /* StockCardPileDelegate.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = StockCardPileDelegate.h; sourceTree = "<group>"; };
+		D4C6AB0FC37FDCDF467ECBA8 /* StockCardPileDelegate.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = StockCardPileDelegate.m; sourceTree = "<group>"; };
+		9F356FEA89F9AC3420937F38 /* WasteCardPileDelegate.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = WasteCardPileDelegate.h; sourceTree = "<group>"; };
+		0D3AFFD788B72DC082C6F9AA /* WasteCardPileDelegate.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = WasteCardPileDelegate.m; sourceTree = "<group>"; };
+		404BE25F83EF6A72BB83A49F /* localstrings.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = localstrings.h; sourceTree = "<group>"; };
+		80DAD32D1836C894A1340305 /* SolitaireKit.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; path = SolitaireKit.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		355BFBB839EE5B60242A6A83 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E8F2C51F73840D4EAD69C006 /* SolitaireKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		BBC1EC353BDCE95DD7EBAE28 = {
+			isa = PBXGroup;
+			children = (
+				80DAD32D1836C894A1340305 /* SolitaireKit.framework */,
+				6AB548EC4CCBB609F2BFBEA4 /* Pyramid */,
+				54180477BEA12C845546A0B4 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		54180477BEA12C845546A0B4 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				0D59EC676A530B0E7C4F8062 /* Pyramid.bundle */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		6AB548EC4CCBB609F2BFBEA4 /* Pyramid */ = {
+			isa = PBXGroup;
+			children = (
+				7BE496F1CAC381C88AD040DF /* AlertPanel.h */,
+				8A58BA2572F6A639F5595EAA /* AlertPanel.m */,
+				D1B0AC53F990AE931C3490A2 /* DiscardCardPileDelegate.h */,
+				8B0B10BE48A5F537705285B0 /* DiscardCardPileDelegate.m */,
+				8D4E596B4974A7CF97B04C11 /* Engine.xib */,
+				A19751011E0C926A3E412FDE /* GameCardPileDelegate.h */,
+				E58EA4FC45160924134F2B70 /* GameCardPileDelegate.m */,
+				C5715DA63E9B282AE955380F /* Info.plist */,
+				FB8A3B3EF1F00F97008FE471 /* LargeGame.xib */,
+				47F00C7CA4F5AA47AABED1C2 /* Localizable.strings */,
+				5803097B7DF0B99B0D0829F5 /* Pyramid.h */,
+				4C07173EA20784C74FAF1A92 /* Pyramid.m */,
+				AB3E2B6F95C89E2DD14036E7 /* PyramidPrefs.h */,
+				16DAC3170ABBD2BC2BAF0A7F /* PyramidPrefs.m */,
+				257CC5BCCC170FC655B8F486 /* Rules.xib */,
+				3A147E89D0D5A9FADB082058 /* SmallGame.xib */,
+				6F40F9A6159F630D437C3E40 /* StockCardPileDelegate.h */,
+				D4C6AB0FC37FDCDF467ECBA8 /* StockCardPileDelegate.m */,
+				9F356FEA89F9AC3420937F38 /* WasteCardPileDelegate.h */,
+				0D3AFFD788B72DC082C6F9AA /* WasteCardPileDelegate.m */,
+				404BE25F83EF6A72BB83A49F /* localstrings.h */,
+			);
+			path = Pyramid;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		5B1DD0A3E576E7B8F5824722 /* Pyramid */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 33096EA739AA642325150D67 /* Build configuration list for PBXNativeTarget "Pyramid" */;
+			buildPhases = (
+				8379F205A98E16BC410251B6 /* Sources */,
+				355BFBB839EE5B60242A6A83 /* Frameworks */,
+				135207D9E65AB406A1AA6085 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Pyramid;
+			productName = Pyramid;
+			productReference = 0D59EC676A530B0E7C4F8062 /* Pyramid.bundle */;
+			productType = "com.apple.product-type.bundle";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		B0FA712836B79BEAFB6215A0 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastUpgradeCheck = 1420;
+			};
+			buildConfigurationList = 296A66870BC9CC0F815B6031 /* Build configuration list for PBXProject "Pyramid" */;
+			compatibilityVersion = "Xcode 9.3";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = BBC1EC353BDCE95DD7EBAE28;
+			productRefGroup = 54180477BEA12C845546A0B4 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				5B1DD0A3E576E7B8F5824722 /* Pyramid */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		135207D9E65AB406A1AA6085 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A0448CC824935644EAAC210D /* Engine.xib in Resources */,
+				33A732D2EBE5BBA48A807FDC /* LargeGame.xib in Resources */,
+				11D631C1DA27D7BC141919B2 /* Localizable.strings in Resources */,
+				F29AE69E328DF4591B72D521 /* Rules.xib in Resources */,
+				93880B5589CF901761CFF084 /* SmallGame.xib in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		8379F205A98E16BC410251B6 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CCC07C36293F237697187FFF /* AlertPanel.m in Sources */,
+				F4AE0B2A09E9E43A5513A01B /* DiscardCardPileDelegate.m in Sources */,
+				936F3F9CE5A9D5E4E5CBFCB2 /* GameCardPileDelegate.m in Sources */,
+				BA7B31693FB305605332838D /* Pyramid.m in Sources */,
+				A17267065B4F31C10C9CD4F7 /* PyramidPrefs.m in Sources */,
+				969F6918DAB99B8EE4325080 /* StockCardPileDelegate.m in Sources */,
+				6EDD986A4C6CA577323BA290 /* WasteCardPileDelegate.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		01098EF716A28411B1D8C9B9 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				MACOSX_DEPLOYMENT_TARGET = 10.15;
+				SDKROOT = macosx;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				ONLY_ACTIVE_ARCH = YES;
+			};
+			name = Debug;
+		};
+		75CFD0C9F9743C9AF2BC24CF /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				MACOSX_DEPLOYMENT_TARGET = 10.15;
+				SDKROOT = macosx;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+			};
+			name = Release;
+		};
+		F29F0991FD403B84F10AC90E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				DEVELOPMENT_TEAM = "";
+				INFOPLIST_FILE = Pyramid/Info.plist;
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Bundles";
+				PRODUCT_BUNDLE_IDENTIFIER = org.nextstep-solitaire.Pyramid;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				WRAPPER_EXTENSION = bundle;
+			};
+			name = Debug;
+		};
+		C85BB9978174F4D2AFFBCCEE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				DEVELOPMENT_TEAM = "";
+				INFOPLIST_FILE = Pyramid/Info.plist;
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Bundles";
+				PRODUCT_BUNDLE_IDENTIFIER = org.nextstep-solitaire.Pyramid;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				WRAPPER_EXTENSION = bundle;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		296A66870BC9CC0F815B6031 /* Build configuration list for PBXProject "Pyramid" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				01098EF716A28411B1D8C9B9 /* Debug */,
+				75CFD0C9F9743C9AF2BC24CF /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		33096EA739AA642325150D67 /* Build configuration list for PBXNativeTarget "Pyramid" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F29F0991FD403B84F10AC90E /* Debug */,
+				C85BB9978174F4D2AFFBCCEE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = B0FA712836B79BEAFB6215A0 /* Project object */;
+}

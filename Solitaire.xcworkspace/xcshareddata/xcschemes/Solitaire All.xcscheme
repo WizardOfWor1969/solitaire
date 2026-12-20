@@ -42,6 +42,76 @@
             buildForAnalyzing = "YES">
             <BuildableReference
                BuildableIdentifier = "primary"
+               BlueprintIdentifier = "8C061116144681E2CBA1F816"
+               BuildableName = "FortyThieves.bundle"
+               BlueprintName = "FortyThieves"
+               ReferencedContainer = "container:Games/FortyThieves/FortyThieves.xcodeproj">
+            </BuildableReference>
+         </BuildActionEntry>
+         <BuildActionEntry
+            buildForTesting = "YES"
+            buildForRunning = "YES"
+            buildForProfiling = "YES"
+            buildForArchiving = "YES"
+            buildForAnalyzing = "YES">
+            <BuildableReference
+               BuildableIdentifier = "primary"
+               BlueprintIdentifier = "7FBE6B3B67B5E422CD7D8D5A"
+               BuildableName = "FreezeL.bundle"
+               BlueprintName = "FreezeL"
+               ReferencedContainer = "container:Games/FreezeL/FreezeL.xcodeproj">
+            </BuildableReference>
+         </BuildActionEntry>
+         <BuildActionEntry
+            buildForTesting = "YES"
+            buildForRunning = "YES"
+            buildForProfiling = "YES"
+            buildForArchiving = "YES"
+            buildForAnalyzing = "YES">
+            <BuildableReference
+               BuildableIdentifier = "primary"
+               BlueprintIdentifier = "5B1DD0A3E576E7B8F5824722"
+               BuildableName = "Pyramid.bundle"
+               BlueprintName = "Pyramid"
+               ReferencedContainer = "container:Games/Pyramid/Pyramid.xcodeproj">
+            </BuildableReference>
+         </BuildActionEntry>
+         <BuildActionEntry
+            buildForTesting = "YES"
+            buildForRunning = "YES"
+            buildForProfiling = "YES"
+            buildForArchiving = "YES"
+            buildForAnalyzing = "YES">
+            <BuildableReference
+               BuildableIdentifier = "primary"
+               BlueprintIdentifier = "1C5DF00FF15DE5C09352BED6"
+               BuildableName = "Spider.bundle"
+               BlueprintName = "Spider"
+               ReferencedContainer = "container:Games/Spider/Spider.xcodeproj">
+            </BuildableReference>
+         </BuildActionEntry>
+         <BuildActionEntry
+            buildForTesting = "YES"
+            buildForRunning = "YES"
+            buildForProfiling = "YES"
+            buildForArchiving = "YES"
+            buildForAnalyzing = "YES">
+            <BuildableReference
+               BuildableIdentifier = "primary"
+               BlueprintIdentifier = "900319033ED01D1E1343876A"
+               BuildableName = "Tenpile.bundle"
+               BlueprintName = "Tenpile"
+               ReferencedContainer = "container:Games/Tenpile/Tenpile.xcodeproj">
+            </BuildableReference>
+         </BuildActionEntry>
+         <BuildActionEntry
+            buildForTesting = "YES"
+            buildForRunning = "YES"
+            buildForProfiling = "YES"
+            buildForArchiving = "YES"
+            buildForAnalyzing = "YES">
+            <BuildableReference
+               BuildableIdentifier = "primary"
                BlueprintIdentifier = "1BC8A989294BC39C003E5C63"
                BuildableName = "Solitaire.app"
                BlueprintName = "Solitaire"

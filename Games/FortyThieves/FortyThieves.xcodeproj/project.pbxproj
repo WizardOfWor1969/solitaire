@@ -1,0 +1,276 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 50;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		15967B5BBF5D2F511DC8BB20 /* FTAlertPanel.m in Sources */ = {isa = PBXBuildFile; fileRef = C4E940A176F2D5AF7745C8F4 /* FTAlertPanel.m */; };
+		A5EC3A7C469F60310DC14F06 /* FTDiscardPileDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = E3623FA5C3F83301F3F44FD3 /* FTDiscardPileDelegate.m */; };
+		38541BB2007EC776B4586228 /* FTDrawDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = AA6FAA7C371CD8572580E241 /* FTDrawDelegate.m */; };
+		63F93976D1149677B09420CF /* FTGameDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = FC09DD89C73910CFB9ED104E /* FTGameDelegate.m */; };
+		0DD6F70364ADDF2CDD311418 /* FTPrefs.m in Sources */ = {isa = PBXBuildFile; fileRef = D71C55C82E90F27B68D7C821 /* FTPrefs.m */; };
+		2E07B99A29A75678E203A913 /* FTSuitDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = 0638DC954DB7CA658C264E2B /* FTSuitDelegate.m */; };
+		9915188B983A207D1D709C70 /* FortyThieves.m in Sources */ = {isa = PBXBuildFile; fileRef = 0634D37DEEA5951D9214EC33 /* FortyThieves.m */; };
+		8BE6D32CED914EACA10D0A48 /* Engine.xib in Resources */ = {isa = PBXBuildFile; fileRef = 1B18E53A1DE7079B81D76C17 /* Engine.xib */; };
+		00B527A5374C180B8BB5FFD2 /* LargeGame.xib in Resources */ = {isa = PBXBuildFile; fileRef = 9C4F30E21FC3E6902DC5EB3B /* LargeGame.xib */; };
+		4BE80DA064DE132948CAC665 /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = 0404FD30D6BA22479BC01DF4 /* Localizable.strings */; };
+		63F35C3F5D9A2088F515FBE9 /* Rules.xib in Resources */ = {isa = PBXBuildFile; fileRef = D6171D851A1F679FE7871F1E /* Rules.xib */; };
+		0FB8701DFADDBE203DD99DF0 /* SmallGame.xib in Resources */ = {isa = PBXBuildFile; fileRef = 19E3ACC46AFA17B91AA07466 /* SmallGame.xib */; };
+		C7F70FAFF5BB92A62ED31CA0 /* SolitaireKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 3FE17616CE1DFB27E6944D59 /* SolitaireKit.framework */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		1C3E5D41B94009F841F25F37 /* FortyThieves.bundle */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = FortyThieves.bundle; sourceTree = BUILT_PRODUCTS_DIR; };
+		1B18E53A1DE7079B81D76C17 /* Engine.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; path = Engine.xib; sourceTree = "<group>"; };
+		22DA6DE44270A686975715E6 /* FTAlertPanel.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = FTAlertPanel.h; sourceTree = "<group>"; };
+		C4E940A176F2D5AF7745C8F4 /* FTAlertPanel.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = FTAlertPanel.m; sourceTree = "<group>"; };
+		FCA080764EA0EF780446B956 /* FTDiscardPileDelegate.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = FTDiscardPileDelegate.h; sourceTree = "<group>"; };
+		E3623FA5C3F83301F3F44FD3 /* FTDiscardPileDelegate.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = FTDiscardPileDelegate.m; sourceTree = "<group>"; };
+		A59BAA6666385037087431B1 /* FTDrawDelegate.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = FTDrawDelegate.h; sourceTree = "<group>"; };
+		AA6FAA7C371CD8572580E241 /* FTDrawDelegate.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = FTDrawDelegate.m; sourceTree = "<group>"; };
+		9729DC934745143D335E06F7 /* FTGameDelegate.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = FTGameDelegate.h; sourceTree = "<group>"; };
+		FC09DD89C73910CFB9ED104E /* FTGameDelegate.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = FTGameDelegate.m; sourceTree = "<group>"; };
+		6FCF115E756535FE0DB082BA /* FTPrefs.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = FTPrefs.h; sourceTree = "<group>"; };
+		D71C55C82E90F27B68D7C821 /* FTPrefs.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = FTPrefs.m; sourceTree = "<group>"; };
+		C02D9F685FCB31E5A2F45CCC /* FTSuitDelegate.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = FTSuitDelegate.h; sourceTree = "<group>"; };
+		0638DC954DB7CA658C264E2B /* FTSuitDelegate.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = FTSuitDelegate.m; sourceTree = "<group>"; };
+		B9DDB53D532CEF3531FC3968 /* FortyThieves.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = FortyThieves.h; sourceTree = "<group>"; };
+		0634D37DEEA5951D9214EC33 /* FortyThieves.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = FortyThieves.m; sourceTree = "<group>"; };
+		CA25AA979C2687AAD67E7569 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		9C4F30E21FC3E6902DC5EB3B /* LargeGame.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; path = LargeGame.xib; sourceTree = "<group>"; };
+		0404FD30D6BA22479BC01DF4 /* Localizable.strings */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.strings; path = Localizable.strings; sourceTree = "<group>"; };
+		D6171D851A1F679FE7871F1E /* Rules.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; path = Rules.xib; sourceTree = "<group>"; };
+		19E3ACC46AFA17B91AA07466 /* SmallGame.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; path = SmallGame.xib; sourceTree = "<group>"; };
+		C9ADE41E838D5B53778E272F /* localstrings.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = localstrings.h; sourceTree = "<group>"; };
+		3FE17616CE1DFB27E6944D59 /* SolitaireKit.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; path = SolitaireKit.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		80A134E5A2CCF21F476BC854 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C7F70FAFF5BB92A62ED31CA0 /* SolitaireKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		678AFD6E70EB2324608F5D5F = {
+			isa = PBXGroup;
+			children = (
+				3FE17616CE1DFB27E6944D59 /* SolitaireKit.framework */,
+				B80D3BA5F36CD68F2033FCF7 /* FortyThieves */,
+				16B957B81D7FEF19A46B65CA /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		16B957B81D7FEF19A46B65CA /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				1C3E5D41B94009F841F25F37 /* FortyThieves.bundle */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		B80D3BA5F36CD68F2033FCF7 /* FortyThieves */ = {
+			isa = PBXGroup;
+			children = (
+				1B18E53A1DE7079B81D76C17 /* Engine.xib */,
+				22DA6DE44270A686975715E6 /* FTAlertPanel.h */,
+				C4E940A176F2D5AF7745C8F4 /* FTAlertPanel.m */,
+				FCA080764EA0EF780446B956 /* FTDiscardPileDelegate.h */,
+				E3623FA5C3F83301F3F44FD3 /* FTDiscardPileDelegate.m */,
+				A59BAA6666385037087431B1 /* FTDrawDelegate.h */,
+				AA6FAA7C371CD8572580E241 /* FTDrawDelegate.m */,
+				9729DC934745143D335E06F7 /* FTGameDelegate.h */,
+				FC09DD89C73910CFB9ED104E /* FTGameDelegate.m */,
+				6FCF115E756535FE0DB082BA /* FTPrefs.h */,
+				D71C55C82E90F27B68D7C821 /* FTPrefs.m */,
+				C02D9F685FCB31E5A2F45CCC /* FTSuitDelegate.h */,
+				0638DC954DB7CA658C264E2B /* FTSuitDelegate.m */,
+				B9DDB53D532CEF3531FC3968 /* FortyThieves.h */,
+				0634D37DEEA5951D9214EC33 /* FortyThieves.m */,
+				CA25AA979C2687AAD67E7569 /* Info.plist */,
+				9C4F30E21FC3E6902DC5EB3B /* LargeGame.xib */,
+				0404FD30D6BA22479BC01DF4 /* Localizable.strings */,
+				D6171D851A1F679FE7871F1E /* Rules.xib */,
+				19E3ACC46AFA17B91AA07466 /* SmallGame.xib */,
+				C9ADE41E838D5B53778E272F /* localstrings.h */,
+			);
+			path = FortyThieves;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		8C061116144681E2CBA1F816 /* FortyThieves */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = DF32E685324A3F2BC587C15F /* Build configuration list for PBXNativeTarget "FortyThieves" */;
+			buildPhases = (
+				DBA977C3F371A041FC9F7F4E /* Sources */,
+				80A134E5A2CCF21F476BC854 /* Frameworks */,
+				5E99293D05F2608AC5580185 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = FortyThieves;
+			productName = FortyThieves;
+			productReference = 1C3E5D41B94009F841F25F37 /* FortyThieves.bundle */;
+			productType = "com.apple.product-type.bundle";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		77CC4C406BD89FE55E3E05A4 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastUpgradeCheck = 1420;
+			};
+			buildConfigurationList = 7B2232A41F93B37093CF3983 /* Build configuration list for PBXProject "FortyThieves" */;
+			compatibilityVersion = "Xcode 9.3";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 678AFD6E70EB2324608F5D5F;
+			productRefGroup = 16B957B81D7FEF19A46B65CA /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				8C061116144681E2CBA1F816 /* FortyThieves */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		5E99293D05F2608AC5580185 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8BE6D32CED914EACA10D0A48 /* Engine.xib in Resources */,
+				00B527A5374C180B8BB5FFD2 /* LargeGame.xib in Resources */,
+				4BE80DA064DE132948CAC665 /* Localizable.strings in Resources */,
+				63F35C3F5D9A2088F515FBE9 /* Rules.xib in Resources */,
+				0FB8701DFADDBE203DD99DF0 /* SmallGame.xib in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		DBA977C3F371A041FC9F7F4E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				15967B5BBF5D2F511DC8BB20 /* FTAlertPanel.m in Sources */,
+				A5EC3A7C469F60310DC14F06 /* FTDiscardPileDelegate.m in Sources */,
+				38541BB2007EC776B4586228 /* FTDrawDelegate.m in Sources */,
+				63F93976D1149677B09420CF /* FTGameDelegate.m in Sources */,
+				0DD6F70364ADDF2CDD311418 /* FTPrefs.m in Sources */,
+				2E07B99A29A75678E203A913 /* FTSuitDelegate.m in Sources */,
+				9915188B983A207D1D709C70 /* FortyThieves.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		D5204E80F3B9A9CB4E5D556C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				MACOSX_DEPLOYMENT_TARGET = 10.15;
+				SDKROOT = macosx;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				ONLY_ACTIVE_ARCH = YES;
+			};
+			name = Debug;
+		};
+		616FC1BF048C9EE60A8C304A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				MACOSX_DEPLOYMENT_TARGET = 10.15;
+				SDKROOT = macosx;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+			};
+			name = Release;
+		};
+		B6AAD3B31505CFC8D7C552A3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				DEVELOPMENT_TEAM = "";
+				INFOPLIST_FILE = FortyThieves/Info.plist;
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Bundles";
+				PRODUCT_BUNDLE_IDENTIFIER = org.nextstep-solitaire.FortyThieves;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				WRAPPER_EXTENSION = bundle;
+			};
+			name = Debug;
+		};
+		83BA72E47FF1EE7214849418 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				DEVELOPMENT_TEAM = "";
+				INFOPLIST_FILE = FortyThieves/Info.plist;
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Bundles";
+				PRODUCT_BUNDLE_IDENTIFIER = org.nextstep-solitaire.FortyThieves;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				WRAPPER_EXTENSION = bundle;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		7B2232A41F93B37093CF3983 /* Build configuration list for PBXProject "FortyThieves" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D5204E80F3B9A9CB4E5D556C /* Debug */,
+				616FC1BF048C9EE60A8C304A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		DF32E685324A3F2BC587C15F /* Build configuration list for PBXNativeTarget "FortyThieves" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B6AAD3B31505CFC8D7C552A3 /* Debug */,
+				83BA72E47FF1EE7214849418 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 77CC4C406BD89FE55E3E05A4 /* Project object */;
+}

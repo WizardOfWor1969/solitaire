@@ -31,6 +31,11 @@
 		1B6EECB6295F5E5800EACAEB /* Klondike.bundle in Resources */ = {isa = PBXBuildFile; fileRef = 1B6EECB5295F5E5800EACAEB /* Klondike.bundle */; };
 		1B6EECBC295F5F3000EACAEB /* SolitaireKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 1B6EECBB295F5F3000EACAEB /* SolitaireKit.framework */; };
 		1B6EECBD295F5F3000EACAEB /* SolitaireKit.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 1B6EECBB295F5F3000EACAEB /* SolitaireKit.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		31A6FADF03AF249372E35A73 /* FortyThieves.bundle in Resources */ = {isa = PBXBuildFile; fileRef = 884644A8407DF4666DDC15F1 /* FortyThieves.bundle */; };
+		19B990672D56388FE4FB9AE0 /* FreezeL.bundle in Resources */ = {isa = PBXBuildFile; fileRef = D8E39B93C59667414D0B8E2F /* FreezeL.bundle */; };
+		311F5D2B4ACA998C669EACD1 /* Pyramid.bundle in Resources */ = {isa = PBXBuildFile; fileRef = B82D16AEB79231D413E04CBF /* Pyramid.bundle */; };
+		4925B78E440C5C3F7E12A8CD /* Spider.bundle in Resources */ = {isa = PBXBuildFile; fileRef = F774DC852F0EF346C8252768 /* Spider.bundle */; };
+		11B9B91E00F069D8D32EF40E /* Tenpile.bundle in Resources */ = {isa = PBXBuildFile; fileRef = 1676D5718D976594A1EA5FC3 /* Tenpile.bundle */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXCopyFilesBuildPhase section */
@@ -81,6 +86,11 @@
 		1BC8A98A294BC39C003E5C63 /* Solitaire.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Solitaire.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		1BC8A995294BC3A4003E5C63 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		1BC8A998294BC3A4003E5C63 /* Solitaire.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Solitaire.entitlements; sourceTree = "<group>"; };
+		884644A8407DF4666DDC15F1 /* FortyThieves.bundle */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; path = FortyThieves.bundle; sourceTree = BUILT_PRODUCTS_DIR; };
+		D8E39B93C59667414D0B8E2F /* FreezeL.bundle */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; path = FreezeL.bundle; sourceTree = BUILT_PRODUCTS_DIR; };
+		B82D16AEB79231D413E04CBF /* Pyramid.bundle */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; path = Pyramid.bundle; sourceTree = BUILT_PRODUCTS_DIR; };
+		F774DC852F0EF346C8252768 /* Spider.bundle */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; path = Spider.bundle; sourceTree = BUILT_PRODUCTS_DIR; };
+		1676D5718D976594A1EA5FC3 /* Tenpile.bundle */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; path = Tenpile.bundle; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -100,6 +110,11 @@
 			children = (
 				1B6EECBB295F5F3000EACAEB /* SolitaireKit.framework */,
 				1B6EECB5295F5E5800EACAEB /* Klondike.bundle */,
+				884644A8407DF4666DDC15F1 /* FortyThieves.bundle */,
+				D8E39B93C59667414D0B8E2F /* FreezeL.bundle */,
+				B82D16AEB79231D413E04CBF /* Pyramid.bundle */,
+				F774DC852F0EF346C8252768 /* Spider.bundle */,
+				1676D5718D976594A1EA5FC3 /* Tenpile.bundle */,
 			);
 			name = Frameworks;
 			sourceTree = "<group>";
@@ -225,6 +240,11 @@
 			buildActionMask = 2147483647;
 			files = (
 				1B6EECB6295F5E5800EACAEB /* Klondike.bundle in Resources */,
+				31A6FADF03AF249372E35A73 /* FortyThieves.bundle in Resources */,
+				19B990672D56388FE4FB9AE0 /* FreezeL.bundle in Resources */,
+				311F5D2B4ACA998C669EACD1 /* Pyramid.bundle in Resources */,
+				4925B78E440C5C3F7E12A8CD /* Spider.bundle in Resources */,
+				11B9B91E00F069D8D32EF40E /* Tenpile.bundle in Resources */,
 				1B5A944A295500270040A426 /* Info.xib in Resources */,
 				1B5A944C295500270040A426 /* Solitaire.xib in Resources */,
 				1B5A9458295500270040A426 /* Localizable.strings in Resources */,

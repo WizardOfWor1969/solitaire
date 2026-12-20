@@ -1,0 +1,264 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 50;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		F3C3632EE8FCDA0927DFE132 /* Tenpile.m in Sources */ = {isa = PBXBuildFile; fileRef = 23D49506C49C8B14DB7C8602 /* Tenpile.m */; };
+		4B036FDFEBA99F78B901FBE8 /* TenpileGameDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = 3B9607F9229030B170CAE97D /* TenpileGameDelegate.m */; };
+		92C4F855FCEDA678391BD06E /* TenpilePrefs.m in Sources */ = {isa = PBXBuildFile; fileRef = 46B680AFE2E9044FC9C53B03 /* TenpilePrefs.m */; };
+		92ACC7682899FEBF31475828 /* TenpileSuitDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = 951E1A800988BDF894797FD5 /* TenpileSuitDelegate.m */; };
+		4E290D6B7B54F72EB57ED78B /* TenpileTempDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = BF22F33097CFB8A95AA431A2 /* TenpileTempDelegate.m */; };
+		7FACAF1E4900E66601772F21 /* Engine.xib in Resources */ = {isa = PBXBuildFile; fileRef = AD7042363ADD4A702989932A /* Engine.xib */; };
+		1FFBEDF101A8CFA5A28D004C /* LargeGame.xib in Resources */ = {isa = PBXBuildFile; fileRef = CA6C5D71A0DD32FECA64ACAB /* LargeGame.xib */; };
+		06A09A188C4C9EDBA91CF2FD /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = E293D0B0E69CF40366FB90BC /* Localizable.strings */; };
+		7BED69186C444C3EA2A63E48 /* Rules.xib in Resources */ = {isa = PBXBuildFile; fileRef = C39D2795D067CB4BCFF1EE8D /* Rules.xib */; };
+		EACA6CA6B8DBB13C1C2FE6D0 /* SmallGame.xib in Resources */ = {isa = PBXBuildFile; fileRef = B31EDE71349271360E8802F8 /* SmallGame.xib */; };
+		5143722B8ED77A548B07901F /* SolitaireKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 52EFFAEACB31F877D1674284 /* SolitaireKit.framework */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		5A1A19A96EA0408A73272A17 /* Tenpile.bundle */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = Tenpile.bundle; sourceTree = BUILT_PRODUCTS_DIR; };
+		AD7042363ADD4A702989932A /* Engine.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; path = Engine.xib; sourceTree = "<group>"; };
+		7EAE8761E9A9FB683AFB0D30 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		CA6C5D71A0DD32FECA64ACAB /* LargeGame.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; path = LargeGame.xib; sourceTree = "<group>"; };
+		E293D0B0E69CF40366FB90BC /* Localizable.strings */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.strings; path = Localizable.strings; sourceTree = "<group>"; };
+		C39D2795D067CB4BCFF1EE8D /* Rules.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; path = Rules.xib; sourceTree = "<group>"; };
+		B31EDE71349271360E8802F8 /* SmallGame.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; path = SmallGame.xib; sourceTree = "<group>"; };
+		E6958F8538BC9FB008BDB966 /* Tenpile.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = Tenpile.h; sourceTree = "<group>"; };
+		23D49506C49C8B14DB7C8602 /* Tenpile.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = Tenpile.m; sourceTree = "<group>"; };
+		1449CD694D4C2091B1A6FAC5 /* TenpileGameDelegate.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = TenpileGameDelegate.h; sourceTree = "<group>"; };
+		3B9607F9229030B170CAE97D /* TenpileGameDelegate.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = TenpileGameDelegate.m; sourceTree = "<group>"; };
+		EC12FA6B4262F675AC89235E /* TenpilePrefs.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = TenpilePrefs.h; sourceTree = "<group>"; };
+		46B680AFE2E9044FC9C53B03 /* TenpilePrefs.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = TenpilePrefs.m; sourceTree = "<group>"; };
+		72A0DF3DC69D9013B68986D2 /* TenpileSuitDelegate.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = TenpileSuitDelegate.h; sourceTree = "<group>"; };
+		951E1A800988BDF894797FD5 /* TenpileSuitDelegate.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = TenpileSuitDelegate.m; sourceTree = "<group>"; };
+		39B53E3D1398C475C49DE768 /* TenpileTempDelegate.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = TenpileTempDelegate.h; sourceTree = "<group>"; };
+		BF22F33097CFB8A95AA431A2 /* TenpileTempDelegate.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = TenpileTempDelegate.m; sourceTree = "<group>"; };
+		B9464C4B063D1B4E221B9797 /* localstrings.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = localstrings.h; sourceTree = "<group>"; };
+		52EFFAEACB31F877D1674284 /* SolitaireKit.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; path = SolitaireKit.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		64B76034DEEC34628EB3FEE9 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5143722B8ED77A548B07901F /* SolitaireKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		47CCA8B73276E8CDEF73B688 = {
+			isa = PBXGroup;
+			children = (
+				52EFFAEACB31F877D1674284 /* SolitaireKit.framework */,
+				734C08A952A4C1E4F4E435C8 /* Tenpile */,
+				81C089AC8C43F2AABE13BF0D /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		81C089AC8C43F2AABE13BF0D /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				5A1A19A96EA0408A73272A17 /* Tenpile.bundle */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		734C08A952A4C1E4F4E435C8 /* Tenpile */ = {
+			isa = PBXGroup;
+			children = (
+				AD7042363ADD4A702989932A /* Engine.xib */,
+				7EAE8761E9A9FB683AFB0D30 /* Info.plist */,
+				CA6C5D71A0DD32FECA64ACAB /* LargeGame.xib */,
+				E293D0B0E69CF40366FB90BC /* Localizable.strings */,
+				C39D2795D067CB4BCFF1EE8D /* Rules.xib */,
+				B31EDE71349271360E8802F8 /* SmallGame.xib */,
+				E6958F8538BC9FB008BDB966 /* Tenpile.h */,
+				23D49506C49C8B14DB7C8602 /* Tenpile.m */,
+				1449CD694D4C2091B1A6FAC5 /* TenpileGameDelegate.h */,
+				3B9607F9229030B170CAE97D /* TenpileGameDelegate.m */,
+				EC12FA6B4262F675AC89235E /* TenpilePrefs.h */,
+				46B680AFE2E9044FC9C53B03 /* TenpilePrefs.m */,
+				72A0DF3DC69D9013B68986D2 /* TenpileSuitDelegate.h */,
+				951E1A800988BDF894797FD5 /* TenpileSuitDelegate.m */,
+				39B53E3D1398C475C49DE768 /* TenpileTempDelegate.h */,
+				BF22F33097CFB8A95AA431A2 /* TenpileTempDelegate.m */,
+				B9464C4B063D1B4E221B9797 /* localstrings.h */,
+			);
+			path = Tenpile;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		900319033ED01D1E1343876A /* Tenpile */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A498AA6951EA49AC2D23B473 /* Build configuration list for PBXNativeTarget "Tenpile" */;
+			buildPhases = (
+				7D6DB09E70EA2AD712FBAD15 /* Sources */,
+				64B76034DEEC34628EB3FEE9 /* Frameworks */,
+				62FE79F32D9AD98D761326A0 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Tenpile;
+			productName = Tenpile;
+			productReference = 5A1A19A96EA0408A73272A17 /* Tenpile.bundle */;
+			productType = "com.apple.product-type.bundle";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		0C64232FBB50F2634C08770A /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastUpgradeCheck = 1420;
+			};
+			buildConfigurationList = B1A3B127B9013AD5A939D1D5 /* Build configuration list for PBXProject "Tenpile" */;
+			compatibilityVersion = "Xcode 9.3";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 47CCA8B73276E8CDEF73B688;
+			productRefGroup = 81C089AC8C43F2AABE13BF0D /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				900319033ED01D1E1343876A /* Tenpile */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		62FE79F32D9AD98D761326A0 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7FACAF1E4900E66601772F21 /* Engine.xib in Resources */,
+				1FFBEDF101A8CFA5A28D004C /* LargeGame.xib in Resources */,
+				06A09A188C4C9EDBA91CF2FD /* Localizable.strings in Resources */,
+				7BED69186C444C3EA2A63E48 /* Rules.xib in Resources */,
+				EACA6CA6B8DBB13C1C2FE6D0 /* SmallGame.xib in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		7D6DB09E70EA2AD712FBAD15 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F3C3632EE8FCDA0927DFE132 /* Tenpile.m in Sources */,
+				4B036FDFEBA99F78B901FBE8 /* TenpileGameDelegate.m in Sources */,
+				92C4F855FCEDA678391BD06E /* TenpilePrefs.m in Sources */,
+				92ACC7682899FEBF31475828 /* TenpileSuitDelegate.m in Sources */,
+				4E290D6B7B54F72EB57ED78B /* TenpileTempDelegate.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		B02BCE252E67C796977EB724 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				MACOSX_DEPLOYMENT_TARGET = 10.15;
+				SDKROOT = macosx;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				ONLY_ACTIVE_ARCH = YES;
+			};
+			name = Debug;
+		};
+		3CE6139DFD1E01B94CA8F6E7 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				MACOSX_DEPLOYMENT_TARGET = 10.15;
+				SDKROOT = macosx;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+			};
+			name = Release;
+		};
+		347E6A4972CB0B25C1D921E9 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				DEVELOPMENT_TEAM = "";
+				INFOPLIST_FILE = Tenpile/Info.plist;
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Bundles";
+				PRODUCT_BUNDLE_IDENTIFIER = org.nextstep-solitaire.Tenpile;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				WRAPPER_EXTENSION = bundle;
+			};
+			name = Debug;
+		};
+		EFB2691C26C845465D2E36CF /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				DEVELOPMENT_TEAM = "";
+				INFOPLIST_FILE = Tenpile/Info.plist;
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Bundles";
+				PRODUCT_BUNDLE_IDENTIFIER = org.nextstep-solitaire.Tenpile;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				WRAPPER_EXTENSION = bundle;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		B1A3B127B9013AD5A939D1D5 /* Build configuration list for PBXProject "Tenpile" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B02BCE252E67C796977EB724 /* Debug */,
+				3CE6139DFD1E01B94CA8F6E7 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A498AA6951EA49AC2D23B473 /* Build configuration list for PBXNativeTarget "Tenpile" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				347E6A4972CB0B25C1D921E9 /* Debug */,
+				EFB2691C26C845465D2E36CF /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 0C64232FBB50F2634C08770A /* Project object */;
+}
