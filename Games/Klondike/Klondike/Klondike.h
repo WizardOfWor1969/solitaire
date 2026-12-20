@@ -61,6 +61,7 @@
     CardPile* 		prevDeck;
 
     NSView*		hintView;	/* yellow outlines shown by -hint: */
+    id			hintMonitor;	/* clears the hint on the next click */
 }
 
 /*" Our single instance "*/

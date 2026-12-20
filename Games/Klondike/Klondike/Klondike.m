@@ -381,6 +381,11 @@ static BOOL canPlayOnColumn(Card* aCard, CardPileView* columnView)
 {
     [NSObject cancelPreviousPerformRequestsWithTarget:self
         selector:@selector(clearHint) object:nil];
+    if (hintMonitor)
+    {
+        [NSEvent removeMonitor:hintMonitor];
+        hintMonitor = nil;
+    }
     if (hintView)
     {
         [hintView removeFromSuperview];
@@ -424,6 +429,17 @@ static BOOL canPlayOnColumn(Card* aCard, CardPileView* columnView)
     [(KlondikeHintView*)hintView setRects:theRects message:theMessage];
     [contentView addSubview:hintView positioned:NSWindowAbove relativeTo:nil];
     [self performSelector:@selector(clearHint) withObject:nil afterDelay:HINT_SECONDS];
+
+    // Any click in the game window (playing a card, the stock, Hint
+    // again...) clears the hint at once. The click itself carries on as
+    // normal; Hint simply shows a fresh one.
+    hintMonitor = [NSEvent addLocalMonitorForEventsMatchingMask:
+            (NSEventMaskLeftMouseDown | NSEventMaskRightMouseDown)
+        handler:^NSEvent* (NSEvent* event) {
+            if ([event window] == gameWindow)
+                [self clearHint];
+            return event;
+        }];
 }
 
 - (void) hint:sender
