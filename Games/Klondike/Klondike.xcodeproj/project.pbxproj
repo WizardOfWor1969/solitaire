@@ -10,7 +10,7 @@
 		1B5EA3A62956491C000D980E /* KlondikePrefs.m in Sources */ = {isa = PBXBuildFile; fileRef = 1B5EA3932956491C000D980E /* KlondikePrefs.m */; };
 		1B5EA3A72956491C000D980E /* GamePileDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = 1B5EA3952956491C000D980E /* GamePileDelegate.m */; };
 		1B5EA3A82956491C000D980E /* Klondike.m in Sources */ = {isa = PBXBuildFile; fileRef = 1B5EA3962956491C000D980E /* Klondike.m */; };
-		1B5EA3A92956491C000D980E /* Rules-Fixed.xib in Resources */ = {isa = PBXBuildFile; fileRef = 1B5EA39A2956491C000D980E /* Rules-Fixed.xib */; };
+		1B5EA3A92956491C000D980E /* Rules.xib in Resources */ = {isa = PBXBuildFile; fileRef = 1B5EA39A2956491C000D980E /* Rules.xib */; };
 		1B5EA3AA2956491C000D980E /* LargeGame.xib in Resources */ = {isa = PBXBuildFile; fileRef = 1B5EA39B2956491C000D980E /* LargeGame.xib */; };
 		1B5EA3AB2956491C000D980E /* DiscardPileDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = 1B5EA39E2956491C000D980E /* DiscardPileDelegate.m */; };
 		1B5EA3AC2956491C000D980E /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = 1B5EA39F2956491C000D980E /* Localizable.strings */; };
@@ -31,7 +31,7 @@
 		1B5EA3972956491C000D980E /* GamePileDelegate.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = GamePileDelegate.h; sourceTree = "<group>"; };
 		1B5EA3982956491C000D980E /* DrawPileDelegate.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = DrawPileDelegate.h; sourceTree = "<group>"; };
 		1B5EA3992956491C000D980E /* KlondikePrefs.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = KlondikePrefs.h; sourceTree = "<group>"; };
-		1B5EA39A2956491C000D980E /* Rules-Fixed.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; path = "Rules-Fixed.xib"; sourceTree = "<group>"; };
+		1B5EA39A2956491C000D980E /* Rules.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; path = Rules.xib; sourceTree = "<group>"; };
 		1B5EA39B2956491C000D980E /* LargeGame.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; path = LargeGame.xib; sourceTree = "<group>"; };
 		1B5EA39C2956491C000D980E /* localstrings.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = localstrings.h; sourceTree = "<group>"; };
 		1B5EA39D2956491C000D980E /* Klondike.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = Klondike.h; sourceTree = "<group>"; };
@@ -91,7 +91,7 @@
 				1B5EA39B2956491C000D980E /* LargeGame.xib */,
 				1B5EA39F2956491C000D980E /* Localizable.strings */,
 				1B5EA39C2956491C000D980E /* localstrings.h */,
-				1B5EA39A2956491C000D980E /* Rules-Fixed.xib */,
+				1B5EA39A2956491C000D980E /* Rules.xib */,
 				1B5EA3A52956491C000D980E /* SmallGame.xib */,
 				1B5EA3A02956491C000D980E /* SuitPileDelegate.h */,
 				1B5EA3A12956491C000D980E /* SuitPileDelegate.m */,
@@ -156,7 +156,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				1B5EA3A92956491C000D980E /* Rules-Fixed.xib in Resources */,
+				1B5EA3A92956491C000D980E /* Rules.xib in Resources */,
 				1B5EA3AE2956491C000D980E /* Engine.xib in Resources */,
 				1B5EA3B12956491C000D980E /* SmallGame.xib in Resources */,
 				1B5EA3AC2956491C000D980E /* Localizable.strings in Resources */,

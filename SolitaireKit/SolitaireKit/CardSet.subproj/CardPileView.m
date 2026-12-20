@@ -712,11 +712,15 @@ static NSString* CardPilePBoardType;
                 |
                 \---------------------------------------------------------*/
 
-                cardImage = [[NSImage allocWithZone:[self zone]] 
+                // Render the dragged cards into the image now.  A lazy
+                // NSCustomImageRep is drawn by modern AppKit outside our
+                // drawing context, where the cards' compositeToPoint:
+                // calls draw nothing, so the cards vanished while dragging.
+                cardImage = [[NSImage allocWithZone:[self zone]]
 			initWithSize:cardRect.size];
-                [cardImage addRepresentation:[[[NSCustomImageRep alloc] 
-			initWithDrawSelector:@selector(drawDragCard:) 
-			delegate:self] autorelease]];
+                [cardImage lockFocus];
+                [self drawDragCard:self];
+                [cardImage unlockFocus];
 		// We have to retain the pasteboard until after the dragging.
                 thePasteboard = [[NSPasteboard 
 			pasteboardWithName:@"NXDragPBoard"] retain];
