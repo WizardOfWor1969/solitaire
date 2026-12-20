@@ -5,26 +5,100 @@
 #import <SolitaireKit/Card.h>
 #import <sys/wait.h>
 
-#define TIFF_IMAGE 1
-#define EPS_IMAGE 2
-#define OTHER_IMAGE 3
+// Sizes of the custom card back, matching the built-in Back.tiff/sBack.tiff.
+static const NSSize largeBackSize = {91.0, 153.0};
+static const NSSize smallBackSize = {67.0, 114.0};
 
+// The chosen picture is copied here, so moving or deleting the original
+// does not lose it.
+#define CUSTOM_BACK_NAME @"CustomCardBack"
+
+@interface Preferences ()
+- (BOOL) loadCustomImage:(NSString*)path;
+- (NSString*) storeCustomImage:(NSString*)path;
+- (void) updateCustomCell;
+@end
 
 @implementation Preferences
 
-static int checkImageType(NSString *filename)
+static NSString* customBackDirectory(void)
 {
-    NSString* extension = [filename pathExtension];
-	
-    if (([extension compare:@"tiff" options:NSCaseInsensitiveSearch] == NSOrderedSame) || ([extension compare:@"tif" options:NSCaseInsensitiveSearch] == NSOrderedSame)) {
-        return TIFF_IMAGE;
+    NSArray* dirs = NSSearchPathForDirectoriesInDomains(NSApplicationSupportDirectory,
+        NSUserDomainMask, YES);
+
+    if ([dirs count] == 0)
+        return nil;
+    return [[dirs objectAtIndex:0] stringByAppendingPathComponent:@"Solitaire"];
+}
+
+static NSArray* readableImageTypes(void)
+{
+#ifdef GNUSTEP
+    return [NSImage imageFileTypes];
+#else
+    return [NSImage imageTypes];	// UTIs; NSOpenPanel accepts these
+#endif
+}
+
+static BOOL isImageFile(NSString* path)
+{
+    NSString* extension = [[path pathExtension] lowercaseString];
+#ifdef GNUSTEP
+    return [[NSImage imageFileTypes] containsObject:extension];
+#else
+    NSString* type = [[NSWorkspace sharedWorkspace] typeOfFile:path error:NULL];
+    NSEnumerator* e = [[NSImage imageTypes] objectEnumerator];
+    NSString* imageType;
+
+    while (type && (imageType = [e nextObject]))
+        if ([[NSWorkspace sharedWorkspace] type:type conformsToType:imageType])
+            return YES;
+    return [extension length] && [[NSImage imageFileTypes] containsObject:extension];
+#endif
+}
+
+/* Draw source into a new card back of the given size. The picture is
+   scaled to cover the whole back and cropped to fit, rather than
+   stretched out of shape. */
+static NSImage* cardBackFromImage(NSImage* source, NSSize size)
+{
+    NSSize	sourceSize = [source size];
+    CGFloat	scale = MAX(size.width / sourceSize.width, size.height / sourceSize.height);
+    NSRect	fromRect, toRect = {{0, 0}, {size.width, size.height}};
+    NSImage*	back = [[[NSImage alloc] initWithSize:size] autorelease];
+
+    fromRect.size.width = size.width / scale;
+    fromRect.size.height = size.height / scale;
+    fromRect.origin.x = (sourceSize.width - fromRect.size.width) / 2.0;
+    fromRect.origin.y = (sourceSize.height - fromRect.size.height) / 2.0;
+
+#ifdef GNUSTEP
+    [back lockFocus];
+    [[NSGraphicsContext currentContext] setImageInterpolation:NSImageInterpolationHigh];
+    [source drawInRect:toRect fromRect:fromRect operation:NSCompositeCopy fraction:1.0];
+    [back unlockFocus];
+#else
+    {
+        // Twice the pixels, so the back stays sharp on Retina screens.
+        NSBitmapImageRep* rep = [[[NSBitmapImageRep alloc]
+            initWithBitmapDataPlanes:NULL
+            pixelsWide:(NSInteger)(size.width * 2) pixelsHigh:(NSInteger)(size.height * 2)
+            bitsPerSample:8 samplesPerPixel:4 hasAlpha:YES isPlanar:NO
+            colorSpaceName:NSCalibratedRGBColorSpace bytesPerRow:0 bitsPerPixel:0]
+            autorelease];
+        NSGraphicsContext* context;
+
+        [rep setSize:size];	// before making the context, which takes its scale from this
+        context = [NSGraphicsContext graphicsContextWithBitmapImageRep:rep];
+        [NSGraphicsContext saveGraphicsState];
+        [NSGraphicsContext setCurrentContext:context];
+        [context setImageInterpolation:NSImageInterpolationHigh];
+        [source drawInRect:toRect fromRect:fromRect operation:NSCompositeCopy fraction:1.0];
+        [NSGraphicsContext restoreGraphicsState];
+        [back addRepresentation:rep];
     }
-    if ([extension compare:@"eps" options:NSCaseInsensitiveSearch] == NSOrderedSame) {
-        return EPS_IMAGE;
-    }
-    else {
-        return OTHER_IMAGE;
-    }
+#endif
+    return back;
 }
 
 static NSString* convertColorToString(NSColor * aColor)
@@ -77,13 +151,23 @@ static NSColor * convertStringToColor(NSString *aString)
 
     [self showPreferences:self];
 
-    if (![[userDefaults stringForKey:@"imageFileName"] isEqualToString:@""]) {
-    	statusPanelUp = YES;
-    	[messageField setStringValue:@"Converting Custom Back Image..."];
-    	[statusPanel makeKeyAndOrderFront:nil];
-        wait(0);
-    	imageFileName = [[userDefaults stringForKey:@"imageFileName"] retain]; 
-        [self setNewImage:self];
+    if ([[userDefaults stringForKey:@"imageFileName"] length]) {
+    	imageFileName = [[userDefaults stringForKey:@"imageFileName"] retain];
+        if (![self loadCustomImage:imageFileName]) {
+            // The picture has gone; quietly fall back to the standard back.
+            NSLog(@"Custom card back %@ could not be read", imageFileName);
+            [imageFileName release];
+            imageFileName = nil;
+            [userDefaults setObject:@"" forKey:@"imageFileName"];
+            if (cardBack == CS_CUSTOM) {
+                [cardBackMatrix selectCellWithTag:CS_DEFAULT];
+                [self saveCardBack:self];
+            }
+        }
+    }
+    else if (cardBack == CS_CUSTOM) {
+        [cardBackMatrix selectCellWithTag:CS_DEFAULT];
+        [self saveCardBack:self];
     }
     
     if(preDrawCards){
@@ -148,8 +232,19 @@ static NSColor * convertStringToColor(NSString *aString)
 - (void) saveCardBack:sender
 {
     NSString *buffer;
+    CardBack chosen = (CardBack)[cardBackMatrix selectedTag];
 
-    cardBack = [cardBackMatrix selectedTag];
+    // Custom Image asks for a picture when there isn't one yet, and
+    // clicking it again once it is chosen picks a different picture.
+    if (sender != self && chosen == CS_CUSTOM &&
+        (sCardBackImage == nil || cardBack == CS_CUSTOM))
+    {
+        [cardBackMatrix selectCellWithTag:cardBack];	// until one is chosen
+        [self chooseCustomImage:sender];
+        return;
+    }
+
+    cardBack = chosen;
     buffer = [NSString stringWithFormat:@"%d", cardBack];
     [[NSUserDefaults standardUserDefaults] setObject:buffer 
 	forKey:@"cardBack"]; 
@@ -178,99 +273,122 @@ static NSColor * convertStringToColor(NSString *aString)
 }
 
 
-- (void) setNewImage:sender
+/* Make the large and small card backs from the picture at path. */
+- (BOOL) loadCustomImage:(NSString*)path
 {
-    NSImageRep* 	originalRep=nil;
-    NSButtonCell* 	buttonCell;
-    NSRect 			largeRect = {{0,0},{91.0, 153.0}};
-    NSRect 			smallRect = {{0,0},{67.0, 114.0}};
-    NSData* 		imageData;
-    int 			imageType = checkImageType(imageFileName);
-    
-    if (imageType == TIFF_IMAGE) {
-        imageData = [NSData dataWithContentsOfFile:imageFileName];
-        originalRep = [[NSBitmapImageRep alloc] initWithData:imageData];
-  
-    	if (!imageData) {
-            NSRunAlertPanel(@"Custom Image Error",
-                            @"Could not find the image file, %@, for the custom card back.",
-                            @"OK", nil, nil, imageFileName);
-            return;
-        }
-    }
-    else if(imageType == EPS_IMAGE) {
-        imageData = [NSData dataWithContentsOfFile:imageFileName];	
-        originalRep = [[NSEPSImageRep allocWithZone:[self zone]]
-        initWithData:imageData];
-        [originalRep setOpaque:YES];
+    NSImage* source = [[[NSImage alloc] initWithContentsOfFile:path] autorelease];
 
-        if (!originalRep) {
-            NSRunAlertPanel(@"Custom Image Error", @"Could not find the "
-                            @"image file, %@, for the	custom card back.",
-                            @"OK", nil, nil, imageFileName);
-            return;
-        }
-    }
-    else if(imageType == OTHER_IMAGE){
-        NSPasteboard* pasteboard;
-        NSData* data;
+    if (source == nil || [source size].width <= 0 || [source size].height <= 0)
+        return NO;
 
-        pasteboard = [NSPasteboard pasteboardByFilteringFile:imageFileName];
-        data = [pasteboard dataForType:NSTIFFPboardType];
-
-        originalRep = [[NSBitmapImageRep allocWithZone:[self zone]]
-            initWithData:data];
-
-        if(!originalRep){
-            NSRunAlertPanel(@"Custom Image Error", @"Error in converting or could not find the image file, %@, for the custom card back.", @"OK", nil, nil, imageFileName);
-            return;
-        }
-    }
-    else {
-        NSRunAlertPanel(@"Custom Image Error", @"Image type not supported in Solitaire.", @"OK", nil, nil);
-    	return;
-    }
-    
-    [[NSUserDefaults standardUserDefaults] setObject:imageFileName 
-	forKey:@"imageFileName"];
-
-    if(cardBackImage) [cardBackImage release];
-    if(sCardBackImage) [sCardBackImage release];
-    
-    cardBackImage = [[NSImage allocWithZone:[self zone]] 
-	initWithSize:(largeRect.size)];
-    [cardBackImage setScalesWhenResized:YES];
-    [cardBackImage setCachedSeparately:YES];
-
-    [cardBackImage addRepresentation:[[[NSCachedImageRep alloc] 
-	initWithSize:[cardBackImage size] depth:0 
-	separate:[cardBackImage isCachedSeparately] alpha:YES] autorelease]];
-    [cardBackImage lockFocusOnRepresentation:
-	[[cardBackImage representations] lastObject]];
-    [originalRep drawInRect:largeRect];
-    [cardBackImage unlockFocus];
-    
-    sCardBackImage = [[NSImage allocWithZone:[self zone]] 
-	initWithSize:(smallRect.size)];
-    [sCardBackImage setScalesWhenResized:YES];
-    [sCardBackImage setCachedSeparately:YES];
-
-    [sCardBackImage addRepresentation:[[[NSCachedImageRep alloc] 
-	initWithSize:[sCardBackImage size] depth:0 
-	separate:[sCardBackImage isCachedSeparately] alpha:YES] 
-	autorelease]];
-    [sCardBackImage lockFocusOnRepresentation:
-	[[sCardBackImage representations] lastObject]];
-    [originalRep drawInRect:smallRect];
-    [sCardBackImage unlockFocus];
-    
-    buttonCell = [cardBackMatrix cellWithTag:3];
-    [buttonCell setImagePosition:NSImageOnly];
-    [buttonCell setImage:sCardBackImage];
-    [buttonCell setEnabled:YES];
-    [originalRep release]; 
+    [cardBackImage release];
+    [sCardBackImage release];
+    cardBackImage = [cardBackFromImage(source, largeBackSize) retain];
+    sCardBackImage = [cardBackFromImage(source, smallBackSize) retain];
+    [self updateCustomCell];
+    return YES;
 }
-    
+
+
+/* Copy the picture to Application Support, replacing any earlier one.
+   Returns the copy's path, or the original's if it can't be copied. */
+- (NSString*) storeCustomImage:(NSString*)path
+{
+    NSFileManager*	fileManager = [NSFileManager defaultManager];
+    NSString*		dir = customBackDirectory();
+    NSString*		extension = [[path pathExtension] lowercaseString];
+    NSString*		dest;
+    NSEnumerator*	e;
+    NSString*		file;
+
+    if (dir == nil || ![fileManager createDirectoryAtPath:dir
+        withIntermediateDirectories:YES attributes:nil error:NULL])
+        return path;
+
+    dest = [dir stringByAppendingPathComponent:[extension length] ?
+        [CUSTOM_BACK_NAME stringByAppendingPathExtension:extension] : CUSTOM_BACK_NAME];
+    if ([[path stringByStandardizingPath] isEqualToString:dest])
+        return path;	// already the stored copy
+
+    e = [[fileManager contentsOfDirectoryAtPath:dir error:NULL] objectEnumerator];
+    while ((file = [e nextObject]))
+        if ([[file stringByDeletingPathExtension] isEqualToString:CUSTOM_BACK_NAME])
+            [fileManager removeItemAtPath:[dir stringByAppendingPathComponent:file] error:NULL];
+
+    return [fileManager copyItemAtPath:path toPath:dest error:NULL] ? dest : path;
+}
+
+
+/* Use the picture at path as the custom card back, and select it. */
+- (BOOL) useCustomImageFile:(NSString*)path
+{
+    if (![self loadCustomImage:path])
+    {
+        NSRunAlertPanel(@"Custom Image",
+            @"Solitaire can't read %@ as a picture. Try a PNG, JPEG or TIFF file.",
+            @"OK", nil, nil, [path lastPathComponent]);
+        return NO;
+    }
+
+    path = [self storeCustomImage:path];
+    [imageFileName autorelease];
+    imageFileName = [path copy];
+    [[NSUserDefaults standardUserDefaults] setObject:imageFileName forKey:@"imageFileName"];
+
+    [cardBackMatrix selectCellWithTag:CS_CUSTOM];
+    [self saveCardBack:self];
+    return YES;
+}
+
+
+- (void) chooseCustomImage:sender
+{
+    NSOpenPanel* panel = [NSOpenPanel openPanel];
+
+    [panel setTitle:@"Choose a Card Back Picture"];
+    [panel setPrompt:@"Choose"];
+    [panel setCanChooseDirectories:NO];
+    [panel setAllowsMultipleSelection:NO];
+    [panel setAllowedFileTypes:readableImageTypes()];
+
+#ifdef GNUSTEP
+    if ([panel runModal] == NSOKButton)
+#else
+    if ([panel runModal] == NSModalResponseOK)
+#endif
+        [self useCustomImageFile:[[[panel URLs] objectAtIndex:0] path]];
+}
+
+
+/* The Custom Image cell: a button like the other card backs, showing the
+   picture once there is one. */
+- (void) updateCustomCell
+{
+    NSButtonCell* cell = [cardBackMatrix cellWithTag:CS_CUSTOM];
+
+    if (cell == nil)
+        return;		// Preferences panel not loaded yet
+
+    [cell setEnabled:YES];
+    if (sCardBackImage)
+    {
+        [cell setImage:sCardBackImage];
+        [cell setImagePosition:NSImageOnly];
+    }
+    else
+    {
+        [cell setImage:nil];
+        [cell setTitle:@"Custom\nImage\u2026"];
+        [cell setImagePosition:NSNoImage];
+    }
+#ifndef GNUSTEP
+    [cardBackMatrix setToolTip:sCardBackImage ?
+        @"Your picture. Click again to choose a different one, or drag a picture onto this window."
+        : @"Choose a picture for the card backs, or drag one onto this window."
+        forCell:cell];
+#endif
+}
+
 
 - (void) showPreferences:sender
 {
@@ -326,11 +444,20 @@ static NSColor * convertStringToColor(NSString *aString)
 	else
 	    [backgroundColorWell setEnabled:YES];
     
-	if(sCardBackImage){
-	    NSButtonCell* buttonCell = [cardBackMatrix cellWithTag:3];
-	    [buttonCell setImagePosition:NSImageOnly];
-	    [buttonCell setImage:sCardBackImage];
-	    [buttonCell setEnabled:YES];
+	{
+	    NSButtonCell* oldCell = [cardBackMatrix cellWithTag:CS_CUSTOM];
+	    NSButtonCell* newCell = [[[cardBackMatrix cellWithTag:CS_DEFAULT] copy] autorelease];
+	    NSInteger row, column;
+
+	    if (oldCell && [cardBackMatrix getRow:&row column:&column ofCell:oldCell])
+	    {
+		[newCell setTag:CS_CUSTOM];
+		[newCell setState:NSOffState];
+		[newCell setFont:[oldCell font]];
+		[cardBackMatrix putCell:newCell atRow:row column:column];
+		[cardBackMatrix selectCellWithTag:cardBack];
+	    }
+	    [self updateCustomCell];
 	}
     }
     
@@ -365,82 +492,47 @@ static NSColor * convertStringToColor(NSString *aString)
 }
 
 
-- (unsigned int) draggingEntered:(id <NSDraggingInfo>)sender
+/* Dragging a picture onto the Preferences window uses it as the custom
+   card back. */
+
+static NSString* imageFileOnPasteboard(NSPasteboard* pboard)
 {
-    foundFile = NO;
+    NSEnumerator* e;
+    NSString* path;
+
+    if (![[pboard types] containsObject:NSFilenamesPboardType])
+        return nil;
+    e = [[pboard propertyListForType:NSFilenamesPboardType] objectEnumerator];
+    while ((path = [e nextObject]))
+        if (isImageFile(path))
+            return path;
+    return nil;
+}
+
+
+- (NSDragOperation) draggingEntered:(id <NSDraggingInfo>)sender
+{
     return [self draggingUpdated:sender];
 }
 
 
-- (unsigned int) draggingUpdated:(id <NSDraggingInfo>)sender
+- (NSDragOperation) draggingUpdated:(id <NSDraggingInfo>)sender
 {
-    NSPasteboard *pboard;
-    NSArray *imageFileTypes=[NSImage imageFileTypes];
-
-    pboard = [sender draggingPasteboard];
-    if ([[pboard types] containsObject:NSFilenamesPboardType]) {
-    	NSArray* propertyList;
-       	NSString* listItem;
-    	NSString* itemExtension;
-    	NSEnumerator* listEnumerator;
-
-        propertyList = [pboard propertyListForType:NSFilenamesPboardType];
-        listEnumerator = [propertyList objectEnumerator];
-        while ((listItem = [listEnumerator nextObject])) {
-            itemExtension = [listItem pathExtension];
-            if ([imageFileTypes containsObject:itemExtension]) {
-                imageFileName = [listItem retain];
-		foundFile = YES;
-                break;	
-            }
-        }
-    }
-    if(!foundFile) 
-	    return NSDragOperationNone;
-    else
-	    return NSDragOperationCopy;
-}
-
-
-- (BOOL) prepareForDragOperation:(id <NSDraggingInfo>)sender
-{
-    if(foundFile) return YES;
-    return NO;
+    return imageFileOnPasteboard([sender draggingPasteboard]) ?
+        NSDragOperationCopy : NSDragOperationNone;
 }
 
 
 - (BOOL) performDragOperation:(id <NSDraggingInfo>)sender
 {
-    NSPasteboard *pboard;
-    NSArray *imageFileTypes=[NSImage imageFileTypes];
+    NSString* path = imageFileOnPasteboard([sender draggingPasteboard]);
 
-    pboard = [sender draggingPasteboard];
-    if ([[pboard types] containsObject:NSFilenamesPboardType]){
-	NSArray* propertyList;
-	NSString* listItem;
-	NSString* itemExtension;
-	NSEnumerator* listEnumerator;
-
-	propertyList = [pboard propertyListForType:NSFilenamesPboardType];
-	listEnumerator = [propertyList objectEnumerator];
-	while ((listItem = [listEnumerator nextObject])) {
-	    itemExtension = [listItem pathExtension];
-	    if ([imageFileTypes containsObject:itemExtension]) {
-		imageFileName = [listItem retain];
-		break;	    
-	    }
-	}
-    }
+    if (path == nil)
+        return NO;
     [NSApp activateIgnoringOtherApps:YES];
+    // Load it once the drag is over, so an error alert doesn't hold up Finder.
+    [self performSelector:@selector(useCustomImageFile:) withObject:path afterDelay:0.0];
     return YES;
-}    
-
-
-- (void) concludeDragOperation:(id <NSDraggingInfo>)sender
-{
-    [self performSelector:@selector(setNewImage:) withObject:self
-                  afterDelay:0.0];
-    foundFile = NO;
 }
 
 @end

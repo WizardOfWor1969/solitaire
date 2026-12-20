@@ -30,8 +30,7 @@
     CardSize 	cardSize;
     CardBack 	cardBack;
     BOOL 		preDrawCards;
-    NSString*	imageFileName;
-    BOOL 		foundFile;
+    NSString*	imageFileName;	// the custom card back picture, if any
 }
 
 - init;
@@ -40,16 +39,15 @@
 - (void) saveCardSize:sender;
 - (void) saveCardBack:sender;
 - (void) savePreDrawState:sender;
-- (void) setNewImage:sender;
+- (void) chooseCustomImage:sender;
+- (BOOL) useCustomImageFile:(NSString*)path;
 - (void) showPreferences:sender;
 - (CardSize) cardSize;
 - (CardBack) cardBack;
 - (NSColor *) backgroundColor;
 - (NSImage*) imageForSize:(CardSize)aSize;
-- (unsigned int) draggingEntered:(id <NSDraggingInfo>)sender;
-- (unsigned int) draggingUpdated:(id <NSDraggingInfo>)sender;
-- (BOOL) prepareForDragOperation:(id <NSDraggingInfo>)sender;
+- (NSDragOperation) draggingEntered:(id <NSDraggingInfo>)sender;
+- (NSDragOperation) draggingUpdated:(id <NSDraggingInfo>)sender;
 - (BOOL) performDragOperation:(id <NSDraggingInfo>)sender;
-- (void) concludeDragOperation:(id <NSDraggingInfo>)sender;
 
 @end
