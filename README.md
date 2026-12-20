@@ -172,3 +172,18 @@ domain CardSet for NEXTSTEP, and it is not to be sold.
 The `AlertPanel` sources in Forty Thieves and Pyramid come from a NeXT
 example, which states: "You may freely copy, distribute, and reuse the code
 in this example."
+
+### Provenance
+
+This code descends from Solitaire 2.1 (1994), whose credits carry the public
+domain notice above. The OpenStep conversion and later work that became
+release 3.2 (1995–1998) were published as source on the NeXT community FTP
+archives, such as ftp.next.peak.org, without terms of their own; the 3.2 and
+4.0 beta source releases contain no license beyond the notices quoted here.
+
+The 1998 developer documentation in `Documentation/` is kept as it was
+released. Its "All Rights Reserved" copyright footers come from the
+documentation template and name no copyright holder.
+
+If you contributed to an earlier release and have a concern about how your
+work is credited or licensed here, please open an issue.
