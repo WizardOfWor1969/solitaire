@@ -8,6 +8,7 @@
 #import "SuitPileDelegate.h"
 #import "DiscardPileDelegate.h"
 #import <SolitaireKit/CardPileView.h>
+#import "KlondikeSolver.h"
 
 /*---------------------------------------------------------------------------
 |
@@ -174,6 +175,7 @@ static id _klondikeSharedInstance = nil;
 
     [drawPileDelegate setDrawCardCount:[(KlondikePrefs*)prefs cardsToDraw]];
     [discardPileDelegate setDrawCardCount:[(KlondikePrefs*)prefs cardsToDraw]];
+    activeDrawCount = [(KlondikePrefs*)prefs cardsToDraw];
     
     //----------------------------------------------------------------
     //    Sync pile id's with current game window and set 
@@ -379,6 +381,7 @@ static BOOL canPlayOnColumn(Card* aCard, CardPileView* columnView)
 
 - (void) clearHint
 {
+    hintGeneration++;		// any solve in progress is now out of date
     [NSObject cancelPreviousPerformRequestsWithTarget:self
         selector:@selector(clearHint) object:nil];
     if (hintMonitor)
@@ -442,7 +445,7 @@ static BOOL canPlayOnColumn(Card* aCard, CardPileView* columnView)
         }];
 }
 
-- (void) hint:sender
+- (void) heuristicHint
 {
     CardPileView*	columns[7];
     CardPileView*	suitPiles[4];
@@ -568,6 +571,291 @@ static BOOL canPlayOnColumn(Card* aCard, CardPileView* columnView)
     }
 
     [self showHint:@"No more moves. Try Restart or New Deal." rects:[NSArray array]];
+}
+
+
+/*---------------------------------------------------------------------------
+|
+|    Solver-backed hints
+|
+|----------------------------------------------------------------------------
+|
+|    -hint: copies the position (every card, face-down ones and the stock
+|    order included) and runs KlondikeSolver on a background thread. If the
+|    game can be won, it suggests the first move of a winning line; if it
+|    can't, it says so; if the solver runs out of time, it falls back to
+|    -heuristicHint. Any click, new deal or restart bumps hintGeneration,
+|    so a result for a position that may have changed is thrown away;
+|    pressing Hint again while thinking resumes the wait.
+|
+\----------------------------------------------------------------------------*/
+
+#define SOLVE_SECONDS	3.0
+
+static unsigned char cardCode(Card* aCard)
+{
+    return (unsigned char)([aCard suit] * 13 + [aCard value]);
+}
+
+- (BOOL) snapshotState:(KSState*)state
+{
+    CardPileView*	columns[7];
+    CardPileView*	suitPiles[4];
+    CardPile*		pile;
+    int			c, k, n, total = 0;
+
+    columns[0] = gamePileView1; columns[1] = gamePileView2;
+    columns[2] = gamePileView3; columns[3] = gamePileView4;
+    columns[4] = gamePileView5; columns[5] = gamePileView6;
+    columns[6] = gamePileView7;
+    suitPiles[0] = suitPileView1; suitPiles[1] = suitPileView2;
+    suitPiles[2] = suitPileView3; suitPiles[3] = suitPileView4;
+
+    memset(state, 0, sizeof *state);
+
+    for (c = 0; c < 7; c++)
+    {
+        pile = [columns[c] cardPile];
+        n = [pile cardCount];
+        if (n > KS_MAXCOL) return NO;
+        state->colLen[c] = (unsigned char)n;
+        for (k = 0; k < n; k++)
+        {
+            Card* card = [pile cardAtIndex:k];
+            state->col[c][k] = cardCode(card);
+            if (![card isFaceUp]) state->colDown[c] = (unsigned char)(k + 1);
+        }
+        total += n;
+    }
+
+    for (c = 0; c < 4; c++)
+    {
+        pile = [suitPiles[c] cardPile];
+        if ([pile cardCount] > 0)
+            state->found[[[pile topCard] suit]] = (unsigned char)[pile cardCount];
+        total += [pile cardCount];
+    }
+
+    pile = [drawPileView cardPile];			// top card last
+    n = [pile cardCount];
+    if (n > 24) return NO;
+    for (k = 0; k < n; k++)
+        state->stock[k] = cardCode([pile cardAtIndex:k]);
+    state->nStock = (unsigned char)n;
+
+    // The waste: with Draw 3 only the top three cards are in the discard
+    // pile; the ones under them wait in recycleCardPile.
+    n = 0;
+    for (k = 0; k < [recycleCardPile cardCount] && n < 24; k++)
+        state->waste[n++] = cardCode([recycleCardPile cardAtIndex:k]);
+    pile = [discardPileView cardPile];
+    for (k = 0; k < [pile cardCount] && n < 24; k++)
+        state->waste[n++] = cardCode([pile cardAtIndex:k]);
+    state->nWaste = (unsigned char)n;
+
+    total += state->nStock + state->nWaste;
+    return total == 52;
+}
+
+/* "Thinking..." stays up until the answer replaces it or a click clears it. */
+- (void) showThinking
+{
+    [self showHint:@"Thinking\u2026" rects:[NSArray array]];
+    [NSObject cancelPreviousPerformRequestsWithTarget:self
+        selector:@selector(clearHint) object:nil];
+    solveGeneration = hintGeneration;
+}
+
+- (void) hint:sender
+{
+    KSState	state;
+    int		c;
+
+    if (!gameWindow || ![gameWindow isVisible]) return;
+
+    // Hint again while the solver is still thinking: the click cleared the
+    // overlay, but the position hasn't changed, so keep waiting for it.
+    if (hintSolving)
+    {
+        if ([self snapshotState:&state] &&
+            [solvingState isEqualToData:[NSData dataWithBytes:&state length:sizeof state]])
+            [self showThinking];
+        else
+            [self heuristicHint];	// moved on; the old answer is no use
+        return;
+    }
+
+    // A face-down card on top of a column just needs turning over.
+    for (c = 0; c < 7; c++)
+    {
+        CardPileView* views[7] = { gamePileView1, gamePileView2, gamePileView3,
+            gamePileView4, gamePileView5, gamePileView6, gamePileView7 };
+        Card* top = [[views[c] cardPile] topCard];
+
+        if (top && ![top isFaceUp])
+        {
+            [self heuristicHint];
+            return;
+        }
+    }
+
+    if (![self snapshotState:&state])
+    {
+        [self heuristicHint];
+        return;
+    }
+
+    hintSolving = YES;
+    [self showThinking];
+    [solvingState release];
+    solvingState = [[NSData alloc] initWithBytes:&state length:sizeof state];
+    {
+        NSDictionary* job = [NSDictionary dictionaryWithObjectsAndKeys:
+            solvingState, @"state",
+            [NSNumber numberWithInt:activeDrawCount], @"draw", nil];
+        NSThread* thread = [[NSThread alloc] initWithTarget:self
+            selector:@selector(solveInBackground:) object:job];
+
+        [thread setStackSize:16 * 1024 * 1024];	// the search recurses deeply
+        [thread start];
+        [thread release];
+    }
+}
+
+- (void) solveInBackground:(NSDictionary*)job
+{
+    NSAutoreleasePool*	pool = [[NSAutoreleasePool alloc] init];
+    KSState		state;
+    KSMove*		path = malloc(sizeof(KSMove) * KS_MAXPATH);
+    int			draw = [[job objectForKey:@"draw"] intValue];
+    int			len = 0;
+    KSResult		result = KS_UNKNOWN;
+    NSMutableDictionary* answer = [NSMutableDictionary dictionaryWithDictionary:job];
+
+    [[job objectForKey:@"state"] getBytes:&state length:sizeof state];
+    if (path)
+    {
+        result = KSSolve(&state, draw, SOLVE_SECONDS, path, &len);
+        if (result == KS_WIN && (len == 0 || !KSVerifyPath(&state, draw, path, len)))
+        {
+            NSLog(@"Klondike solver: winning line failed its replay check");
+            result = KS_UNKNOWN;
+        }
+        if (result == KS_WIN)
+            [answer setObject:[NSData dataWithBytes:&path[0] length:sizeof(KSMove)]
+                       forKey:@"move"];
+        free(path);
+    }
+    [answer setObject:[NSNumber numberWithInt:result] forKey:@"result"];
+    [self performSelectorOnMainThread:@selector(solveFinished:)
+                           withObject:answer waitUntilDone:NO];
+    [pool release];
+}
+
+- (void) solveFinished:(NSDictionary*)answer
+{
+    hintSolving = NO;
+    if (solveGeneration != hintGeneration ||
+        !gameWindow || ![gameWindow isVisible])
+        return;				// the position changed meanwhile
+
+    switch ([[answer objectForKey:@"result"] intValue])
+    {
+    case KS_WIN:
+        {
+            KSMove move;
+            [[answer objectForKey:@"move"] getBytes:&move length:sizeof move];
+            [self showSolverMove:move];
+        }
+        break;
+    case KS_LOST:
+        [self showHint:@"This game can't be won from here. Try Restart or New Deal."
+                 rects:[NSArray array]];
+        break;
+    default:
+        [self heuristicHint];
+        break;
+    }
+}
+
+- (void) showSolverMove:(KSMove)move
+{
+    CardPileView*	columns[7] = { gamePileView1, gamePileView2, gamePileView3,
+        gamePileView4, gamePileView5, gamePileView6, gamePileView7 };
+    CardPileView*	suitPiles[4] = { suitPileView1, suitPileView2,
+        suitPileView3, suitPileView4 };
+    CardPileView*	fromView = nil;
+    Card*		card = nil;
+    int			j;
+
+    switch (move.kind)
+    {
+    case KS_DRAW:
+        [self showHint:@"Click the stock to turn over more cards."
+                 rects:[NSArray arrayWithObject:
+                    [self hintRectForCard:[[drawPileView cardPile] topCard] run:NO in:drawPileView]]];
+        return;
+    case KS_REDEAL:
+        [self showHint:@"Click the empty stock to turn the waste pile back over."
+                 rects:[NSArray arrayWithObject:
+                    [self hintRectForCard:nil run:NO in:drawPileView]]];
+        return;
+    case KS_COL_TO_FOUND:
+        fromView = columns[move.from];
+        card = [[fromView cardPile] topCard];
+        break;
+    case KS_WASTE_TO_FOUND:
+    case KS_WASTE_TO_COL:
+        fromView = discardPileView;
+        card = [[fromView cardPile] topCard];
+        break;
+    case KS_COL_TO_COL:
+        fromView = columns[move.from];
+        card = [[fromView cardPile] cardAtIndex:[[fromView cardPile] cardCount] - move.count];
+        break;
+    }
+    if (!card)
+    {
+        [self heuristicHint];
+        return;
+    }
+
+    if (move.kind == KS_COL_TO_FOUND || move.kind == KS_WASTE_TO_FOUND)
+    {
+        for (j = 0; j < 4; j++)
+        {
+            if (canPlayOnSuitPile(card, suitPiles[j]))
+            {
+                Card* target = [[suitPiles[j] cardPile] topCard];
+
+                [self showHint:[NSString stringWithFormat:@"Move the %@ to the suit pile%@.",
+                        cardName(card), target ? [NSString stringWithFormat:@" on the %@", cardName(target)] : @""]
+                         rects:[NSArray arrayWithObjects:
+                            [self hintRectForCard:card run:NO in:fromView],
+                            [self hintRectForCard:target run:NO in:suitPiles[j]], nil]];
+                return;
+            }
+        }
+        [self heuristicHint];
+        return;
+    }
+
+    {
+        CardPileView*	toView = columns[move.to];
+        Card*		target = [[toView cardPile] topCard];
+        BOOL		run = (move.kind == KS_COL_TO_COL && move.count > 1);
+        NSString*	what = run ?
+            [NSString stringWithFormat:@"the cards from the %@ down", cardName(card)] :
+            [NSString stringWithFormat:@"the %@", cardName(card)];
+        NSString*	where = target ?
+            [NSString stringWithFormat:@"onto the %@", cardName(target)] :
+            @"into the empty column";
+
+        [self showHint:[NSString stringWithFormat:@"Move %@ %@.", what, where]
+                 rects:[NSArray arrayWithObjects:
+                    [self hintRectForCard:card run:run in:fromView],
+                    [self hintRectForCard:target run:NO in:toView], nil]];
+    }
 }
 
 

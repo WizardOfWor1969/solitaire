@@ -62,6 +62,11 @@
 
     NSView*		hintView;	/* yellow outlines shown by -hint: */
     id			hintMonitor;	/* clears the hint on the next click */
+    BOOL		hintSolving;	/* the solver is working on a hint */
+    unsigned int	hintGeneration;	/* bumped whenever a hint is cleared */
+    unsigned int	solveGeneration; /* the hint the running solve will fill */
+    NSData*		solvingState;	/* the position being solved */
+    int			activeDrawCount; /* 1 or 3, as dealt */
 }
 
 /*" Our single instance "*/

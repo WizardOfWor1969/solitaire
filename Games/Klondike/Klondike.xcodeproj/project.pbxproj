@@ -10,6 +10,7 @@
 		930CD8E39AAC16AD70E7EF05 /* Klondike.tiff in Resources */ = {isa = PBXBuildFile; fileRef = D7613D1168E2D5FC07BBED2E /* Klondike.tiff */; };
 		1B5EA3A62956491C000D980E /* KlondikePrefs.m in Sources */ = {isa = PBXBuildFile; fileRef = 1B5EA3932956491C000D980E /* KlondikePrefs.m */; };
 		1B5EA3A72956491C000D980E /* GamePileDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = 1B5EA3952956491C000D980E /* GamePileDelegate.m */; };
+		1B5EAF032956491C000D980E /* KlondikeSolver.c in Sources */ = {isa = PBXBuildFile; fileRef = 1B5EAF012956491C000D980E /* KlondikeSolver.c */; };
 		1B5EA3A82956491C000D980E /* Klondike.m in Sources */ = {isa = PBXBuildFile; fileRef = 1B5EA3962956491C000D980E /* Klondike.m */; };
 		1B5EA3A92956491C000D980E /* Rules.xib in Resources */ = {isa = PBXBuildFile; fileRef = 1B5EA39A2956491C000D980E /* Rules.xib */; };
 		1B5EA3AA2956491C000D980E /* LargeGame.xib in Resources */ = {isa = PBXBuildFile; fileRef = 1B5EA39B2956491C000D980E /* LargeGame.xib */; };
@@ -29,6 +30,8 @@
 		1B5EA3932956491C000D980E /* KlondikePrefs.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = KlondikePrefs.m; sourceTree = "<group>"; };
 		1B5EA3942956491C000D980E /* DiscardPileDelegate.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = DiscardPileDelegate.h; sourceTree = "<group>"; };
 		1B5EA3952956491C000D980E /* GamePileDelegate.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = GamePileDelegate.m; sourceTree = "<group>"; };
+		1B5EAF012956491C000D980E /* KlondikeSolver.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = KlondikeSolver.c; sourceTree = "<group>"; };
+		1B5EAF022956491C000D980E /* KlondikeSolver.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = KlondikeSolver.h; sourceTree = "<group>"; };
 		1B5EA3962956491C000D980E /* Klondike.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = Klondike.m; sourceTree = "<group>"; };
 		1B5EA3972956491C000D980E /* GamePileDelegate.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = GamePileDelegate.h; sourceTree = "<group>"; };
 		1B5EA3982956491C000D980E /* DrawPileDelegate.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = DrawPileDelegate.h; sourceTree = "<group>"; };
@@ -88,6 +91,8 @@
 				1B5EA3952956491C000D980E /* GamePileDelegate.m */,
 				1B5EA39D2956491C000D980E /* Klondike.h */,
 				1B5EA3962956491C000D980E /* Klondike.m */,
+				1B5EAF022956491C000D980E /* KlondikeSolver.h */,
+				1B5EAF012956491C000D980E /* KlondikeSolver.c */,
 				1B5EA3992956491C000D980E /* KlondikePrefs.h */,
 				1B5EA3932956491C000D980E /* KlondikePrefs.m */,
 				1B5EA39B2956491C000D980E /* LargeGame.xib */,
@@ -179,6 +184,7 @@
 				1B5EA3A72956491C000D980E /* GamePileDelegate.m in Sources */,
 				1B5EA3A62956491C000D980E /* KlondikePrefs.m in Sources */,
 				1B5EA3A82956491C000D980E /* Klondike.m in Sources */,
+				1B5EAF032956491C000D980E /* KlondikeSolver.c in Sources */,
 				1B5EA3AD2956491C000D980E /* SuitPileDelegate.m in Sources */,
 				1B5EA3AB2956491C000D980E /* DiscardPileDelegate.m in Sources */,
 			);
