@@ -74,6 +74,14 @@ mkdir -p "$APPDIR/usr/bin" "$GS_DIR/Applications" "$GS_DIR/Bundles" "$GS_DIR/Lib
 
 cp -a "$APP_SRC" "$GS_DIR/Applications/"
 
+# gnustep-make compiles with -g even without debug=yes; strip the app, the
+# framework and the games in this copy only, so the build in the source
+# tree keeps its symbols for debugging. (The GNUstep and system libraries
+# added below come from distribution packages, already stripped.)
+find "$GS_DIR/Applications/Solitaire.app" -type f -print0 |
+    xargs -0 file -0 | awk -F'\0' '$2 ~ /ELF/ { printf "%s\0", $1 }' |
+    xargs -0 strip --strip-unneeded
+
 # Debian keeps much of the GNUstep system domain as symlinks into
 # /usr/share and /etc/alternatives; copy what they point at.
 cp -rL "$GS_LIBRARY/Bundles/$BACK_NAME.bundle" "$GS_DIR/Bundles/"
@@ -81,12 +89,16 @@ for sound in "$GS_LIBRARY"/Bundles/*.nssound
 do
     [ -e "$sound" ] && cp -rL "$sound" "$GS_DIR/Bundles/"
 done
+# The gui reads and writes RTF (the Help window) through these plug-ins.
+cp -rL "$GS_LIBRARY/Bundles/TextConverters" "$GS_DIR/Bundles/"
 for lib in "gnustep-base/Versions/$BASE_VERSION" "gnustep-gui/Versions/$GUI_VERSION"
 do
     mkdir -p "$GS_DIR/Libraries/$lib"
     cp -rL "$GS_LIBRARY/Libraries/$lib/Resources" "$GS_DIR/Libraries/$lib/"
 done
-for dir in ColorPickers Colors KeyBindings PostScript
+# Images holds GNUstep's own control artwork (radio buttons, check boxes,
+# arrows); Sounds the system sounds it plays by name, such as the beep.
+for dir in ColorPickers Colors Images KeyBindings PostScript Sounds
 do
     [ -e "$GS_LIBRARY/$dir" ] && cp -rL "$GS_LIBRARY/$dir" "$GS_DIR/"
 done
