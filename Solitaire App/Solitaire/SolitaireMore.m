@@ -124,7 +124,7 @@
         NSString *file = [files objectAtIndex:i];
         if ([[file pathExtension] isEqualToString:@"bundle"]) {
             [self addGameToList:file dir:dirname];
-        }else {NSLog(@"%@\n",[file pathExtension]); }
+        }
     }
 }
 
