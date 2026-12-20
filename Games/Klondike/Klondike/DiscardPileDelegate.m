@@ -41,7 +41,7 @@
             if ([[suitCardPileViews[i] delegate] canAcceptPile:cardPile from:aCardPileView in:suitCardPileViews[i]]) {
                 [[suitCardPileViews[i] cardPile] addCard:[cardPile topCard]];
                 [cardPile removeCard:[cardPile topCard]];
-                if (tempCard = [recycleCardPile dealTopCard]) {
+                if ((tempCard = [recycleCardPile dealTopCard])) {
                     [cardPile insertCard:tempCard at:CS_BOTTOM];
                 }
                 [aCardPileView display];

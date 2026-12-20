@@ -6,6 +6,9 @@
 #if defined (WIN32)
 #define random() rand()
 #define srandom(x) srand(x)
+#elif defined (GNUSTEP)
+// NeXT's <libc.h> does not exist on Linux; random() lives in stdlib.
+#import <stdlib.h>
 #else
 #import <libc.h>
 #endif

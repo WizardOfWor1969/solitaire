@@ -6,6 +6,166 @@
 #import <SolitaireKit/SmallCard.h>
 #import <SolitaireKit/Card.h>
 
+// Xcode compiles each .xib into a .nib; gnustep-make installs the .xib as is.
+#ifdef GNUSTEP
+#define NIB_TYPE @"xib"
+#else
+#define NIB_TYPE @"nib"
+#endif
+
+
+#ifdef GNUSTEP
+/* A game's nibs name their pictures (e.g. image="Klondike"). macOS looks
+   those up in the game's bundle, but GNUstep's xib loader only searches
+   the app, so register the bundle's pictures under their names first. */
+static void registerBundleImages(NSBundle* aBundle)
+{
+    NSEnumerator*	e = [[aBundle pathsForResourcesOfType:@"tiff"
+				inDirectory:nil] objectEnumerator];
+    NSString*		imagePath;
+
+    while ((imagePath = [e nextObject]) != nil)
+    {
+        NSString* imageName = [[imagePath lastPathComponent]
+				stringByDeletingPathExtension];
+
+        if ([NSImage imageNamed:imageName] == nil)
+        {
+            NSImage* image = [[NSImage alloc] initWithContentsOfFile:imagePath];
+
+            [image setName:imageName];	// the name keeps the image alive
+        }
+    }
+}
+
+/* GNUstep's loader for the newer xib format leaves out a text view's
+   <attributedString>, so a rules window saved in that format comes up with
+   an empty text view. Rebuild the text from the xib's <fragment> elements:
+   their text, font and paragraph alignment. */
+
+static NSTextView* findEmptyTextView(NSView* aView)
+{
+    NSEnumerator*	e;
+    NSView*		subview;
+
+    if ([aView isKindOfClass:[NSTextView class]])
+        return [[(NSTextView*)aView string] length] == 0 ? (NSTextView*)aView : nil;
+
+    e = [[aView subviews] objectEnumerator];
+    while ((subview = [e nextObject]) != nil)
+    {
+        NSTextView* found = findEmptyTextView(subview);
+
+        if (found)
+            return found;
+    }
+    return nil;
+}
+
+static NSString* decodeXibBase64(NSString* encoded)
+{
+    // Interface Builder wraps the base64 over lines and drops the padding.
+    NSMutableString*	clean = [NSMutableString string];
+    NSData*		data;
+    NSUInteger		i;
+
+    for (i = 0; i < [encoded length]; i++)
+    {
+        unichar c = [encoded characterAtIndex:i];
+
+        if (![[NSCharacterSet whitespaceAndNewlineCharacterSet] characterIsMember:c])
+            [clean appendFormat:@"%C", c];
+    }
+    while ([clean length] % 4)
+        [clean appendString:@"="];
+
+    data = [[[NSData alloc] initWithBase64EncodedString:clean options:0] autorelease];
+    return data ? [[[NSString alloc] initWithData:data
+        encoding:NSUTF8StringEncoding] autorelease] : @"";
+}
+
+static NSFont* fontForXibElement(NSXMLElement* fontElement)
+{
+    NSString*	name = [[fontElement attributeForName:@"name"] stringValue];
+    CGFloat	size = [[[fontElement attributeForName:@"size"] stringValue] doubleValue];
+    NSFont*	font;
+
+    if (size <= 0.0)
+        size = [NSFont systemFontSize];
+    if (name && (font = [NSFont fontWithName:name size:size]))
+        return font;
+
+    // The Mac fonts named in the xib may not exist here; keep their style.
+    font = [NSFont userFontOfSize:size];
+    if ([name rangeOfString:@"Bold"].location != NSNotFound)
+        font = [[NSFontManager sharedFontManager] convertFont:font toHaveTrait:NSBoldFontMask];
+    if ([name rangeOfString:@"Italic"].location != NSNotFound ||
+        [name rangeOfString:@"Oblique"].location != NSNotFound)
+        font = [[NSFontManager sharedFontManager] convertFont:font toHaveTrait:NSItalicFontMask];
+    return font;
+}
+
+static NSAttributedString* textFromXib(NSString* xibPath)
+{
+    NSData*			data = [NSData dataWithContentsOfFile:xibPath];
+    NSXMLDocument*		doc;
+    NSMutableAttributedString*	text = [[[NSMutableAttributedString alloc] init] autorelease];
+    NSEnumerator*		e;
+    NSXMLElement*		fragment;
+
+    if (data == nil)
+        return text;
+    doc = [[[NSXMLDocument alloc] initWithData:data options:0 error:NULL] autorelease];
+    e = [[doc nodesForXPath:@"//textView/attributedString/fragment" error:NULL]
+        objectEnumerator];
+    while ((fragment = [e nextObject]) != nil)
+    {
+        NSString*		content = [[fragment attributeForName:@"content"] stringValue];
+        NSMutableDictionary*	attributes = [NSMutableDictionary dictionary];
+        NSArray*		nodes;
+
+        if (content == nil)
+        {
+            NSXMLElement* stringElement = [[fragment elementsForName:@"string"] lastObject];
+
+            content = [stringElement stringValue];
+            if ([[[stringElement attributeForName:@"base64-UTF8"] stringValue]
+                isEqualToString:@"YES"])
+                content = decodeXibBase64(content);
+        }
+        if (content == nil)
+            continue;
+
+        nodes = [fragment nodesForXPath:@"attributes/font" error:NULL];
+        if ([nodes count])
+            [attributes setObject:fontForXibElement([nodes objectAtIndex:0])
+                forKey:NSFontAttributeName];
+
+        nodes = [fragment nodesForXPath:@"attributes/paragraphStyle" error:NULL];
+        if ([nodes count] && [[[[nodes objectAtIndex:0] attributeForName:@"alignment"]
+            stringValue] isEqualToString:@"center"])
+        {
+            NSMutableParagraphStyle* style =
+                [[[NSParagraphStyle defaultParagraphStyle] mutableCopy] autorelease];
+
+            [style setAlignment:NSCenterTextAlignment];
+            [attributes setObject:style forKey:NSParagraphStyleAttributeName];
+        }
+
+        [text appendAttributedString:[[[NSAttributedString alloc]
+            initWithString:content attributes:attributes] autorelease]];
+    }
+    return text;
+}
+
+static void fillEmptyRulesText(NSWindow* window, NSString* xibPath)
+{
+    NSTextView* textView = findEmptyTextView([window contentView]);
+
+    if (textView)
+        [[textView textStorage] setAttributedString:textFromXib(xibPath)];
+}
+#endif
 
 //static id _SolEngine;
 #if 0
@@ -58,7 +218,10 @@ id SolGameController(void)
     bundle = aBundle;
     gameName = [name copy];
 
-    if (path = [bundle pathForResource:@"Engine" ofType:@"nib"])
+#ifdef GNUSTEP
+    registerBundleImages(bundle);
+#endif
+    if ((path = [bundle pathForResource:@"Engine" ofType:NIB_TYPE]))
     {
 		[NSBundle loadNibFile:path externalNameTable:
 			[NSDictionary dictionaryWithObjectsAndKeys:self, 
@@ -109,11 +272,14 @@ id SolGameController(void)
     {
         NSString* path;
 	
-	if (path = [bundle pathForResource:@"Rules" ofType:@"nib"])
+	if ((path = [bundle pathForResource:@"Rules" ofType:NIB_TYPE]))
 	{
 	    [NSBundle loadNibFile:path externalNameTable:
 	    	[NSDictionary dictionaryWithObjectsAndKeys:self, 
 		@"NSOwner", nil] withZone:[self zone]];
+#ifdef GNUSTEP
+	    fillEmptyRulesText(rulesWindow, path);
+#endif
 	}
 	path = [NSString stringWithFormat:@"%@Rules",gameName];
 	[rulesWindow setFrameAutosaveName:path];
@@ -218,7 +384,7 @@ id SolGameController(void)
     else
 	nibname = @"LargeGame";
 
-    if ((path = [bundle pathForResource:nibname ofType:@"nib"]) == nil)
+    if ((path = [bundle pathForResource:nibname ofType:NIB_TYPE]) == nil)
     {
         if (aCardSize == CS_SMALL)
 	{
@@ -231,7 +397,7 @@ id SolGameController(void)
 	    *realSize = CS_SMALL;
 	}
 	
-	if ((path = [bundle pathForResource:nibname ofType:@"nib"]) == nil)
+	if ((path = [bundle pathForResource:nibname ofType:NIB_TYPE]) == nil)
         {
 	    NSRunAlertPanel(gameName,LOCALIZED_NONIB_MSG, @"", 
 		nil, nil);

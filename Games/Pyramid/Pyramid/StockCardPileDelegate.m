@@ -95,12 +95,12 @@
 	{
 	    int result;
 	    
-	    [[alertPanel first] setTitle:LOCALIZED_LEAVE_ON_WASTE];
-	    [[alertPanel second] setTitle:LOCALIZED_REMOVE_THEM];
-	    [[alertPanel message] setStringValue:LOCALIZED_TURN_MATCH];
-	    [[alertPanel alert] setStringValue:LOCALIZED_GAME_NAME];
-	    [alertPanel run:self];
-	    result = [alertPanel lastResult];
+	    [[(AlertPanel*)alertPanel first] setTitle:LOCALIZED_LEAVE_ON_WASTE];
+	    [[(AlertPanel*)alertPanel second] setTitle:LOCALIZED_REMOVE_THEM];
+	    [[(AlertPanel*)alertPanel message] setStringValue:LOCALIZED_TURN_MATCH];
+	    [[(AlertPanel*)alertPanel alert] setStringValue:LOCALIZED_GAME_NAME];
+	    [(AlertPanel*)alertPanel run:self];
+	    result = [(AlertPanel*)alertPanel lastResult];
 	    
 	    if (result == NSAlertAlternateReturn)
 	    {

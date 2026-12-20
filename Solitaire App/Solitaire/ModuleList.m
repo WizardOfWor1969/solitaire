@@ -86,7 +86,7 @@
 |			
 \---------------------------------------------------------------------------*/
 
-- controller
+- (GameModule*) controller
 {    
     return controller;
 }
@@ -260,7 +260,7 @@
     return [[modules objectAtIndex:i] path];
 }
 
-static int docompare(id x, id y, void *nothing)
+static NSInteger docompare(id x, id y, void *nothing)
 {
     return [[x realName] compare:[y realName] 
 	options:NSCaseInsensitiveSearch];

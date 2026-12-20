@@ -1,12 +1,12 @@
 /* like it says */
-"The card just turned up and the card on the waste pile add to 13.";
+"The card just turned up and the card on the waste pile add to 13." = "The card just turned up and the card on the waste pile add to 13.";
 
 /* Convert name of bundle to name displayed in the game selection browser */
 "Pyramid" = "Pyramid";
 
 /* second option */
-"Discard them.";
+"Discard them." = "Discard them.";
 
 /* option in above panel */
-"Leave them on the waste pile.";
+"Leave them on the waste pile." = "Leave them on the waste pile.";
 

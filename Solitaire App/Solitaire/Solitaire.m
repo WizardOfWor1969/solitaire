@@ -4,7 +4,13 @@
  
 #if !defined (WIN32)
 //#import <SoundKit/SoundKit.h>
+#if defined (GNUSTEP)
+// NeXT's <libc.h> does not exist on Linux.
+#import <stdlib.h>
+#import <unistd.h>
+#else
 #import <libc.h>
+#endif
 #endif
 
 #import "Solitaire.h"
@@ -386,7 +392,7 @@
 |			
 \---------------------------------------------------------------------------*/
 
-- (void)addCellWithString:(NSString *)str at:(int)row toMatrix:matrix
+- (void)addCellWithString:(NSString *)str at:(int)row toMatrix:(NSMatrix *)matrix
 {
     NSBrowserCell* theCell;
     
@@ -645,7 +651,7 @@
     NSString *path = [[NSBundle bundleForClass:[self class]] pathForResource:@"Info" ofType:@"nib"];
     [NSBundle loadNibFile:path externalNameTable:[NSDictionary dictionaryWithObjectsAndKeys:self, @"NSOwner", nil] withZone:[self zone]];
 */
-        [NSBundle loadNibNamed:@"Info.nib" owner:self];
+        [NSBundle loadNibNamed:@"Info" owner:self];
 
 	[infoPanel setFrameAutosaveName:@"InfoPanel"];
 
@@ -679,7 +685,7 @@
 {
     if (!settingsPanel)
       {
-        [NSBundle loadNibNamed:@"SolitairePanels.nib" owner:self];
+        [NSBundle loadNibNamed:@"SolitairePanels" owner:self];
         [settingsPanel setFrameAutosaveName:@"SettingsPanel"];
         [settingsPanel makeFirstResponder:gameSelectionBrowser];
       }
@@ -822,7 +828,7 @@
     [NSBundle loadNibFile:path externalNameTable:[NSDictionary dictionaryWithObjectsAndKeys:self, @"NSOwner", nil] withZone:[self zone]];
     };
 */
-        [NSBundle loadNibNamed:@"Winner.nib" owner:self];
+        [NSBundle loadNibNamed:@"Winner" owner:self];
     }
     [winPanel makeKeyAndOrderFront:self];
 

@@ -1,4 +1,7 @@
+// The NeXT List class is not used here, and GNUstep has no <objc/List.h>.
+#ifndef GNUSTEP
 #import <objc/List.h>
+#endif
 
 #import <AppKit/NSApplication.h>
 #import <AppKit/NSMatrix.h>

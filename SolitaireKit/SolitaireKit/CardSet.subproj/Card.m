@@ -206,7 +206,7 @@ static BOOL _preDrawnImagesAvailable;
 }
 
 
-+ (void) setCardBackImage:theImage
++ (void) setCardBackImage:(NSImage *)theImage
 /*"
    Sets a custom image used to draw the back of the card.
 "*/

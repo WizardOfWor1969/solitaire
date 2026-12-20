@@ -5,7 +5,7 @@
 
 @implementation DrawPileDelegate
 
-- (void) setDiscardCardPileView:theView
+- (void) setDiscardCardPileView:(CardPileView*)theView
 {
     discardCardPileView = theView; 
 }
@@ -36,7 +36,7 @@
     {
         if (maxIndex == 1)
 	{
-	    if (drawCard = [drawCardPile dealTopCard])
+	    if ((drawCard = [drawCardPile dealTopCard]))
 	    {
             [drawCard flip];
             [discardCardPile addCard:drawCard];
@@ -51,7 +51,7 @@
 	    
 	    for (drawIndex = 0; drawIndex < maxIndex; drawIndex++)
 	    {
-	        if (drawCard = [drawCardPile dealTopCard])
+	        if ((drawCard = [drawCardPile dealTopCard]))
               {
                 [drawCard flip];
                 [discardCardPile addCard:drawCard];
@@ -60,7 +60,7 @@
 	    extra = maxIndex - [discardCardPile cardCount];
 	    for (drawIndex = 0; drawIndex < extra; drawIndex++)
 	    {
-            if (aCard = [recycleCardPile dealTopCard])
+            if ((aCard = [recycleCardPile dealTopCard]))
               {
                 [discardCardPile insertCard:aCard at:CS_BOTTOM];
               }	    

@@ -3,6 +3,7 @@
 #import <SolitaireKit/CardSet.h>
 #import "CardPileView.h"
 #import "RDECocoaGlue_DisplayPostScript.h"
+#import <sys/wait.h>
 /*--------------------------------------------------------------------------
 |
 |    CardPileView Globals
@@ -429,7 +430,6 @@ static NSString* CardPilePBoardType;
 	    [backgroundColor set];
 	 /*   NSRectFill(theRect.origin.x, theRect.origin.y,
 			theRect.size.width, theRect.size.height);*/
-        NSRect(theRect);
 	}
 	else if (beneath)
 	{

@@ -40,7 +40,7 @@
 
 - (void) saveCardsToDraw:sender
 {
-    cardsToDraw = [[cardsToDrawMatrix selectedCell] tag];
+    cardsToDraw = [(NSCell*)[cardsToDrawMatrix selectedCell] tag];
     [[NSUserDefaults standardUserDefaults] setInteger:[self cardsToDraw] forKey:@"CardsToDraw"]; 
 }
 

@@ -36,10 +36,10 @@
                             <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                             <subviews>
                                 <box fixedFrame="YES" title="Lifetime" translatesAutoresizingMaskIntoConstraints="NO" id="39">
-                                    <rect key="frame" x="10" y="78" width="121" height="58"/>
+                                    <rect key="frame" x="10" y="76" width="121" height="64"/>
                                     <autoresizingMask key="autoresizingMask"/>
                                     <view key="contentView" id="QVb-N8-KDE">
-                                        <rect key="frame" x="3" y="3" width="115" height="37"/>
+                                        <rect key="frame" x="3" y="3" width="115" height="43"/>
                                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                                         <subviews>
                                             <textField verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" fixedFrame="YES" preferredMaxLayoutWidth="41" translatesAutoresizingMaskIntoConstraints="NO" id="33">
@@ -83,10 +83,10 @@
                                     <font key="titleFont" metaFont="system" size="14"/>
                                 </box>
                                 <box fixedFrame="YES" title="Current" translatesAutoresizingMaskIntoConstraints="NO" id="50">
-                                    <rect key="frame" x="10" y="10" width="121" height="58"/>
+                                    <rect key="frame" x="10" y="8" width="121" height="64"/>
                                     <autoresizingMask key="autoresizingMask"/>
                                     <view key="contentView" id="ZB8-am-82m">
-                                        <rect key="frame" x="3" y="3" width="115" height="37"/>
+                                        <rect key="frame" x="3" y="3" width="115" height="43"/>
                                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                                         <subviews>
                                             <textField verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" fixedFrame="YES" preferredMaxLayoutWidth="41" translatesAutoresizingMaskIntoConstraints="NO" id="56">

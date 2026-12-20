@@ -56,7 +56,14 @@ static NSImage* _infoImage;
         fadeFraction = 0.0;
         fadeTimer = [NSTimer timerWithTimeInterval:FADE_INTERVAL target:self
             selector:@selector(fadeStep:) userInfo:nil repeats:YES];
+#ifdef GNUSTEP
+        // GNUstep accepts NSRunLoopCommonModes but never fires timers
+        // added to it, so name the modes the panel actually runs in.
+        [[NSRunLoop currentRunLoop] addTimer:fadeTimer forMode:NSDefaultRunLoopMode];
+        [[NSRunLoop currentRunLoop] addTimer:fadeTimer forMode:NSEventTrackingRunLoopMode];
+#else
         [[NSRunLoop currentRunLoop] addTimer:fadeTimer forMode:NSRunLoopCommonModes];
+#endif
     }
     [self setNeedsDisplay:YES];
 }

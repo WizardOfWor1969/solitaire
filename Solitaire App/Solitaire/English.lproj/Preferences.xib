@@ -111,17 +111,17 @@ Image</string>
                                     <color key="backgroundColor" white="1" alpha="1" colorSpace="calibratedWhite"/>
                                     <size key="cellSize" width="75" height="15"/>
                                     <size key="intercellSpacing" width="0.0" height="3"/>
-                                    <buttonCell key="prototype" type="radio" title="Radio" imagePosition="leading" alignment="left" inset="2" id="59">
+                                    <buttonCell key="prototype" type="radio" title="Radio" imagePosition="left" alignment="left" inset="2" id="59">
                                         <behavior key="behavior" pushIn="YES" changeContents="YES" doesNotDimImage="YES" lightByContents="YES"/>
                                         <font key="font" size="12" name="Helvetica"/>
                                     </buttonCell>
                                     <cells>
                                         <column>
-                                            <buttonCell type="radio" title="Small" imagePosition="leading" alignment="left" state="on" inset="2" id="11">
+                                            <buttonCell type="radio" title="Small" imagePosition="left" alignment="left" state="on" inset="2" id="11">
                                                 <behavior key="behavior" pushIn="YES" changeContents="YES" doesNotDimImage="YES" lightByContents="YES"/>
                                                 <font key="font" size="12" name="Helvetica"/>
                                             </buttonCell>
-                                            <buttonCell type="radio" title="Large" imagePosition="leading" alignment="left" tag="1" inset="2" id="22">
+                                            <buttonCell type="radio" title="Large" imagePosition="left" alignment="left" tag="1" inset="2" id="22">
                                                 <behavior key="behavior" pushIn="YES" changeContents="YES" doesNotDimImage="YES" lightByContents="YES"/>
                                                 <font key="font" size="12" name="Helvetica"/>
                                             </buttonCell>
@@ -209,7 +209,7 @@ DQ
                     <button fixedFrame="YES" imageHugsTitle="YES" translatesAutoresizingMaskIntoConstraints="NO" id="28">
                         <rect key="frame" x="64" y="45" width="368" height="15"/>
                         <autoresizingMask key="autoresizingMask"/>
-                        <buttonCell key="cell" type="check" title="Pre-draw cards" imagePosition="leading" alignment="left" inset="2" id="55">
+                        <buttonCell key="cell" type="check" title="Pre-draw cards" imagePosition="left" alignment="left" inset="2" id="55">
                             <behavior key="behavior" pushIn="YES" changeContents="YES" doesNotDimImage="YES" lightByContents="YES"/>
                             <font key="font" size="12" name="Helvetica-Bold"/>
                         </buttonCell>

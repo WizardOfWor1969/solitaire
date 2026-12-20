@@ -25,8 +25,8 @@
 #else
 #define SOLFRAMEWORK_EXTERN			extern
 #define SOLFRAMEWORK_PRIVATE_EXTERN	__private_extern
-#endif __cplusplus
+#endif // __cplusplus
 
 
 
-#endif SOLFRAMEKWORK_H
+#endif // SOLFRAMEKWORK_H

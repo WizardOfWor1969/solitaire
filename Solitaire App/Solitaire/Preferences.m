@@ -3,6 +3,7 @@
 #import "Preferences.h"
 #import <SolitaireKit/SmallCard.h>
 #import <SolitaireKit/Card.h>
+#import <sys/wait.h>
 
 #define TIFF_IMAGE 1
 #define EPS_IMAGE 2
@@ -28,7 +29,7 @@ static int checkImageType(NSString *filename)
 
 static NSString* convertColorToString(NSColor * aColor)
 {
-    float r,g,b;
+    CGFloat r,g,b;	// getRed:green:blue:alpha: writes CGFloats (double on 64-bit)
 
     [[aColor colorUsingColorSpaceName:NSCalibratedRGBColorSpace] getRed:&r 
 	green:&g blue:&b alpha:NULL];
@@ -181,7 +182,6 @@ static NSColor * convertStringToColor(NSString *aString)
 {
     NSImageRep* 	originalRep=nil;
     NSButtonCell* 	buttonCell;
-    NSRect 			imageRect;
     NSRect 			largeRect = {{0,0},{91.0, 153.0}};
     NSRect 			smallRect = {{0,0},{67.0, 114.0}};
     NSData* 		imageData;
@@ -190,7 +190,6 @@ static NSColor * convertStringToColor(NSString *aString)
     if (imageType == TIFF_IMAGE) {
         imageData = [NSData dataWithContentsOfFile:imageFileName];
         originalRep = [[NSBitmapImageRep alloc] initWithData:imageData];
-        (imageRect.size) = [originalRep size];
   
     	if (!imageData) {
             NSRunAlertPanel(@"Custom Image Error",
@@ -203,7 +202,6 @@ static NSColor * convertStringToColor(NSString *aString)
         imageData = [NSData dataWithContentsOfFile:imageFileName];	
         originalRep = [[NSEPSImageRep allocWithZone:[self zone]]
         initWithData:imageData];
-        imageRect = [(NSEPSImageRep*)originalRep boundingBox];
         [originalRep setOpaque:YES];
 
         if (!originalRep) {
@@ -222,7 +220,6 @@ static NSColor * convertStringToColor(NSString *aString)
 
         originalRep = [[NSBitmapImageRep allocWithZone:[self zone]]
             initWithData:data];
-        (imageRect.size) = [originalRep size];
 
         if(!originalRep){
             NSRunAlertPanel(@"Custom Image Error", @"Error in converting or could not find the image file, %@, for the custom card back.", @"OK", nil, nil, imageFileName);
@@ -236,7 +233,6 @@ static NSColor * convertStringToColor(NSString *aString)
     
     [[NSUserDefaults standardUserDefaults] setObject:imageFileName 
 	forKey:@"imageFileName"];
-    imageRect.origin.x = 0.0; imageRect.origin.y = 0.0;
 
     if(cardBackImage) [cardBackImage release];
     if(sCardBackImage) [sCardBackImage release];
@@ -291,7 +287,7 @@ static NSColor * convertStringToColor(NSString *aString)
 	withZone:[self zone]];
 */
 
-	[NSBundle loadNibNamed:@"Preferences.nib" owner:self];
+	[NSBundle loadNibNamed:@"Preferences" owner:self];
 
 	// The small card-back images live in SolitaireKit.framework, not
 	// in the app, so the nib's by-name image lookups can't find them.
@@ -301,7 +297,14 @@ static NSColor * convertStringToColor(NSString *aString)
 	    int tag;
 	    for (tag = 0; tag < 3; tag++)
 	    {
+#ifdef GNUSTEP
+		// -[NSBundle imageForResource:] is newer than this GNUstep.
+		NSString *imagePath = [kit pathForImageResource:names[tag]];
+		NSImage *image = imagePath ? [[[NSImage alloc]
+		    initWithContentsOfFile:imagePath] autorelease] : nil;
+#else
 		NSImage *image = [kit imageForResource:names[tag]];
+#endif
 		if (image)
 		    [[cardBackMatrix cellWithTag:tag] setImage:image];
 	    }

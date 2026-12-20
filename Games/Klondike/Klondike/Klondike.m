@@ -10,6 +10,12 @@
 #import <SolitaireKit/CardPileView.h>
 #import "KlondikeSolver.h"
 
+/* Methods used before they are defined; gcc wants them declared. */
+@interface Klondike ()
+- (void) clearHint;
+- (void) showSolverMove:(KSMove)move;
+@end
+
 /*---------------------------------------------------------------------------
 |
 |    KlondikeHintView
@@ -39,10 +45,39 @@
     [super dealloc];
 }
 
+#ifdef GNUSTEP
+/* GNUstep has no NSEvent local monitors, so instead of letting clicks
+   through, the hint view takes the click, clears the hint and hands the
+   click on to whatever is underneath. */
+- (BOOL) acceptsFirstMouse:(NSEvent*)theEvent
+{
+    return YES;
+}
+
+- (void) passClickThrough:(NSEvent*)theEvent
+{
+    NSWindow* window = [self window];
+
+    [[self retain] autorelease];	// -clearHint releases us
+    [[Klondike sharedInstance] clearHint];
+    [window sendEvent:theEvent];
+}
+
+- (void) mouseDown:(NSEvent*)theEvent
+{
+    [self passClickThrough:theEvent];
+}
+
+- (void) rightMouseDown:(NSEvent*)theEvent
+{
+    [self passClickThrough:theEvent];
+}
+#else
 - (NSView*) hitTest:(NSPoint)aPoint
 {
     return nil;		// let clicks through to the cards
 }
+#endif
 
 - (void) setRects:(NSArray*)theRects message:(NSString*)theMessage
 {
@@ -384,11 +419,13 @@ static BOOL canPlayOnColumn(Card* aCard, CardPileView* columnView)
     hintGeneration++;		// any solve in progress is now out of date
     [NSObject cancelPreviousPerformRequestsWithTarget:self
         selector:@selector(clearHint) object:nil];
+#ifndef GNUSTEP
     if (hintMonitor)
     {
         [NSEvent removeMonitor:hintMonitor];
         hintMonitor = nil;
     }
+#endif
     if (hintView)
     {
         [hintView removeFromSuperview];
@@ -433,9 +470,11 @@ static BOOL canPlayOnColumn(Card* aCard, CardPileView* columnView)
     [contentView addSubview:hintView positioned:NSWindowAbove relativeTo:nil];
     [self performSelector:@selector(clearHint) withObject:nil afterDelay:HINT_SECONDS];
 
+#ifndef GNUSTEP
     // Any click in the game window (playing a card, the stock, Hint
     // again...) clears the hint at once. The click itself carries on as
-    // normal; Hint simply shows a fresh one.
+    // normal; Hint simply shows a fresh one. (On GNUstep the hint view
+    // does this itself.)
     hintMonitor = [NSEvent addLocalMonitorForEventsMatchingMask:
             (NSEventMaskLeftMouseDown | NSEventMaskRightMouseDown)
         handler:^NSEvent* (NSEvent* event) {
@@ -443,6 +482,7 @@ static BOOL canPlayOnColumn(Card* aCard, CardPileView* columnView)
                 [self clearHint];
             return event;
         }];
+#endif
 }
 
 - (void) heuristicHint

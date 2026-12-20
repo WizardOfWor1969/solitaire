@@ -96,7 +96,7 @@
     {
         if (depth == NSBestDepth(NSCalibratedWhiteColorSpace, 8, 8, YES, NULL))
         {
-            float grayLevel;
+            CGFloat grayLevel;	// getWhite:alpha: writes a CGFloat (double on 64-bit)
             [[desktopColor colorUsingColorSpaceName:NSCalibratedWhiteColorSpace] getWhite:&grayLevel alpha:NULL];
             [gameWindow setBackgroundColor:[NSColor colorWithCalibratedWhite:grayLevel alpha:1.0]];
         }

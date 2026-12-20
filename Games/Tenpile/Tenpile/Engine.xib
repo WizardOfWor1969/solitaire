@@ -53,29 +53,29 @@
                                                 <color key="backgroundColor" white="1" alpha="1" colorSpace="calibratedWhite"/>
                                                 <size key="cellSize" width="100" height="15"/>
                                                 <size key="intercellSpacing" width="0.0" height="3"/>
-                                                <buttonCell key="prototype" type="radio" title="Radio" imagePosition="leading" alignment="left" inset="2" id="33">
+                                                <buttonCell key="prototype" type="radio" title="Radio" imagePosition="left" alignment="left" inset="2" id="33">
                                                     <behavior key="behavior" pushIn="YES" changeContents="YES" doesNotDimImage="YES" lightByContents="YES"/>
                                                     <font key="font" size="12" name="Helvetica"/>
                                                 </buttonCell>
                                                 <cells>
                                                     <column>
-                                                        <buttonCell type="radio" title="0 Cards" imagePosition="leading" alignment="left" state="on" inset="2" id="5">
+                                                        <buttonCell type="radio" title="0 Cards" imagePosition="left" alignment="left" state="on" inset="2" id="5">
                                                             <behavior key="behavior" pushIn="YES" changeContents="YES" doesNotDimImage="YES" lightByContents="YES"/>
                                                             <font key="font" size="12" name="Helvetica"/>
                                                         </buttonCell>
-                                                        <buttonCell type="radio" title="1 Card" imagePosition="leading" alignment="left" tag="1" inset="2" id="18">
+                                                        <buttonCell type="radio" title="1 Card" imagePosition="left" alignment="left" tag="1" inset="2" id="18">
                                                             <behavior key="behavior" pushIn="YES" changeContents="YES" doesNotDimImage="YES" lightByContents="YES"/>
                                                             <font key="font" size="12" name="Helvetica"/>
                                                         </buttonCell>
-                                                        <buttonCell type="radio" title="2 Cards" imagePosition="leading" alignment="left" tag="2" inset="2" id="13">
+                                                        <buttonCell type="radio" title="2 Cards" imagePosition="left" alignment="left" tag="2" inset="2" id="13">
                                                             <behavior key="behavior" pushIn="YES" changeContents="YES" doesNotDimImage="YES" lightByContents="YES"/>
                                                             <font key="font" size="12" name="Helvetica"/>
                                                         </buttonCell>
-                                                        <buttonCell type="radio" title="3 Cards" imagePosition="leading" alignment="left" tag="3" inset="2" id="9">
+                                                        <buttonCell type="radio" title="3 Cards" imagePosition="left" alignment="left" tag="3" inset="2" id="9">
                                                             <behavior key="behavior" pushIn="YES" changeContents="YES" doesNotDimImage="YES" lightByContents="YES"/>
                                                             <font key="font" size="12" name="Helvetica"/>
                                                         </buttonCell>
-                                                        <buttonCell type="radio" title="4 Cards" imagePosition="leading" alignment="left" tag="4" inset="2" id="17">
+                                                        <buttonCell type="radio" title="4 Cards" imagePosition="left" alignment="left" tag="4" inset="2" id="17">
                                                             <behavior key="behavior" pushIn="YES" changeContents="YES" doesNotDimImage="YES" lightByContents="YES"/>
                                                             <font key="font" size="12" name="Helvetica"/>
                                                         </buttonCell>

@@ -43,7 +43,7 @@
 - (void) setNewImage:sender;
 - (void) showPreferences:sender;
 - (CardSize) cardSize;
-- (CardSize) cardBack;
+- (CardBack) cardBack;
 - (NSColor *) backgroundColor;
 - (NSImage*) imageForSize:(CardSize)aSize;
 - (unsigned int) draggingEntered:(id <NSDraggingInfo>)sender;
