@@ -545,6 +545,34 @@
 
 /*----------------------------------------------------------------------------
 |
+|    - hint:sender
+|
+|-----------------------------------------------------------------------------
+|
+|    Game > Hint. Passed on to the game being played, for games that
+|    implement -hint: (currently Klondike).
+|			
+\----------------------------------------------------------------------------*/
+
+- (void) hint:sender
+{
+    id game = [self gameController];
+
+    if ([game respondsToSelector:@selector(hint:)])
+        [game performSelector:@selector(hint:) withObject:sender];
+}
+
+
+- (BOOL) validateMenuItem:(NSMenuItem *)anItem
+{
+    if ([anItem action] == @selector(hint:))
+        return [[self gameController] respondsToSelector:@selector(hint:)];
+    return [super validateMenuItem:anItem];
+}
+
+
+/*----------------------------------------------------------------------------
+|
 |    - showSolitaireHelp:sender
 |
 |-----------------------------------------------------------------------------

@@ -98,6 +98,7 @@
 
 - (void) showInfoPanel:sender;
 - (void) showSolitaireHelp:sender;
+- (void) hint:sender;
 - (BOOL) windowShouldClose:(id)sender;
 
 - (void) showSettingsPanel:sender;

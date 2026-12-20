@@ -73,6 +73,11 @@
                                     <action selector="showSettingsPanel:" target="20" id="84"/>
                                 </connections>
                             </menuItem>
+                            <menuItem title="Hint" keyEquivalent="H" id="m-hint">
+                                <connections>
+                                    <action selector="hint:" target="20" id="m-hint-action"/>
+                                </connections>
+                            </menuItem>
                             <menuItem title="Game Rules…" id="41">
                                 <connections>
                                     <action selector="showRules:" target="20" id="77"/>

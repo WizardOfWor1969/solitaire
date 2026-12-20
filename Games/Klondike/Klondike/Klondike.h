@@ -59,6 +59,8 @@
     id 				discardPileDelegate;
 
     CardPile* 		prevDeck;
+
+    NSView*		hintView;	/* yellow outlines shown by -hint: */
 }
 
 /*" Our single instance "*/
@@ -68,6 +70,9 @@
 - initFromBundle:(NSBundle*)aBundle withName:(NSString*)name;
 
 - (void) setupGame:(BOOL)redeal;
+
+/*" Suggest a move: outline it in the game window for a moment. "*/
+- (void) hint:sender;
 
 @end
 
