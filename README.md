@@ -96,6 +96,14 @@ on macOS. `make install` installs the app into GNUstep's Applications folder;
 `make clean` removes the build products. The version and build number come
 from the same `BuildNumber.txt`, but a GNUstep build does not increment it.
 
+`make appimage` packages the app as `build/Solitaire-4.0-x86_64.AppImage`, a
+single file that runs on Linux systems without GNUstep installed. It carries
+the GNUstep libraries, display backend and resources, and its launcher points
+GNUstep only at those, so a GNUstep on the host is not used. The first run
+downloads `linuxdeploy` and `appimagetool` into `build/tools`. The AppImage
+runs on systems with the same or a newer C library as the one it was built on
+(glibc 2.36 for Debian 12); build on an older system to reach older ones.
+
 If you have more than one GNUstep installed, make sure the environment
 (`GNUSTEP_MAKEFILES`, `PATH`, `LD_LIBRARY_PATH`) points at only the one you
 are building with.

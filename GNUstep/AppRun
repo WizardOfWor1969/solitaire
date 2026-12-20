@@ -1,0 +1,51 @@
+#!/bin/sh
+#
+# AppImage entry point for Solitaire (see make-appimage.sh).
+#
+# GNUstep finds its libraries, backend and resources through GNUstep.conf.
+# Write one that points every domain into this AppImage, so a GNUstep
+# installed on the host is never mixed in. The user domain (~/GNUstep) is
+# left alone so preferences and scores are kept between runs.
+#
+
+HERE="$(dirname "$(readlink -f "$0")")"
+GS="$HERE/usr/lib/GNUstep"
+APP="$GS/Applications/Solitaire.app"
+
+CONF_DIR="$(mktemp -d "${XDG_RUNTIME_DIR:-${TMPDIR:-/tmp}}/solitaire-appimage.XXXXXX")" || exit 1
+CONF="$CONF_DIR/GNUstep.conf"
+
+{
+    for domain in SYSTEM NETWORK LOCAL
+    do
+        echo "GNUSTEP_${domain}_APPS=$GS/Applications"
+        echo "GNUSTEP_${domain}_ADMIN_APPS=$GS/Applications"
+        echo "GNUSTEP_${domain}_WEB_APPS=$GS/WebApplications"
+        echo "GNUSTEP_${domain}_TOOLS=$HERE/usr/bin"
+        echo "GNUSTEP_${domain}_ADMIN_TOOLS=$HERE/usr/bin"
+        echo "GNUSTEP_${domain}_LIBRARY=$GS"
+        echo "GNUSTEP_${domain}_HEADERS=$HERE/usr/include"
+        echo "GNUSTEP_${domain}_LIBRARIES=$HERE/usr/lib"
+        echo "GNUSTEP_${domain}_DOC=$HERE/usr/share/doc"
+        echo "GNUSTEP_${domain}_DOC_MAN=$HERE/usr/share/man"
+        echo "GNUSTEP_${domain}_DOC_INFO=$HERE/usr/share/info"
+        echo "GNUSTEP_${domain}_USERS_DIR=/home"
+    done
+    echo "GNUSTEP_USER_CONFIG_FILE=.GNUstep.conf"
+    echo "GNUSTEP_USER_DEFAULTS_DIR=GNUstep/Defaults"
+} > "$CONF"
+
+export GNUSTEP_CONFIG_FILE="$CONF"
+export LD_LIBRARY_PATH="$HERE/usr/lib:$APP/Frameworks/SolitaireKit.framework/Versions/Current${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH}"
+export PATH="$HERE/usr/bin:$PATH"
+
+"$APP/Solitaire" "$@"
+status=$?
+
+# gpbs and gdnc, if this run started them, run from inside the AppImage,
+# which is unmounted when we exit; stop them rather than leave them broken.
+# Servers started by a host GNUstep are left alone.
+pkill -f "^$HERE/usr/bin/(gpbs|gdnc)( |$)" 2>/dev/null
+
+rm -rf "$CONF_DIR"
+exit $status

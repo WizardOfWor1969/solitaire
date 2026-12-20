@@ -3,6 +3,7 @@
 #   make            build everything in place
 #                   (run with: openapp "Solitaire App/Solitaire.app")
 #   make install    install Solitaire.app into GNUstep's Applications folder
+#   make appimage   package the app as build/Solitaire-<version>-x86_64.AppImage
 #   make clean
 # macOS builds use Solitaire.xcworkspace instead.
 #
@@ -12,7 +13,7 @@
 
 APP_DIR = Solitaire App
 
-.PHONY: all install uninstall clean distclean
+.PHONY: all install uninstall appimage clean distclean
 
 all:
 	$(MAKE) -C SolitaireKit
@@ -25,6 +26,9 @@ install: all
 
 uninstall:
 	$(MAKE) -C "$(APP_DIR)" uninstall
+
+appimage: all
+	GNUstep/make-appimage.sh
 
 clean distclean:
 	$(MAKE) -C SolitaireKit $@

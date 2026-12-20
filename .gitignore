@@ -6,3 +6,6 @@
 /Games/*/*.bundle/
 /Solitaire App/obj/
 /Solitaire App/Solitaire.app/
+
+# AppImage staging, downloaded tools and output (see GNUstep/make-appimage.sh)
+/build/
