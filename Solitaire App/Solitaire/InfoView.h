@@ -6,6 +6,8 @@
 @interface InfoView:NSView
 {
     BOOL 		showBackground;
+    float		fadeFraction;	/* 0 = hidden .. 1 = fully shown */
+    NSTimer*		fadeTimer;	/* runs while fading in */
     NSPanel*	infoPanel;
 }
 
