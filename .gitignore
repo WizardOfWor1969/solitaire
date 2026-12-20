@@ -12,3 +12,6 @@
 
 # Subversion working-copy metadata from the pre-git history
 .svn/
+
+# Per-user Xcode state
+xcuserdata/
