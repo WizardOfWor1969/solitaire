@@ -293,6 +293,20 @@ static NSColor * convertStringToColor(NSString *aString)
 
 	[NSBundle loadNibNamed:@"Preferences.nib" owner:self];
 
+	// The small card-back images live in SolitaireKit.framework, not
+	// in the app, so the nib's by-name image lookups can't find them.
+	{
+	    NSBundle *kit = [NSBundle bundleForClass:[Card class]];
+	    NSString *names[] = { @"sBack", @"sTradBack", @"sShip" };
+	    int tag;
+	    for (tag = 0; tag < 3; tag++)
+	    {
+		NSImage *image = [kit imageForResource:names[tag]];
+		if (image)
+		    [[cardBackMatrix cellWithTag:tag] setImage:image];
+	    }
+	}
+
     [preferencesPanel setFrameAutosaveName:@"PrefPanel"];
 	[preferencesPanel registerForDraggedTypes:types];
 	[backgroundColorWell setColor:backgroundColor];
